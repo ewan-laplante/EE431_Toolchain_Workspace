@@ -1,0 +1,9 @@
+# Generated outputs and potentially very large waveforms
+simulation_results/*
+!simulation_results/.gitkeep
+*.raw
+*.log
+*.spice
+*.tar.gz
+*.bak
+__pycache__/
