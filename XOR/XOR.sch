@@ -204,21 +204,7 @@ sa=0 sb=0 sd=0
 model=pfet_01v8
 spiceprefix=X
 }
-C {sky130_fd_pr/nfet3_01v8.sym} -100 60 0 0 {name=M6
-W=1
-L=0.15
-body=GND
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=nfet_01v8
-spiceprefix=X
-}
+
 C {sky130_fd_pr/pfet3_01v8.sym} 40 -80 0 0 {name=M7
 W=4
 L=0.5
@@ -264,10 +250,10 @@ sa=0 sb=0 sd=0
 model=pfet_01v8
 spiceprefix=X
 }
-C {ipin.sym} -220 -40 0 0 {name=p1 lab=A}
-C {ipin.sym} -290 10 0 0 {name=p2 lab=B}
-C {opin.sym} 190 -10 0 0 {name=p3 lab=Y}
-C {iopin.sym} -10 230 0 0 {name=p4 lab=GND}
-C {iopin.sym} 0 -240 0 0 {name=p5 lab=VDD}
-C {/home/ee431/workspace/inverter/Inverter.sym} -170 110 0 0 {name=x1}
-C {/home/ee431/workspace/inverter/Inverter.sym} -260 230 0 0 {name=x2}
+C {devices/ipin.sym} -220 -40 0 0 {name=p1 lab=A}
+C {devices/ipin.sym} -290 10 0 0 {name=p2 lab=B}
+C {devices/opin.sym} 190 -10 0 0 {name=p3 lab=Y}
+C {devices/iopin.sym} -10 230 0 0 {name=p4 lab=GND}
+C {devices/iopin.sym} 0 -240 0 0 {name=p5 lab=VDD}
+C {Inverter.sym} -170 110 0 0 {name=x1}
+C {Inverter.sym} -260 230 0 0 {name=x2}

@@ -1,0 +1,11 @@
+append XSCHEM_LIBRARY_PATH ":/usr/local/share/xschem/xschem_library"
+append XSCHEM_LIBRARY_PATH ":/usr/local/share/xschem/xschem_library"
+
+# BEGIN SKLANSKY_AUTO_SKY130_PATH
+if {![info exists XSCHEM_LIBRARY_PATH]} {set XSCHEM_LIBRARY_PATH {}}
+if {[file isdirectory {/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace}]} {append XSCHEM_LIBRARY_PATH : [file normalize {/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace}]}
+if {[file isdirectory {/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/sch}]} {append XSCHEM_LIBRARY_PATH : [file normalize {/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/sch}]}
+if {[file isdirectory {/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/devices}]} {append XSCHEM_LIBRARY_PATH : [file normalize {/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/devices}]}
+if {[file isdirectory {/usr/local/share/pdk/sky130A/libs.tech/xschem}]} {append XSCHEM_LIBRARY_PATH : [file normalize {/usr/local/share/pdk/sky130A/libs.tech/xschem}]}
+if {[file isdirectory {/usr/share/xschem/xschem_library}]} {append XSCHEM_LIBRARY_PATH : [file normalize {/usr/share/xschem/xschem_library}]}
+# END SKLANSKY_AUTO_SKY130_PATH
