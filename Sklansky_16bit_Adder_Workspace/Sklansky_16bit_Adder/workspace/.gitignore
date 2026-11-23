@@ -1,0 +1,8 @@
+simulation_results/*
+!simulation_results/.gitkeep
+__pycache__/
+*.raw
+*.log
+*.spice
+*.swp
+*.bak

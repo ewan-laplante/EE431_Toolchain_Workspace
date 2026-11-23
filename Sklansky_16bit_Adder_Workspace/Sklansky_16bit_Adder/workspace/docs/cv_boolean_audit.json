@@ -1,0 +1,43 @@
+{
+  "source": "16_bit_Sklansky_Tree_Adder_Extension__11_22_2026__6_17_49_PM.cv",
+  "input_count": 17,
+  "output_count": 9,
+  "gate_counts": {
+    "AndGate": 39,
+    "OrGate": 20,
+    "XorGate": 16
+  },
+  "topological_depth": 13,
+  "boolean_cases_checked": 131072,
+  "boolean_test": "PASS",
+  "pins": [
+    "A8",
+    "B8",
+    "A9",
+    "B9",
+    "A10",
+    "B10",
+    "A11",
+    "B11",
+    "A12",
+    "B12",
+    "A13",
+    "B13",
+    "A14",
+    "B14",
+    "A15",
+    "B15",
+    "G7_0"
+  ],
+  "output_pins": [
+    "Cout",
+    "S8",
+    "S9",
+    "S10",
+    "S12",
+    "S15",
+    "S14",
+    "S13",
+    "S11"
+  ]
+}
