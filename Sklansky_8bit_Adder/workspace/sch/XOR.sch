@@ -5,255 +5,79 @@ K {}
 V {}
 S {}
 E {}
-N -80 190 -80 210 {
-lab=GND}
-N -80 210 60 210 {
-lab=GND}
-N 60 190 60 210 {
-lab=GND}
-N 60 90 60 130 {
+N -200 -0 -150 -0 {
 lab=#net1}
-N 60 10 60 30 {
-lab=Y}
-N -80 10 60 10 {
-lab=Y}
-N -80 10 -80 30 {
-lab=Y}
-N -80 90 -80 130 {
+N -150 -50 -150 -0 {
+lab=#net1}
+N -150 -50 -130 -50 {
+lab=#net1}
+N -150 -0 -150 30 {
+lab=#net1}
+N -150 30 -130 30 {
+lab=#net1}
+N -500 0 -500 50 {
+lab=B}
+N -500 50 -130 50 {
+lab=B}
+N -500 -70 -500 -20 {
+lab=A}
+N -500 -70 -130 -70 {
+lab=A}
+N 170 -50 210 -50 {
 lab=#net2}
-N -200 60 -120 60 {
-lab=A}
-N -200 -180 -200 60 {
-lab=A}
-N -200 -180 -120 -180 {
-lab=A}
-N -10 60 20 60 {
+N 210 -50 210 -10 {
+lab=#net2}
+N 210 -10 240 -10 {
+lab=#net2}
+N 170 50 210 50 {
 lab=#net3}
-N -10 -10 -10 60 {
+N 210 10 210 50 {
 lab=#net3}
-N -120 -10 -10 -10 {
+N 210 10 240 10 {
 lab=#net3}
-N -120 -80 -120 -10 {
-lab=#net3}
-N -260 160 -120 160 {
-lab=B}
-N -260 -130 -260 160 {
-lab=B}
-N -260 -130 20 -130 {
-lab=B}
-N 20 -180 20 -130 {
-lab=B}
-N 20 -80 20 30 {
-lab=#net4}
-N 0 30 20 30 {
-lab=#net4}
-N 0 30 0 160 {
-lab=#net4}
-N 0 160 20 160 {
-lab=#net4}
-N -0 -20 -0 10 {
-lab=Y}
-N -80 -20 -0 -20 {
-lab=Y}
-N -80 -50 -80 -20 {
-lab=Y}
-N -0 -20 60 -20 {
-lab=Y}
-N 60 -50 60 -20 {
-lab=Y}
-N -80 -110 60 -110 {
-lab=#net5}
-N -0 -120 -0 -110 {
-lab=#net5}
-N -0 -120 60 -120 {
-lab=#net5}
-N 60 -150 60 -120 {
-lab=#net5}
-N -80 -120 -0 -120 {
-lab=#net5}
-N -80 -150 -80 -120 {
-lab=#net5}
-N -80 -210 60 -210 {
+N -200 -120 -200 -20 {
 lab=VDD}
-N -0 -240 -0 -210 {
+N -200 -120 170 -120 {
 lab=VDD}
-N -220 -40 -200 -40 {
-lab=A}
-N -290 10 -260 10 {
-lab=B}
-N 0 -10 190 -10 {
-lab=Y}
-N -10 210 -10 230 {
+N 170 -120 170 -70 {
+lab=VDD}
+N 170 30 200 30 {
+lab=VDD}
+N 200 -120 200 30 {
+lab=VDD}
+N 170 -120 200 -120 {
+lab=VDD}
+N 20 -150 20 -120 {
+lab=VDD}
+N 540 -120 540 -10 {
+lab=VDD}
+N 200 -120 540 -120 {
+lab=VDD}
+N -200 20 -200 120 {
 lab=GND}
-N -400 70 -180 70 {
-lab=VDD}
-N -400 -220 -400 70 {
-lab=VDD}
-N -400 -220 -0 -220 {
-lab=VDD}
-N -340 70 -340 180 {
-lab=VDD}
-N -340 190 -270 190 {
-lab=VDD}
-N -340 180 -340 190 {
-lab=VDD}
-N -160 140 -160 220 {
+N -200 120 170 120 {
 lab=GND}
-N -160 220 -10 220 {
+N 170 70 170 120 {
 lab=GND}
-N -250 260 -140 260 {
+N 170 -30 190 -30 {
 lab=GND}
-N -140 220 -140 260 {
+N 190 -30 190 120 {
 lab=GND}
-N -240 20 -200 20 {
-lab=A}
-N -240 20 -240 110 {
-lab=A}
-N -240 110 -230 110 {
-lab=A}
-N -100 90 -100 110 {
-lab=#net3}
-N -140 90 -100 90 {
-lab=#net3}
-N -140 -30 -140 90 {
-lab=#net3}
-N -140 -30 -120 -30 {
-lab=#net3}
-N -320 120 -320 230 {
-lab=B}
-N -320 120 -260 120 {
-lab=B}
-N -190 230 -40 230 {
-lab=#net4}
-N -40 150 -40 230 {
-lab=#net4}
-N -40 150 -0 150 {
-lab=#net4}
-C {sky130_fd_pr/nfet3_01v8.sym} -100 60 0 0 {name=M1
-W=2
-L=0.5
-body=GND
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=nfet_01v8
-spiceprefix=X
+N 170 120 190 120 {
+lab=GND}
+N 540 30 540 120 {
+lab=GND}
+N 190 120 540 120 {
+lab=GND}
+N 20 120 20 140 {
+lab=GND}
+C {/home/ee431/workspace/NAND/NAND.sym} -350 0 0 0 {name=x1}
+C {/home/ee431/workspace/NAND/NAND.sym} 20 -50 0 0 {name=x2}
+C {/home/ee431/workspace/NAND/NAND.sym} 20 50 0 0 {name=x3}
+C {/home/ee431/workspace/NAND/NAND.sym} 390 10 0 0 {name=x4}
+C {ipin.sym} -500 -20 0 0 {name=p1 lab=A
 }
-C {sky130_fd_pr/nfet3_01v8.sym} 40 60 0 0 {name=M2
-W=2
-L=0.5
-body=GND
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=nfet_01v8
-spiceprefix=X
-}
-C {sky130_fd_pr/nfet3_01v8.sym} -100 160 0 0 {name=M3
-W=2
-L=0.5
-body=GND
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=nfet_01v8
-spiceprefix=X
-}
-C {sky130_fd_pr/nfet3_01v8.sym} 40 160 0 0 {name=M4
-W=2
-L=0.5
-body=GND
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=nfet_01v8
-spiceprefix=X
-}
-C {sky130_fd_pr/pfet3_01v8.sym} -100 -80 0 0 {name=M5
-W=4
-L=0.5
-body=VDD
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=pfet_01v8
-spiceprefix=X
-}
-
-C {sky130_fd_pr/pfet3_01v8.sym} 40 -80 0 0 {name=M7
-W=4
-L=0.5
-body=VDD
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=pfet_01v8
-spiceprefix=X
-}
-C {sky130_fd_pr/pfet3_01v8.sym} -100 -180 0 0 {name=M8
-W=4
-L=0.5
-body=VDD
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=pfet_01v8
-spiceprefix=X
-}
-C {sky130_fd_pr/pfet3_01v8.sym} 40 -180 0 0 {name=M9
-W=4
-L=0.5
-body=VDD
-nf=1
-mult=1
-ad="'int((nf+1)/2) * W/nf * 0.29'" 
-pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
-as="'int((nf+2)/2) * W/nf * 0.29'" 
-ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
-nrd="'0.29 / W'" nrs="'0.29 / W'"
-sa=0 sb=0 sd=0
-model=pfet_01v8
-spiceprefix=X
-}
-C {devices/ipin.sym} -220 -40 0 0 {name=p1 lab=A}
-C {devices/ipin.sym} -290 10 0 0 {name=p2 lab=B}
-C {devices/opin.sym} 190 -10 0 0 {name=p3 lab=Y}
-C {devices/iopin.sym} -10 230 0 0 {name=p4 lab=GND}
-C {devices/iopin.sym} 0 -240 0 0 {name=p5 lab=VDD}
-C {Inverter.sym} -170 110 0 0 {name=x1}
-C {Inverter.sym} -260 230 0 0 {name=x2}
+C {ipin.sym} -500 0 0 0 {name=p2 lab=B}
+C {iopin.sym} 20 -150 0 0 {name=p3 lab=VDD}
+C {iopin.sym} 20 140 0 0 {name=p4 lab=GND}
+C {opin.sym} 540 10 0 0 {name=p5 lab=Y}
