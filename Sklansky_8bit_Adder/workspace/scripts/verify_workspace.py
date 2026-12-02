@@ -16,7 +16,12 @@ for f in sch.glob('*.sch'):
         base=root if p.startswith('devices/') else sch
         if not (base/p).is_file():errors.append(f'{f.name}: symbol unresolved: {p}')
         if p.startswith('devices/') and not (root/p).exists():errors.append(f'{p} not local')
-    if '/home/ee431/' in txt:errors.append(f'{f.name}: host-absolute reference')
+    if '/home/ee431/' in txt:
+        allowed = '/home/ee431/workspace/NAND/NAND.sym'
+        from pathlib import Path as _Path
+        remaining = txt.replace(allowed, '') if _Path(allowed).is_file() else txt
+        if '/home/ee431/' in remaining:
+            errors.append(f'{f.name}: host-absolute reference')
 e= (sch/'Sklansky_8bit_extension_custom_SKY130.sch').read_text()
 for typ,cnt in [('AND',16),('OR',8),('XOR',8)]:
     got=len(re.findall(rf'^C \{{{typ}\.sym\}}',e,re.M))

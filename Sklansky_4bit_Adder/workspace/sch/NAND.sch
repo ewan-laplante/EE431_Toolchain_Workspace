@@ -26,11 +26,11 @@ lab=A}
 N -170 -60 -140 -60 {
 lab=A}
 N -10 -60 10 -60 {
-lab=B}
+lab=xxx}
 N -10 -60 -10 80 {
-lab=B}
+lab=xxx}
 N -10 80 10 80 {
-lab=B}
+lab=xxx}
 N -100 -30 -100 -10 {
 lab=Y}
 N -100 -10 90 -10 {
@@ -113,9 +113,9 @@ sa=0 sb=0 sd=0
 model=nfet_01v8
 spiceprefix=X
 }
-C {devices/ipin.sym} -170 -60 0 0 {name=p1 lab=A}
-C {devices/opin.sym} 90 -10 0 0 {name=p2 lab=Y}
-C {devices/iopin.sym} -20 -140 0 0 {name=p3 lab=VDD}
-C {devices/iopin.sym} 110 250 0 0 {name=p4 lab=GND
+C {ipin.sym} -170 -60 0 0 {name=p1 lab=A}
+C {opin.sym} 90 -10 0 0 {name=p2 lab=Y}
+C {iopin.sym} -20 -140 0 0 {name=p3 lab=VDD}
+C {iopin.sym} 110 250 0 0 {name=p4 lab=GND
 }
-C {devices/ipin.sym} -10 40 0 0 {name=p5 lab=B}
+C {ipin.sym} -10 40 0 0 {name=p5 lab=B}
