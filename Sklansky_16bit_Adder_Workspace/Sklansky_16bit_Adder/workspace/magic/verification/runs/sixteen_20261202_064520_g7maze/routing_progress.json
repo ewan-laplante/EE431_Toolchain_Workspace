@@ -1,0 +1,5543 @@
+{
+  "attempts": {
+    "io:A10": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4090.0
+    },
+    "io:A11": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4110.0
+    },
+    "io:A12": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4115.0
+    },
+    "io:A13": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4120.0
+    },
+    "io:A14": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4140.0
+    },
+    "io:A15": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4145.0
+    },
+    "io:A8": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4080.0
+    },
+    "io:A9": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4085.0
+    },
+    "io:B10": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4105.0
+    },
+    "io:B11": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4125.0
+    },
+    "io:B12": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4130.0
+    },
+    "io:B13": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4135.0
+    },
+    "io:B14": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4160.0
+    },
+    "io:B15": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4165.0
+    },
+    "io:B8": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4095.0
+    },
+    "io:B9": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4100.0
+    },
+    "io:Cout": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5545.0
+    },
+    "io:S10": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5045.0
+    },
+    "io:S11": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5395.0
+    },
+    "io:S12": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5410.0
+    },
+    "io:S13": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5745.0
+    },
+    "io:S14": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 6095.0
+    },
+    "io:S15": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 6445.0
+    },
+    "io:S8": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4520.0
+    },
+    "io:S9": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4870.0
+    },
+    "power:U16_G10/GND": {
+      "anchor_um": [
+        4216.5,
+        1577.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G10/VDD": {
+      "anchor_um": [
+        4219.0,
+        1592.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G11/GND": {
+      "anchor_um": [
+        4216.5,
+        1472.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 20.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G11/VDD": {
+      "anchor_um": [
+        4219.0,
+        1487.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G12/GND": {
+      "anchor_um": [
+        4216.5,
+        1367.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 25.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G12/VDD": {
+      "anchor_um": [
+        4219.0,
+        1382.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G13/GND": {
+      "anchor_um": [
+        4216.5,
+        1262.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 30.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G13/VDD": {
+      "anchor_um": [
+        4219.0,
+        1277.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G14/GND": {
+      "anchor_um": [
+        4216.5,
+        1157.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 35.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G14/VDD": {
+      "anchor_um": [
+        4219.0,
+        1172.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 2
+    },
+    "power:U16_G15/GND": {
+      "anchor_um": [
+        4216.5,
+        1052.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 40.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G15/VDD": {
+      "anchor_um": [
+        4219.0,
+        1067.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 2
+    },
+    "power:U16_G8/GND": {
+      "anchor_um": [
+        4216.5,
+        947.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 10.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G8/VDD": {
+      "anchor_um": [
+        4219.0,
+        962.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 2
+    },
+    "power:U16_G9/GND": {
+      "anchor_um": [
+        4216.5,
+        842.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 15.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G9/VDD": {
+      "anchor_um": [
+        4219.0,
+        857.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 2
+    },
+    "power:U16_P10/GND": {
+      "anchor_um": [
+        4225.5,
+        736.5
+      ],
+      "mode": "m5",
+      "track_offset_um": 40.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P10/VDD": {
+      "anchor_um": [
+        4225.0,
+        774.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P11/GND": {
+      "anchor_um": [
+        4225.5,
+        631.5
+      ],
+      "mode": "m5",
+      "track_offset_um": 45.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P11/VDD": {
+      "anchor_um": [
+        4225.0,
+        669.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P12/GND": {
+      "anchor_um": [
+        4225.5,
+        526.5
+      ],
+      "mode": "m5",
+      "track_offset_um": 50.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P12/VDD": {
+      "anchor_um": [
+        4225.0,
+        564.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P13/GND": {
+      "anchor_um": [
+        4225.5,
+        421.5
+      ],
+      "mode": "m5_late",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 10.0,
+      "trials": 2
+    },
+    "power:U16_P13/VDD": {
+      "anchor_um": [
+        4225.0,
+        459.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P14/GND": {
+      "anchor_um": [
+        4225.5,
+        316.5
+      ],
+      "mode": "m5",
+      "track_offset_um": -240.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P14/VDD": {
+      "anchor_um": [
+        4225.0,
+        354.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P15/GND": {
+      "anchor_um": [
+        4225.5,
+        211.5
+      ],
+      "mode": "m5",
+      "track_offset_um": -245.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P15/VDD": {
+      "anchor_um": [
+        4225.0,
+        249.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P8/GND": {
+      "anchor_um": [
+        4225.5,
+        106.5
+      ],
+      "mode": "m5",
+      "track_offset_um": -230.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P8/VDD": {
+      "anchor_um": [
+        4225.0,
+        144.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P9/GND": {
+      "anchor_um": [
+        4225.5,
+        1.5
+      ],
+      "mode": "m5",
+      "track_offset_um": -235.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P9/VDD": {
+      "anchor_um": [
+        4225.0,
+        39.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P9_G8/VDD": {
+      "attempted": 50,
+      "last": [
+        {
+          "anchor_um": [
+            4394.0,
+            122.0
+          ],
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [
+                      {
+                        "net": "p14",
+                        "node": "gnd"
+                      }
+                    ],
+                    "shorts": []
+                  }
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_and_g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_and_g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_04",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_05",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_06",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_08",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_12",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p15_14",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_s14",
+                    "a"
+                  ]
+                },
+                {
+                  "vdd_ground_short": [
+                    "gnd"
+                  ]
+                },
+                {
+                  "expected": [
+                    "A0",
+                    "A1",
+                    "A10",
+                    "A11",
+                    "A12",
+                    "A13",
+                    "A14",
+                    "A15",
+                    "A2",
+                    "A3",
+                    "A4",
+                    "A5",
+                    "A6",
+                    "A7",
+                    "A8",
+                    "A9",
+                    "B0",
+                    "B1",
+                    "B10",
+                    "B11",
+                    "B12",
+                    "B13",
+                    "B14",
+                    "B15",
+                    "B2",
+                    "B3",
+                    "B4",
+                    "B5",
+                    "B6",
+                    "B7",
+                    "B8",
+                    "B9",
+                    "Cout",
+                    "GND",
+                    "S0",
+                    "S1",
+                    "S10",
+                    "S11",
+                    "S12",
+                    "S13",
+                    "S14",
+                    "S15",
+                    "S2",
+                    "S3",
+                    "S4",
+                    "S5",
+                    "S6",
+                    "S7",
+                    "S8",
+                    "S9",
+                    "VDD"
+                  ],
+                  "extracted_ports": [
+                    "a0",
+                    "b0",
+                    "a1",
+                    "b1",
+                    "a2",
+                    "b2",
+                    "a3",
+                    "b3",
+                    "s0",
+                    "s1",
+                    "s2",
+                    "s3",
+                    "gnd",
+                    "a4",
+                    "b4",
+                    "a5",
+                    "b5",
+                    "a6",
+                    "b6",
+                    "a7",
+                    "b7",
+                    "s4",
+                    "s5",
+                    "s6",
+                    "s7",
+                    "a8",
+                    "b8",
+                    "a9",
+                    "b9",
+                    "a10",
+                    "b10",
+                    "a11",
+                    "b11",
+                    "a12",
+                    "b12",
+                    "a13",
+                    "b13",
+                    "a14",
+                    "b14",
+                    "a15",
+                    "b15",
+                    "s8",
+                    "s9",
+                    "s10",
+                    "s11",
+                    "s12",
+                    "s13",
+                    "s14",
+                    "s15",
+                    "cout"
+                  ]
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "mode": "m5",
+          "track_offset_um": -105.0,
+          "transition_offset_um": 0.0
+        },
+        {
+          "anchor_um": [
+            4394.0,
+            122.0
+          ],
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [
+                      {
+                        "net": "p14",
+                        "node": "gnd"
+                      }
+                    ],
+                    "shorts": []
+                  }
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_and_g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_and_g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_04",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_05",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_06",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_08",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_12",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p15_14",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_s14",
+                    "a"
+                  ]
+                },
+                {
+                  "vdd_ground_short": [
+                    "gnd"
+                  ]
+                },
+                {
+                  "expected": [
+                    "A0",
+                    "A1",
+                    "A10",
+                    "A11",
+                    "A12",
+                    "A13",
+                    "A14",
+                    "A15",
+                    "A2",
+                    "A3",
+                    "A4",
+                    "A5",
+                    "A6",
+                    "A7",
+                    "A8",
+                    "A9",
+                    "B0",
+                    "B1",
+                    "B10",
+                    "B11",
+                    "B12",
+                    "B13",
+                    "B14",
+                    "B15",
+                    "B2",
+                    "B3",
+                    "B4",
+                    "B5",
+                    "B6",
+                    "B7",
+                    "B8",
+                    "B9",
+                    "Cout",
+                    "GND",
+                    "S0",
+                    "S1",
+                    "S10",
+                    "S11",
+                    "S12",
+                    "S13",
+                    "S14",
+                    "S15",
+                    "S2",
+                    "S3",
+                    "S4",
+                    "S5",
+                    "S6",
+                    "S7",
+                    "S8",
+                    "S9",
+                    "VDD"
+                  ],
+                  "extracted_ports": [
+                    "a0",
+                    "b0",
+                    "a1",
+                    "b1",
+                    "a2",
+                    "b2",
+                    "a3",
+                    "b3",
+                    "s0",
+                    "s1",
+                    "s2",
+                    "s3",
+                    "gnd",
+                    "a4",
+                    "b4",
+                    "a5",
+                    "b5",
+                    "a6",
+                    "b6",
+                    "a7",
+                    "b7",
+                    "s4",
+                    "s5",
+                    "s6",
+                    "s7",
+                    "a8",
+                    "b8",
+                    "a9",
+                    "b9",
+                    "a10",
+                    "b10",
+                    "a11",
+                    "b11",
+                    "a12",
+                    "b12",
+                    "a13",
+                    "b13",
+                    "a14",
+                    "b14",
+                    "a15",
+                    "b15",
+                    "s8",
+                    "s9",
+                    "s10",
+                    "s11",
+                    "s12",
+                    "s13",
+                    "s14",
+                    "s15",
+                    "cout"
+                  ]
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "mode": "m5",
+          "track_offset_um": 105.0,
+          "transition_offset_um": 0.0
+        },
+        {
+          "anchor_um": [
+            4394.0,
+            122.0
+          ],
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [
+                      {
+                        "net": "p14",
+                        "node": "gnd"
+                      }
+                    ],
+                    "shorts": []
+                  }
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_and_g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_and_g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_04",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_05",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_06",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_08",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_12",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p15_14",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_s14",
+                    "a"
+                  ]
+                },
+                {
+                  "vdd_ground_short": [
+                    "gnd"
+                  ]
+                },
+                {
+                  "expected": [
+                    "A0",
+                    "A1",
+                    "A10",
+                    "A11",
+                    "A12",
+                    "A13",
+                    "A14",
+                    "A15",
+                    "A2",
+                    "A3",
+                    "A4",
+                    "A5",
+                    "A6",
+                    "A7",
+                    "A8",
+                    "A9",
+                    "B0",
+                    "B1",
+                    "B10",
+                    "B11",
+                    "B12",
+                    "B13",
+                    "B14",
+                    "B15",
+                    "B2",
+                    "B3",
+                    "B4",
+                    "B5",
+                    "B6",
+                    "B7",
+                    "B8",
+                    "B9",
+                    "Cout",
+                    "GND",
+                    "S0",
+                    "S1",
+                    "S10",
+                    "S11",
+                    "S12",
+                    "S13",
+                    "S14",
+                    "S15",
+                    "S2",
+                    "S3",
+                    "S4",
+                    "S5",
+                    "S6",
+                    "S7",
+                    "S8",
+                    "S9",
+                    "VDD"
+                  ],
+                  "extracted_ports": [
+                    "a0",
+                    "b0",
+                    "a1",
+                    "b1",
+                    "a2",
+                    "b2",
+                    "a3",
+                    "b3",
+                    "s0",
+                    "s1",
+                    "s2",
+                    "s3",
+                    "gnd",
+                    "a4",
+                    "b4",
+                    "a5",
+                    "b5",
+                    "a6",
+                    "b6",
+                    "a7",
+                    "b7",
+                    "s4",
+                    "s5",
+                    "s6",
+                    "s7",
+                    "a8",
+                    "b8",
+                    "a9",
+                    "b9",
+                    "a10",
+                    "b10",
+                    "a11",
+                    "b11",
+                    "a12",
+                    "b12",
+                    "a13",
+                    "b13",
+                    "a14",
+                    "b14",
+                    "a15",
+                    "b15",
+                    "s8",
+                    "s9",
+                    "s10",
+                    "s11",
+                    "s12",
+                    "s13",
+                    "s14",
+                    "s15",
+                    "cout"
+                  ]
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "mode": "m5",
+          "track_offset_um": -110.0,
+          "transition_offset_um": 0.0
+        }
+      ]
+    },
+    "power_link:VDD_GND": {
+      "connectivity": true,
+      "drc": 0,
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_g7maze/power_link.spice"
+    },
+    "signal:G10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4570.0
+    },
+    "signal:G10_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5190.0
+    },
+    "signal:G10_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5010.0
+    },
+    "signal:G11": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4395.0
+    },
+    "signal:G11_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5195.0
+    },
+    "signal:G11_10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4750.0
+    },
+    "signal:G11_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5015.0
+    },
+    "signal:G12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 12,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 4745.0
+    },
+    "signal:G12_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5540.0
+    },
+    "signal:G12_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5365.0
+    },
+    "signal:G12_8_P13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5530.0
+    },
+    "signal:G13": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 18,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4385.0
+    },
+    "signal:G13_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5890.0
+    },
+    "signal:G13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {
+          "P13_8_G7_0": 2
+        },
+        "existing_wire": 21,
+        "future_terminal": 2
+      },
+      "shift_um": 11.0,
+      "trials": 1,
+      "trunk_um": 5095.0
+    },
+    "signal:G13_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5710.0
+    },
+    "signal:G14": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 21,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 4565.0
+    },
+    "signal:G14_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 6240.0
+    },
+    "signal:G14_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 16,
+        "future_terminal": 0
+      },
+      "shift_um": 16.0,
+      "trials": 1,
+      "trunk_um": 5455.0
+    },
+    "signal:G14_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 6060.0
+    },
+    "signal:G15": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4390.0
+    },
+    "signal:G15_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5100.0
+    },
+    "signal:G15_14": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4755.0
+    },
+    "signal:G15_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5360.0
+    },
+    "signal:G7_0": {
+      "layer": "m3m4m5_maze",
+      "maze": {
+        "branches": 9,
+        "expansions": [
+          6240,
+          17657,
+          21941,
+          6010,
+          6643,
+          6559,
+          18864,
+          7748,
+          11488
+        ],
+        "total_path_nodes": 43
+      },
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "trials": 1
+    },
+    "signal:G8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 28,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 4400.0
+    },
+    "signal:G8_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 18,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4655.0
+    },
+    "signal:G9": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4395.0
+    },
+    "signal:G9_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4840.0
+    },
+    "signal:G9_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4665.0
+    },
+    "signal:P10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 533,
+        "future_terminal": 0
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 4740.0
+    },
+    "signal:P10_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 27,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4670.0
+    },
+    "signal:P10_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4920.0
+    },
+    "signal:P10_G9_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P11": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 12,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 4765.0
+    },
+    "signal:P11_10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4575.0
+    },
+    "signal:P11_10_G9_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P11_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4660.0
+    },
+    "signal:P11_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4920.0
+    },
+    "signal:P11_G10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4480.0
+    },
+    "signal:P12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 3,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 4760.0
+    },
+    "signal:P12_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P12_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 37,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 5170.0
+    },
+    "signal:P12_G11_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5180.0
+    },
+    "signal:P13": {
+      "layer": "m4",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 1161,
+        "future_terminal": 0
+      },
+      "trials": 1,
+      "trunk_um": 4940.0
+    },
+    "signal:P13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 15,
+        "future_terminal": 0
+      },
+      "shift_um": -11.0,
+      "trials": 1,
+      "trunk_um": 4925.0
+    },
+    "signal:P13_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5010.0
+    },
+    "signal:P13_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 2,
+        "future_terminal": 0
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 5450.0
+    },
+    "signal:P13_G12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4480.0
+    },
+    "signal:P14": {
+      "layer": "m5",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "trials": 1,
+      "trunk_um": 5110.0
+    },
+    "signal:P14_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5180.0
+    },
+    "signal:P14_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5715.0
+    },
+    "signal:P14_G13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4835.0
+    },
+    "signal:P14_G13_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5880.0
+    },
+    "signal:P15": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 632,
+        "future_terminal": 0
+      },
+      "shift_um": -16.0,
+      "trials": 1,
+      "trunk_um": 5430.0
+    },
+    "signal:P15_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 4,
+        "future_terminal": 0
+      },
+      "shift_um": -6.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P15_12_G11_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5185.0
+    },
+    "signal:P15_14": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 2,
+        "future_terminal": 0
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 4570.0
+    },
+    "signal:P15_14_G13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 18,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4825.0
+    },
+    "signal:P15_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P15_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 19,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 5175.0
+    },
+    "signal:P15_G14": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 6,
+        "future_terminal": 0
+      },
+      "shift_um": -11.0,
+      "trials": 1,
+      "trunk_um": 4480.0
+    },
+    "signal:P8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4330.0
+    },
+    "signal:P8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4485.0
+    },
+    "signal:P9": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {
+          "S8": 1
+        },
+        "existing_wire": 1,
+        "future_terminal": 1
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 4500.0
+    },
+    "signal:P9_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4480.0
+    },
+    "signal:P9_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 36,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4650.0
+    },
+    "signal:P9_G8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 18,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4475.0
+    }
+  },
+  "created": "2026-12-02T06:45:21.308377",
+  "expected_new_internal": 67,
+  "expected_new_io": 25,
+  "expected_upper_supply_taps": 150,
+  "failed": {
+    "details": {
+      "attempted": 50,
+      "last": [
+        {
+          "anchor_um": [
+            4394.0,
+            122.0
+          ],
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [
+                      {
+                        "net": "p14",
+                        "node": "gnd"
+                      }
+                    ],
+                    "shorts": []
+                  }
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_and_g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_and_g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_04",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_05",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_06",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_08",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_12",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p15_14",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_s14",
+                    "a"
+                  ]
+                },
+                {
+                  "vdd_ground_short": [
+                    "gnd"
+                  ]
+                },
+                {
+                  "expected": [
+                    "A0",
+                    "A1",
+                    "A10",
+                    "A11",
+                    "A12",
+                    "A13",
+                    "A14",
+                    "A15",
+                    "A2",
+                    "A3",
+                    "A4",
+                    "A5",
+                    "A6",
+                    "A7",
+                    "A8",
+                    "A9",
+                    "B0",
+                    "B1",
+                    "B10",
+                    "B11",
+                    "B12",
+                    "B13",
+                    "B14",
+                    "B15",
+                    "B2",
+                    "B3",
+                    "B4",
+                    "B5",
+                    "B6",
+                    "B7",
+                    "B8",
+                    "B9",
+                    "Cout",
+                    "GND",
+                    "S0",
+                    "S1",
+                    "S10",
+                    "S11",
+                    "S12",
+                    "S13",
+                    "S14",
+                    "S15",
+                    "S2",
+                    "S3",
+                    "S4",
+                    "S5",
+                    "S6",
+                    "S7",
+                    "S8",
+                    "S9",
+                    "VDD"
+                  ],
+                  "extracted_ports": [
+                    "a0",
+                    "b0",
+                    "a1",
+                    "b1",
+                    "a2",
+                    "b2",
+                    "a3",
+                    "b3",
+                    "s0",
+                    "s1",
+                    "s2",
+                    "s3",
+                    "gnd",
+                    "a4",
+                    "b4",
+                    "a5",
+                    "b5",
+                    "a6",
+                    "b6",
+                    "a7",
+                    "b7",
+                    "s4",
+                    "s5",
+                    "s6",
+                    "s7",
+                    "a8",
+                    "b8",
+                    "a9",
+                    "b9",
+                    "a10",
+                    "b10",
+                    "a11",
+                    "b11",
+                    "a12",
+                    "b12",
+                    "a13",
+                    "b13",
+                    "a14",
+                    "b14",
+                    "a15",
+                    "b15",
+                    "s8",
+                    "s9",
+                    "s10",
+                    "s11",
+                    "s12",
+                    "s13",
+                    "s14",
+                    "s15",
+                    "cout"
+                  ]
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "mode": "m5",
+          "track_offset_um": -105.0,
+          "transition_offset_um": 0.0
+        },
+        {
+          "anchor_um": [
+            4394.0,
+            122.0
+          ],
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [
+                      {
+                        "net": "p14",
+                        "node": "gnd"
+                      }
+                    ],
+                    "shorts": []
+                  }
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_and_g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_and_g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_04",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_05",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_06",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_08",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_12",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p15_14",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_s14",
+                    "a"
+                  ]
+                },
+                {
+                  "vdd_ground_short": [
+                    "gnd"
+                  ]
+                },
+                {
+                  "expected": [
+                    "A0",
+                    "A1",
+                    "A10",
+                    "A11",
+                    "A12",
+                    "A13",
+                    "A14",
+                    "A15",
+                    "A2",
+                    "A3",
+                    "A4",
+                    "A5",
+                    "A6",
+                    "A7",
+                    "A8",
+                    "A9",
+                    "B0",
+                    "B1",
+                    "B10",
+                    "B11",
+                    "B12",
+                    "B13",
+                    "B14",
+                    "B15",
+                    "B2",
+                    "B3",
+                    "B4",
+                    "B5",
+                    "B6",
+                    "B7",
+                    "B8",
+                    "B9",
+                    "Cout",
+                    "GND",
+                    "S0",
+                    "S1",
+                    "S10",
+                    "S11",
+                    "S12",
+                    "S13",
+                    "S14",
+                    "S15",
+                    "S2",
+                    "S3",
+                    "S4",
+                    "S5",
+                    "S6",
+                    "S7",
+                    "S8",
+                    "S9",
+                    "VDD"
+                  ],
+                  "extracted_ports": [
+                    "a0",
+                    "b0",
+                    "a1",
+                    "b1",
+                    "a2",
+                    "b2",
+                    "a3",
+                    "b3",
+                    "s0",
+                    "s1",
+                    "s2",
+                    "s3",
+                    "gnd",
+                    "a4",
+                    "b4",
+                    "a5",
+                    "b5",
+                    "a6",
+                    "b6",
+                    "a7",
+                    "b7",
+                    "s4",
+                    "s5",
+                    "s6",
+                    "s7",
+                    "a8",
+                    "b8",
+                    "a9",
+                    "b9",
+                    "a10",
+                    "b10",
+                    "a11",
+                    "b11",
+                    "a12",
+                    "b12",
+                    "a13",
+                    "b13",
+                    "a14",
+                    "b14",
+                    "a15",
+                    "b15",
+                    "s8",
+                    "s9",
+                    "s10",
+                    "s11",
+                    "s12",
+                    "s13",
+                    "s14",
+                    "s15",
+                    "cout"
+                  ]
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "mode": "m5",
+          "track_offset_um": 105.0,
+          "transition_offset_um": 0.0
+        },
+        {
+          "anchor_um": [
+            4394.0,
+            122.0
+          ],
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [
+                      {
+                        "net": "p14",
+                        "node": "gnd"
+                      }
+                    ],
+                    "shorts": []
+                  }
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_and_g0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s1",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_and_g2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s2",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "p3_2_and_g1_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g2_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "g3_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "s3",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_04",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_05",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_06",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_08",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_n_and_14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g4_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g5_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g6_4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_g7_0",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_p7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s5",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s6",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s7",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u_s4",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_g15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p10",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p11",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p12",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p13",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p14",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p15",
+                    "vdd"
+                  ]
+                },
+                {
+                  "got": "gnd",
+                  "power_pin": [
+                    "u16_p9_g8",
+                    "vdd"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_12",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p14_g13_8",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_p15_14",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "gnd",
+                  "supply_to_signal_short": [
+                    "u16_s14",
+                    "a"
+                  ]
+                },
+                {
+                  "vdd_ground_short": [
+                    "gnd"
+                  ]
+                },
+                {
+                  "expected": [
+                    "A0",
+                    "A1",
+                    "A10",
+                    "A11",
+                    "A12",
+                    "A13",
+                    "A14",
+                    "A15",
+                    "A2",
+                    "A3",
+                    "A4",
+                    "A5",
+                    "A6",
+                    "A7",
+                    "A8",
+                    "A9",
+                    "B0",
+                    "B1",
+                    "B10",
+                    "B11",
+                    "B12",
+                    "B13",
+                    "B14",
+                    "B15",
+                    "B2",
+                    "B3",
+                    "B4",
+                    "B5",
+                    "B6",
+                    "B7",
+                    "B8",
+                    "B9",
+                    "Cout",
+                    "GND",
+                    "S0",
+                    "S1",
+                    "S10",
+                    "S11",
+                    "S12",
+                    "S13",
+                    "S14",
+                    "S15",
+                    "S2",
+                    "S3",
+                    "S4",
+                    "S5",
+                    "S6",
+                    "S7",
+                    "S8",
+                    "S9",
+                    "VDD"
+                  ],
+                  "extracted_ports": [
+                    "a0",
+                    "b0",
+                    "a1",
+                    "b1",
+                    "a2",
+                    "b2",
+                    "a3",
+                    "b3",
+                    "s0",
+                    "s1",
+                    "s2",
+                    "s3",
+                    "gnd",
+                    "a4",
+                    "b4",
+                    "a5",
+                    "b5",
+                    "a6",
+                    "b6",
+                    "a7",
+                    "b7",
+                    "s4",
+                    "s5",
+                    "s6",
+                    "s7",
+                    "a8",
+                    "b8",
+                    "a9",
+                    "b9",
+                    "a10",
+                    "b10",
+                    "a11",
+                    "b11",
+                    "a12",
+                    "b12",
+                    "a13",
+                    "b13",
+                    "a14",
+                    "b14",
+                    "a15",
+                    "b15",
+                    "s8",
+                    "s9",
+                    "s10",
+                    "s11",
+                    "s12",
+                    "s13",
+                    "s14",
+                    "s15",
+                    "cout"
+                  ]
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "mode": "m5",
+          "track_offset_um": -110.0,
+          "transition_offset_um": 0.0
+        }
+      ]
+    },
+    "name": "U16_P9_G8/VDD",
+    "stage": "power"
+  },
+  "last_conflict_diagnosis": {
+    "blocked": "P13_12",
+    "candidate": {
+      "shift_um": -11.0,
+      "trunk_um": 4925.0
+    },
+    "checkpoint": "internal_58_G8.mag",
+    "examined": [
+      {
+        "count": 62,
+        "m2_available": false,
+        "m4_available": false,
+        "m5_available": false
+      },
+      {
+        "count": 61,
+        "m2_available": false,
+        "m4_available": false,
+        "m5_available": false
+      },
+      {
+        "count": 60,
+        "m2_available": false,
+        "m4_available": false,
+        "m5_available": false
+      },
+      {
+        "count": 59,
+        "m2_available": false,
+        "m4_available": false,
+        "m5_available": false
+      }
+    ],
+    "mode": "metal2/metal3"
+  },
+  "last_modified": "2026-12-02T07:17:20.658211",
+  "lower_internal_preserved": 45,
+  "lower_preserved": 54,
+  "original_seed_sha256": "cc938691b7038b08f38085bc7c4ef325f0ed2384a0406ef146641afc57d6a3a3",
+  "power_linked": true,
+  "power_taps": [
+    "U16_G8/VDD",
+    "U16_G8/GND",
+    "U16_G9/VDD",
+    "U16_G9/GND",
+    "U16_G10/VDD",
+    "U16_G10/GND",
+    "U16_G11/VDD",
+    "U16_G11/GND",
+    "U16_G12/VDD",
+    "U16_G12/GND",
+    "U16_G13/VDD",
+    "U16_G13/GND",
+    "U16_G14/VDD",
+    "U16_G14/GND",
+    "U16_G15/VDD",
+    "U16_G15/GND",
+    "U16_P8/VDD",
+    "U16_P8/GND",
+    "U16_P9/VDD",
+    "U16_P9/GND",
+    "U16_P10/VDD",
+    "U16_P10/GND",
+    "U16_P11/VDD",
+    "U16_P11/GND",
+    "U16_P12/VDD",
+    "U16_P12/GND",
+    "U16_P13/VDD",
+    "U16_P13/GND",
+    "U16_P14/VDD",
+    "U16_P14/GND",
+    "U16_P15/VDD",
+    "U16_P15/GND"
+  ],
+  "priority_nets": [
+    "P13_12",
+    "P15",
+    "P12",
+    "P13",
+    "G13_12",
+    "P14"
+  ],
+  "recoveries": [
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_01",
+      "from_count": 64,
+      "priority_net": "P14",
+      "to_count": 50
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_02",
+      "from_count": 59,
+      "priority_net": "G13_12",
+      "to_count": 44
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_03",
+      "from_count": 64,
+      "priority_net": "P13",
+      "to_count": 60
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_04",
+      "from_count": 61,
+      "priority_net": "P12",
+      "to_count": 44
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_05",
+      "from_count": 65,
+      "priority_net": "P15",
+      "to_count": 58
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_06",
+      "from_count": 63,
+      "priority_net": "P13_12",
+      "to_count": 58
+    }
+  ],
+  "routed_internal": [
+    "G14_0",
+    "P15_8",
+    "P10_G9_8",
+    "P11_10_G9_8",
+    "P11_G10",
+    "G12_0",
+    "G13_0",
+    "G14_8",
+    "G15_8",
+    "G13_8",
+    "P13_8",
+    "P14_8",
+    "G12_8_P13_12",
+    "P12_G11_8",
+    "P13_G12",
+    "P14_G13_8",
+    "G10_8",
+    "P12_8",
+    "P14_G13_12",
+    "P15_14_G13_12",
+    "P15_G14",
+    "P8_G7_0",
+    "G15_12",
+    "P8",
+    "P11_8_G7_0",
+    "P9_8",
+    "P15_12_G11_8",
+    "P9_G8",
+    "G11_10",
+    "G15_14",
+    "G10_0",
+    "G11_0",
+    "P11_8",
+    "G12_8",
+    "P15_12",
+    "P15_8_G7_0",
+    "P10_8_G7_0",
+    "G9_8",
+    "G8_0",
+    "P9",
+    "P10_8",
+    "P12_8_G7_0",
+    "G15",
+    "G9",
+    "P12",
+    "P13",
+    "G13_12",
+    "P14",
+    "P15_14",
+    "P13_8_G7_0",
+    "G11_8",
+    "G13",
+    "G11",
+    "P11_10",
+    "P14_8_G7_0",
+    "G9_0",
+    "P9_G7_0",
+    "G8",
+    "P13_12",
+    "P15",
+    "G14",
+    "G14_12",
+    "G10",
+    "P10",
+    "P11",
+    "G12",
+    "G7_0"
+  ],
+  "routed_io": [
+    "A8",
+    "B8",
+    "A9",
+    "B9",
+    "A10",
+    "B10",
+    "A11",
+    "B11",
+    "A12",
+    "B12",
+    "A13",
+    "B13",
+    "A14",
+    "B14",
+    "A15",
+    "B15",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "Cout"
+  ],
+  "scope": "DRC/extraction routing only, not LVS",
+  "source_sha256": {
+    "AND.mag": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+    "NAND.mag": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+    "NOR.mag": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+    "OR.mag": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+    "XOR.mag": "87f14387af3b87c3f6e626f86af68193c0177132e0034442c7f97cb9df30b152",
+    "inverter.mag": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8"
+  },
+  "status": "STOPPED_NO_VERIFIED_ROUTE",
+  "upper_placed": 75
+}

@@ -1,0 +1,43 @@
+{
+  "source_file": "8_bit_Sklansky_Tree_Adder_Extension__11_22_2026__12_36_14_PM.cv",
+  "inputs": [
+    "A4",
+    "B4",
+    "A5",
+    "B5",
+    "A6",
+    "B6",
+    "A7",
+    "B7",
+    "G3_0",
+    "P3_0"
+  ],
+  "outputs": [
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "G7_0",
+    "P7_0"
+  ],
+  "output_order_in_cv": [
+    "G7_0",
+    "P7_0",
+    "S7",
+    "S6",
+    "S5",
+    "S4"
+  ],
+  "gate_counts": {
+    "AndGate": 16,
+    "OrGate": 8,
+    "XorGate": 8
+  },
+  "independent_extension_combinations": 1024,
+  "logical_8bit_combinations": 65536,
+  "boolean_failures": 0,
+  "nonoptimal_paths": {
+    "G5_0": "G5_4 + P5_4*G4_0 instead of G5_4 + P5_4*G3_0",
+    "G6_0": "G6_4 + P6*G5_0 (extra serial dependency) instead of G6_4 + P6_4*G3_0"
+  }
+}

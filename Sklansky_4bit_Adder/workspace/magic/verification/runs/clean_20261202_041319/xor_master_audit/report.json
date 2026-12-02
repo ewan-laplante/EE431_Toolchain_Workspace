@@ -1,0 +1,74 @@
+{
+  "power": {
+    "passed": true,
+    "subckt_ports": [
+      "a",
+      "b",
+      "y",
+      "vdd",
+      "gnd"
+    ],
+    "nand_power_nodes": [
+      {
+        "instance": "XNAND_0",
+        "VDD": "vdd",
+        "GND": "gnd"
+      },
+      {
+        "instance": "XNAND_1",
+        "VDD": "vdd",
+        "GND": "gnd"
+      },
+      {
+        "instance": "XNAND_2",
+        "VDD": "vdd",
+        "GND": "gnd"
+      },
+      {
+        "instance": "XNAND_3",
+        "VDD": "vdd",
+        "GND": "gnd"
+      }
+    ],
+    "issues": []
+  },
+  "logic": {
+    "passed": true,
+    "issues": [],
+    "nand_signal_nodes": {
+      "nand_0": {
+        "a": "a",
+        "b": "b",
+        "y": "nand_2/a"
+      },
+      "nand_1": {
+        "a": "a",
+        "b": "nand_2/a",
+        "y": "nand_3/a"
+      },
+      "nand_2": {
+        "a": "nand_2/a",
+        "b": "b",
+        "y": "nand_3/b"
+      },
+      "nand_3": {
+        "a": "nand_3/a",
+        "b": "nand_3/b",
+        "y": "y"
+      }
+    },
+    "xor_ports": [
+      "a",
+      "b",
+      "y",
+      "vdd",
+      "gnd"
+    ],
+    "canonical_equations": [
+      "t=NAND(A,B)",
+      "u=NAND(A,t)",
+      "v=NAND(t,B)",
+      "Y=NAND(u,v)"
+    ]
+  }
+}

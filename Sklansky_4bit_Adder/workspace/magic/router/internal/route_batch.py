@@ -22,6 +22,9 @@ from dataclasses import dataclass
 
 from layout_data import (CELL_NAMES, TOP, SCALE, Terminal, read_layout,
                          read_placement, signal_nets, fmtum, boxpaint)
+# Direct script execution also needs the shared module in magic/router/.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from contact_recipe import terminal_escape_layers
 from spice_check import check
 
 HERE = Path(__file__).resolve().parent
@@ -148,16 +151,10 @@ def paint_route(net:str,points:list[Terminal],settings:CandidateSettings):
         y=p.y+settings.y_shift
         track_ys.append(y)
         commands.append(f'# terminal {p.inst}/{p.pin} on {p.layer}')
-        if p.layer=='poly':
-            put('polycont',square(p.x,p.y,17))
-            put('viali',square(p.x,p.y,18))
-        elif p.layer=='locali':
-            put('viali',square(p.x,p.y,18))
-        elif p.layer!='metal1':
-            raise ValueError(f'No route escape recipe for {p.layer}: {p.inst}/{p.pin}')
-        put('metal1',square(p.x,p.y,20))
-        put('via1',square(p.x,p.y,18))
-        put('metal2',square(p.x,p.y,22))
+        # Contact surround recipe shared by internal and I/O routing.
+        # Saved candidates must still pass forced full-area DRC + extraction.
+        for layer,half in terminal_escape_layers(p.layer):
+            put(layer,square(p.x,p.y,half))
         if settings.y_shift:
             put('metal2',segment(p.x,p.y,p.x,y,10))
         put('metal2',segment(p.x,y,bx,y,10))
@@ -204,7 +201,8 @@ def audit_magic(work:Path, cell:str, outprefix:str, magic:str,rc:Path,timeout:in
     # while reloading the exact saved geometry returned 0.
     script='\n'.join([
         f'load {cell}', 'select top cell', 'expand',
-        'drc style drc(full)', 'drc catchup',
+        'drc style drc(full)',
+        'box values -500um -200um 1400um 1100um', 'drc check', 'drc catchup',
         'set issues [drc list count total]', 'puts "FRESH_DRC_ERRORS: $issues"',
         'if {$issues == 0} {',
         '  extract all', '  ext2spice lvs',

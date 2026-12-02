@@ -1,0 +1,53 @@
+magic
+tech sky130A
+timestamp 1795404796
+<< error_s >>
+rect 1849 -50 2000 -32
+rect 1849 -64 2014 -60
+<< poly >>
+rect 3293 1661 3395 1669
+rect 3293 1641 3303 1661
+rect 3328 1641 3395 1661
+rect 3293 1633 3395 1641
+rect 429 769 753 907
+rect 1165 640 1728 838
+<< polycont >>
+rect 3303 1641 3328 1661
+<< locali >>
+rect 2248 1667 2472 1671
+rect 2248 1661 3347 1667
+rect 2248 1641 3303 1661
+rect 3328 1641 3347 1661
+rect 2248 1634 3347 1641
+rect 2248 1242 2472 1634
+rect 3548 1611 3830 1678
+rect 1452 1165 2472 1242
+rect 1452 1159 2412 1165
+<< metal1 >>
+rect 273 2754 1609 2811
+rect 273 2287 3692 2754
+rect 273 2024 1609 2287
+rect 276 -60 1849 219
+rect 2988 -60 3646 1287
+rect 276 -271 3646 -60
+rect 1074 -408 3646 -271
+use inverter  inverter_0
+timestamp 1790800183
+transform 1 0 3300 0 1 1650
+box -650 -600 800 950
+use NOR  NOR_0
+timestamp 1794605781
+transform 1 0 650 0 1 1200
+box -700 -1250 1350 1200
+<< labels >>
+rlabel poly 495 810 590 856 1 A
+port 2 n signal input
+rlabel poly 1377 684 1551 765 1 B
+port 4 n signal input
+rlabel metal1 768 2520 1108 2627 1 VDD
+port 1 n power bidirectional
+rlabel metal1 3045 -336 3526 -170 1 GND
+port 5 n ground bidirectional
+rlabel locali 3674 1631 3785 1662 1 Y
+port 3 n signal output
+<< end >>

@@ -1,0 +1,60 @@
+
+Magic 8.3 revision 503 - Compiled on Wed Dec  4 02:02:58 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.504-0-gb9bcc58
+Cell Sklansky_4bit_IO_Routed read from current working directory
+Scaled magic input cell Sklansky_4bit_IO_Routed geometry by factor of 2
+Cell AND read from current working directory
+Scaled magic input cell AND geometry by factor of 2
+Cell NAND read from current working directory
+Scaled magic input cell NAND geometry by factor of 2
+Cell inverter read from current working directory
+Scaled magic input cell inverter geometry by factor of 2
+Cell XOR read from current working directory
+Scaled magic input cell XOR geometry by factor of 2
+Cell OR read from current working directory
+Scaled magic input cell OR geometry by factor of 2
+Cell NOR read from current working directory
+Scaled magic input cell NOR geometry by factor of 2
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+Usage:  port [option], where [option] is one of:
+    class	[type]		get [set] port class type
+    use	[type]		get [set] port use type
+    shape	[type]		get [set] port shape type
+    index	[number]	get [set] port number
+    equivalent [number]	make port equivalent to another port
+    exists			report if a label is a port or not
+    connections [dir...]	get [set] port connection directions
+    first			report the lowest port number used
+    next [number]		report the next port number used
+    last			report the highest port number used
+    make [index] [dir...]	turn a label into a port
+    makeall [index] [dir]	turn all labels into ports
+    name			report the port name
+    remove			turn a port back into a label
+    renumber		renumber all ports
+    help			print this help information
+    <index> <directions>
+PORT_CHECK_ERRORS: 0
+PORT_CHECK_INFO: Magic returned an empty result
+DRC_COUNT: 0
+Extracting NAND into NAND.ext:
+Extracting inverter into inverter.ext:
+Extracting AND into AND.ext:
+Extracting XOR into XOR.ext:
+Extracting NOR into NOR.ext:
+Extracting OR into OR.ext:
+Extracting Sklansky_4bit_IO_Routed into Sklansky_4bit_IO_Routed.ext:
+exttospice finished.
+EXT_COMPLETE

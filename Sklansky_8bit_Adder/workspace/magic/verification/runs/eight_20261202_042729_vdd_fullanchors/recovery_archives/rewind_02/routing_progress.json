@@ -1,0 +1,218 @@
+{
+  "attempts": {
+    "signal:G4": {
+      "layer": "metal4",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 1161,
+        "future_terminal": 0
+      },
+      "trials": 1,
+      "trunk_um": 1940.0
+    },
+    "signal:G4_0": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2560.0
+    },
+    "signal:G5": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1590.0
+    },
+    "signal:G5_0": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2910.0
+    },
+    "signal:G5_4": {
+      "attempted": 0,
+      "last": [],
+      "screened": {
+        "by_net": {},
+        "existing_wire": 1290,
+        "future_terminal": 0
+      }
+    },
+    "signal:G6": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {
+          "P5_4": 1
+        },
+        "existing_wire": 11,
+        "future_terminal": 1
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 1775.0
+    },
+    "signal:G6_0": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 3260.0
+    },
+    "signal:G6_4": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 3,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 2650.0
+    },
+    "signal:G7": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1595.0
+    },
+    "signal:G7_4": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2300.0
+    },
+    "signal:G7_6": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1950.0
+    },
+    "signal:P6": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 3,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 2230.0
+    },
+    "signal:P7_4": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2030.0
+    },
+    "signal:P7_6": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1770.0
+    },
+    "signal:n_AND_04": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1680.0
+    },
+    "signal:n_AND_05": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 3080.0
+    },
+    "signal:n_AND_06": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1680.0
+    },
+    "signal:n_AND_08": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2030.0
+    },
+    "signal:n_AND_11": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2380.0
+    },
+    "signal:n_AND_12": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2730.0
+    },
+    "signal:n_AND_13": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2035.0
+    },
+    "signal:n_AND_14": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2380.0
+    }
+  },
+  "created": "2026-12-02T04:27:29.853564",
+  "expected_new_internal": 28,
+  "expected_new_io": 14,
+  "expected_upper_supply_taps": 64,
+  "failed": {
+    "details": {
+      "attempted": 0,
+      "last": [],
+      "screened": {
+        "by_net": {},
+        "existing_wire": 1290,
+        "future_terminal": 0
+      }
+    },
+    "name": "G5_4",
+    "stage": "signal"
+  },
+  "last_modified": "2026-12-02T04:49:57.699250",
+  "lower_internal_preserved": 17,
+  "lower_preserved": 22,
+  "original_seed_sha256": "9b8112db05a8b5ad30b21fe907e486cf3bca18ee746b1abb4a4b75db1bc40d7b",
+  "power_linked": false,
+  "power_taps": [],
+  "priority_nets": [
+    "P6"
+  ],
+  "recoveries": [
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_8bit_Adder/workspace/magic/verification/runs/eight_20261202_042729_g6m4_general/recovery_archives/rewind_01",
+      "from_count": 24,
+      "priority_net": "P6",
+      "to_count": 16
+    }
+  ],
+  "routed_internal": [
+    "G6_0",
+    "n_AND_04",
+    "n_AND_05",
+    "n_AND_06",
+    "n_AND_11",
+    "n_AND_12",
+    "n_AND_14",
+    "G5_0",
+    "G4_0",
+    "n_AND_08",
+    "n_AND_13",
+    "G7_4",
+    "G7_6",
+    "G5",
+    "G7",
+    "P7_4",
+    "P6",
+    "P7_6",
+    "G6",
+    "G6_4",
+    "G4"
+  ],
+  "routed_io": [],
+  "scope": "DRC/extraction routing only, not LVS",
+  "source_sha256": {
+    "AND.mag": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+    "NAND.mag": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+    "NOR.mag": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+    "OR.mag": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+    "XOR.mag": "87f14387af3b87c3f6e626f86af68193c0177132e0034442c7f97cb9df30b152",
+    "inverter.mag": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8"
+  },
+  "status": "STOPPED_NO_VERIFIED_ROUTE",
+  "upper_placed": 32
+}

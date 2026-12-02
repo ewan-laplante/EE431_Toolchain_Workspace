@@ -177,7 +177,8 @@ def run_magic(work,script,log,exe,rc,timeout):
 
 def audit(work,top,prefix,exe,rc,timeout):
     tcl='\n'.join((
-        f'load {top}', 'select top cell','expand','drc style drc(full)','drc catchup',
+        f'load {top}', 'select top cell','expand','drc style drc(full)',
+        'box values -500um -200um 1400um 1100um','drc check','drc catchup',
         'set count [drc list count total]', 'puts "PWR_DRC_COUNT: $count"',
         'if {$count > 0} { puts "PWR_DRC_FIRST: [drc list find 1]" }',
         'set pc_status [catch {port check} pc_value]',

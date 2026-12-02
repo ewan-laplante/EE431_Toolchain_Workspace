@@ -1,0 +1,25 @@
+{
+  "created": "2026-12-02T04:13:19",
+  "final_layout": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_041319/final_lvs/Sklansky_4bit_Power_Routed.mag",
+  "input_sha256": {
+    "master_sha256": {
+      "AND": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+      "NAND": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+      "NOR": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+      "OR": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+      "XOR": "87f14387af3b87c3f6e626f86af68193c0177132e0034442c7f97cb9df30b152",
+      "inverter": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8"
+    },
+    "reference_sha256": "894a3542d2205c7b04ed92c4b4980e36a277e0116cbc6f73d26cf45cbc55200f"
+  },
+  "lvs_report": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_041319/final_lvs/lvs_report.txt",
+  "stages": {
+    "drc_and_lvs": "PASS",
+    "internal": "PASS",
+    "io": "PASS",
+    "placement": "PASS",
+    "power": "PASS",
+    "repaired_xor": "PASS"
+  },
+  "status": "PASS_DRC_0_LVS_ALIGNED_REFERENCE"
+}

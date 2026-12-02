@@ -1,0 +1,24 @@
+{
+  "branch_shift_um": 0.0,
+  "candidate": 0,
+  "checkpoint": "checkpoints/after_01_G0.mag",
+  "drc_errors": 0,
+  "electrical": {
+    "checked_signal_nets": [
+      "g0"
+    ],
+    "connected_nodes": {
+      "g0": "s1/b"
+    },
+    "missing": [],
+    "opens": [],
+    "passed": true,
+    "power_shorts": [],
+    "scope": "signal-terminal connectivity only; NOT full LVS or full power/IO verification",
+    "shorts": []
+  },
+  "filtered": {},
+  "magic_candidates_run": 1,
+  "net": "G0",
+  "x_um": 95.0
+}

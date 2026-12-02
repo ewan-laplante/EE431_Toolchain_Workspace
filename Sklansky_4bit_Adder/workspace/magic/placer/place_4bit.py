@@ -240,6 +240,8 @@ def generate_tcl(gates: list[dict], x_pitch: int, y_pitch: int) -> str:
         'select top cell',
         'expand',
         'drc style drc(full)',
+        'box values -500um -200um 1400um 1100um',
+        'drc check',
         'drc catchup',
         'set drc_errors [drc list count total]',
         'puts "PLACEMENT_DRC_ERRORS: $drc_errors"',

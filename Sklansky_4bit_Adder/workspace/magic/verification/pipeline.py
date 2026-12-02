@@ -117,6 +117,9 @@ def stage_code(stage,run):
     target.mkdir(parents=True)
     for source in (ROOT/'router'/stage).glob('*.py'):
         shutil.copy2(source,target/source.name)
+    # Stage execution happens in isolated copies, not in magic/router/.
+    # Keep the shared contact recipe alongside each copied router.
+    shutil.copy2(ROOT/'router/contact_recipe.py',target/'contact_recipe.py')
     (target/'input').mkdir()
     return target
 
@@ -139,7 +142,8 @@ def audit_xor(run):
     for n in CELLS:shutil.copy2(ROOT/'cells'/f'{n}.mag',temp/f'{n}.mag')
     log=temp/'magic.log'
     output=run_magic(temp,[
-        'load XOR','select top cell','expand','drc style drc(full)','drc catchup',
+        'load XOR','select top cell','expand','drc style drc(full)',
+        'box values -500um -200um 1400um 1100um','drc check','drc catchup',
         'puts "MASTER_DRC: [drc list count total]"',
         'extract all','ext2spice lvs','ext2spice -o master_xor.spice',
         'puts "MASTER_EXTRACTED"','quit -noprompt'],log)
@@ -188,7 +192,8 @@ def verify_final(run,power_output):
     log=work/'magic_final.log'
     output=run_magic(work,[
        f'load {TOP}','select top cell','expand',
-       'drc style drc(full)','drc catchup',
+       'drc style drc(full)',
+       'box values -500um -200um 1400um 1100um','drc check','drc catchup',
        'puts "INDEPENDENT_FINAL_DRC: [drc list count total]"',
        'extract all','ext2spice lvs','ext2spice -o Sklansky4_layout_lvs.spice',
        'puts "FINAL_SPICE_EXTRACTED"','quit -noprompt'],log)

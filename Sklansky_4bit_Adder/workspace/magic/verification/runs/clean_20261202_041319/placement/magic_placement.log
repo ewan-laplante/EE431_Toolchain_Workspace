@@ -1,0 +1,55 @@
+
+Magic 8.3 revision 503 - Compiled on Wed Dec  4 02:02:58 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.504-0-gb9bcc58
+Cell Sklansky_4bit_Placed couldn't be read
+No such file or directory
+Creating new cell
+Cell XOR read from current working directory
+Scaled magic input cell XOR geometry by factor of 2
+PLACED S0 XOR stage=0 xy=0,700um
+Cell AND read from current working directory
+Scaled magic input cell AND geometry by factor of 2
+PLACED G0 AND stage=0 xy=0,600um
+PLACED P1 XOR stage=0 xy=0,500um
+PLACED G1 AND stage=0 xy=0,400um
+PLACED P2 XOR stage=0 xy=0,300um
+PLACED G2 AND stage=0 xy=0,200um
+PLACED P3 XOR stage=0 xy=0,100um
+PLACED G3 AND stage=0 xy=0,0um
+PLACED S1 XOR stage=1 xy=150,700um
+PLACED P1_0 AND stage=1 xy=150,600um
+PLACED P1_and_G0 AND stage=1 xy=150,500um
+PLACED P3_2 AND stage=1 xy=150,400um
+PLACED P3_and_G2 AND stage=1 xy=150,300um
+Cell OR read from current working directory
+Scaled magic input cell OR geometry by factor of 2
+PLACED G1_0 OR stage=2 xy=300,700um
+PLACED P3_0 AND stage=2 xy=300,600um
+PLACED G3_2 OR stage=2 xy=300,500um
+PLACED S2 XOR stage=3 xy=450,700um
+PLACED P2_and_G1_0 AND stage=3 xy=450,600um
+PLACED P3_2_and_G1_0 AND stage=3 xy=450,500um
+PLACED G2_0 OR stage=4 xy=600,700um
+PLACED G3_0 OR stage=4 xy=600,600um
+PLACED S3 XOR stage=5 xy=750,700um
+Cell NAND read from current working directory
+Scaled magic input cell NAND geometry by factor of 2
+Cell inverter read from current working directory
+Scaled magic input cell inverter geometry by factor of 2
+Cell NOR read from current working directory
+Scaled magic input cell NOR geometry by factor of 2
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+PLACEMENT_DRC_ERRORS: 0
+MAGIC_PLACEMENT_OK

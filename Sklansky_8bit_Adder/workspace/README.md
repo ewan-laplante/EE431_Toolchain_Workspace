@@ -1,181 +1,68 @@
-# 8-bit Sklansky Adder — EE431 Xschem / SKY130 Workspace
+# SKY130 Sklansky8 long-net overpass / collision-audit patch
 
-This is a **separate** project built from your uploaded **8-bit upper-half CircuitVerse extension** plus the previously tested 4-bit Sklansky block. It uses your corrected custom SKY130 AND, OR, XOR, NAND, NOR, and inverter schematics and symbols.
+Version: 2026-12-02. Intended base: route_8bit.py SHA256
+`1ccea4da0e51711f64b7b036d681ff1deed26d0624e2b08838dbf71e75995341`,
+shared.py SHA256
+`18667225fcab8c929f2e717c5266e5c724cefb370d596d52c45e005e7e2eacf2`.
 
-> **CircuitVerse audit:** The uploaded extension is logically correct for all 1,024 combinations of its ten inputs; the full 8-bit composition is correct for all 65,536 logical A/B combinations. Two gate chains (`G5_0` and `G6_0`) are unnecessarily long. The Xschem conversion intentionally preserves the original topology. See [docs/CV_AUDIT.md](docs/CV_AUDIT.md).
->
-> **Transistor-level status:** The earlier 4-bit block passed all 256 cases in your Docker container. This NEW 8-bit package has passed static verification and Python Boolean checks only. You still need to run Xschem/ngspice in your container to confirm electrical behavior.
+Root-cause evidence from the supplied checkpoint:
 
-## Directory layout
+- The 24-net checkpoint failed routing `P3_0` after 70 Magic attempts.
+  Extracted-connectivity reports showed shorts with `P5_4`, `P7_4`,
+  and in one trial even VDD.
+- The old router bypassed M2/M3 static-collision checks for `P3_0`
+  and `G3_0`. This allowed long, obviously crossed M2 candidates to
+  consume the attempt budget and fail extraction.
+- Geometric inspection of the supplied 24-net checkpoint finds a
+  collision-free (same-layer only, 0.30um clearance) M5 candidate for
+  `P3_0` at trunk X=1130um and `G3_0` at X=1460um.
+- This uses a conservative M2->M3->M4->M5 via stack at each terminal.
+  Magic must confirm DRC and extracted connectivity. The
+  geometry-only test does NOT establish physical legality.
 
-```text
-Sklansky_8bit_Adder/
-└── workspace/                         # Run commands from here
-    ├── sch/                           # Editable Xschem .sch and .sym files
-    │   ├── Sklansky_8bit_extension_custom_SKY130.sch / .sym
-    │   ├── Sklansky_8bit_custom_SKY130.sch / .sym
-    │   ├── Sklansky_8bit_extension_tb.sch
-    │   ├── Sklansky_8bit_tb_quick.sch
-    │   ├── Sklansky_8bit_tb_full.sch
-    │   ├── Sklansky_4bit_custom_SKY130.sch / .sym
-    │   ├── AND, OR, XOR, NAND, NOR, Inverter (.sch and .sym)
-    │   ├── TB_VSOURCE.sym, TB_SPICE_COMMANDS.sym
-    ├── scripts/                       # Runners and structural/Boolean/waveform checkers
-    ├── devices/                       # Portable minimal standard ipin/opin/iopin/lab_pin symbols
-    ├── docs/                          # CV audit, netlist connections and quick test patterns
-    ├── original_uploads/              # Original CV + verified custom cell copy
-    ├── simulation_results/            # Generated .spice, logs and raw output (not committed)
-    ├── layout/                        # Future Magic files
-    ├── xschemrc                      # Generated on first simulation/setup
-    └── README.md
-```
+Patch changes:
 
-## One-time setup (inside Docker)
+1. Adds `shared.route_m5_overpass` using Via4 and Metal5.
+2. Adds `shared.static_overlap_with_terminal_access`: it filters same-layer
+   collisions, but permits a *terminal-centered M2 pad* to overlap the
+   conductor already there. That exemption does not apply to long route
+   segments or to M3/M4/M5, and Magic extraction still rejects shorts.
+3. Removes the unconditional P3_0/G3_0 collision bypass.
+4. Selects M5 first for long horizontal spans (>=1400um, for this
+   design's 100 coordinate units per micrometer). Other nets retain
+   the M2/M3 -> M4 ordering, with M5 as a third fallback.
+5. Includes M5 in geometry-guided checkpoint recovery.
+6. Retains the existing full-layout Magic DRC and electrical extraction
+   audit before every candidate is accepted. Final 8-bit LVS is still
+   required. This patch does not claim a completed route.
 
-From the EE431 Git repository folder, unzip so the archive creates a sibling directory to `Sklansky_4bit_Adder`:
-
-```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace
-unzip Sklansky_8bit_Adder_Workspace.zip
-cd Sklansky_8bit_Adder/workspace
-python3 scripts/setup_sky130_symbols.py
-python3 scripts/configure_models.py
-```
-
-If your zip is outside this directory, provide its actual path to `unzip`. The setup script appends paths to a **project-local** `xschemrc`; it does not modify the global PDK configuration.
-
-## Task: Check the source CircuitVerse logic (no PDK required)
-
-**Working directory:** `Sklansky_8bit_Adder/workspace`
+Install from `Sklansky_8bit_Adder/workspace/` AFTER making a backup:
 
 ```bash
-python3 scripts/verify_cv_logic.py
-python3 scripts/verify_workspace.py
+sha256sum magic/router/route_8bit.py magic/router/shared.py
+cp magic/router/route_8bit.py magic/router/route_8bit.py.before_m5
+cp magic/router/shared.py magic/router/shared.py.before_m5
+unzip -o Sklansky8_M5_LongNet_Patch.zip
+python3 -m compileall -q magic/router
+python3 -m unittest discover -s magic/router -p 'test_*.py' -v
 ```
 
-Expected results:
-
-```text
-PASS: 1024 independent 8-bit extension input combinations
-PASS: 65536 full 8-bit logical combinations (CV extension + verified 4-bit equations)
-PASS: 32 extension gates, ...
-```
-
-## Task: Open visual schematics in Xschem
-
-**Working directory:** `Sklansky_8bit_Adder/workspace`
+Prefer testing on a COPY of the 24-net run, never on the original:
 
 ```bash
-xschem sch/Sklansky_8bit_extension_custom_SKY130.sch
-xschem sch/Sklansky_8bit_custom_SKY130.sch
-xschem sch/Sklansky_8bit_tb_quick.sch
-xschem sch/Sklansky_8bit_extension_tb.sch
+SRC=magic/verification/runs/eight_20261202_042729_g6m4_conflict
+DST=magic/verification/runs/eight_20261202_042729_g6m4_conflict_m5
+cp -a "$SRC" "$DST"
+set -o pipefail
+python3 magic/router/route_8bit.py --run "$DST" \
+  --max-signal-attempts 70 --max-io-attempts 90 --max-power-attempts 21 \
+  2>&1 | tee sklansky8_m5_longnet.log
 ```
 
-`Sklansky_8bit_extension_custom_SKY130.sch` is the **exact 32-gate CV conversion** with external `G3_0` and `P3_0` inputs. `Sklansky_8bit_custom_SKY130.sch` instantiates the lower 4-bit block and the extension, providing `S0..S7`, `G7_0` (carry-out) and `P7_0`. Both have `VDD` and `GND` ports.
+If the route fails, `routing_progress.json` and the candidate `.log`
+files in the copied run are authoritative. DO NOT replace a previously
+accepted checkpoint or assert LVS success without full validation.
 
-## Task: Run QUICK full 8-bit transistor-level verification (recommended first)
-
-**Working directory:** `Sklansky_8bit_Adder/workspace`
-
-```bash
-bash scripts/run_simulation.sh quick
-```
-
-or the compatibility wrapper:
-
-```bash
-bash scripts/run_exhaustive.sh --quick
-```
-
-This runs `docs/quick_test_vectors.csv` in order, including boundary conditions, long carry chains and seeded random pairs. The runner:
-
-1. Checks the package structure.
-2. Fixes Xschem symbol library paths and TT model path.
-3. Netlists the quick testbench into `simulation_results/`.
-4. Runs ngspice (1.8 V, 100 ns per test vector).
-5. Verifies driven A/B, eight sums, carry-out and group propagate.
-
-An expected successful result is `PASS: <N> quick transistor-level vectors; ...`.
-
-## Task: Test the EXTENSION independently (all 1,024 ten-input patterns)
-
-**Working directory:** `Sklansky_8bit_Adder/workspace`
-
-```bash
-bash scripts/run_simulation.sh extension
-```
-
-This drives `A4..B7` plus independent `G3_0,P3_0` input sources (so it also tests unusual combinations not possible from a true four-bit prefix block). It verifies six outputs. It does **not** connect a lower 4-bit block.
-
-## Task: FULL exhaustive 8-bit transistor-level run (65,536 patterns)
-
-**Working directory:** `Sklansky_8bit_Adder/workspace`
-
-```bash
-bash scripts/run_simulation.sh full
-```
-
-Or:
-
-```bash
-bash scripts/run_exhaustive.sh --full
-```
-
-**Warning:** 65,536 transistor-level test vectors at 100 ns each mean about 6.55 ms of simulated time. This can be slow and generate a very large waveform file; the script is opt-in and never runs in full mode by default. For rapid functional assurance use `verify_cv_logic.py` and the quick SPICE test.
-
-## Task: Re-check saved ngspice waveforms without rerunning simulation
-
-**Working directory:** `Sklansky_8bit_Adder/workspace`
-
-```bash
-python3 scripts/verify_waveforms.py simulation_results/sklansky8_quick_transient.dat --mode quick
-python3 scripts/verify_waveforms.py simulation_results/sklansky8_ext1024_transient.dat --mode extension
-python3 scripts/verify_waveforms.py simulation_results/sklansky8_full65536_transient.dat --mode full
-```
-
-Run only the command matching the file that your prior simulation generated. The waveform checker checks both the input stimulus and output logic at 50 ns after each vector boundary; it rejects ambiguous logic voltages.
-
-## Task: Troubleshooting
-
-**Missing symbols?**
-
-```bash
-python3 scripts/setup_sky130_symbols.py
-```
-
-The standard `devices/ipin.sym`, `devices/opin.sym`, `devices/iopin.sym`, and `devices/lab_pin.sym` are packaged locally. The SKY130 transistor symbols are located from your installed PDK.
-
-**Incorrect SKY130 SPICE model path?**
-
-```bash
-python3 scripts/configure_models.py /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice
-```
-
-**Simulation failure?**
-
-```bash
-tail -n 70 simulation_results/xschem_netlist.log
-tail -n 70 simulation_results/ngspice.log
-```
-
-**Regenerate or check the logic:**
-
-```bash
-python3 scripts/verify_cv_logic.py
-python3 scripts/verify_workspace.py
-```
-
-## Task: Back up workspace before layout / schematic edits
-
-From the **parent directory** `Sklansky_8bit_Adder/`:
-
-```bash
-tar -czf "workspace_backup_$(date +%Y%m%d_%H%M%S).tar.gz" workspace
-```
-
-## Notes on physical design
-
-Magic layouts, DRC, LVS, parasitic extraction and post-layout timing are **not** part of the files supplied. Put new Magic layouts in `layout/` and check LVS against the post-conversion custom gate hierarchy before making physical-performance claims.
-
-**Do not blindly replace the original `XOR.sch`:** this workspace already includes the previously corrected version that passed the 4-bit transistor-level test. A matching Magic layout must be validated separately.
+Offline evidence: 16 pre-existing/new Python tests passed and actual
+24-net geometry was replayed through the prefilters. No installed Magic
+or sky130A PDK was available in the patch-building environment.

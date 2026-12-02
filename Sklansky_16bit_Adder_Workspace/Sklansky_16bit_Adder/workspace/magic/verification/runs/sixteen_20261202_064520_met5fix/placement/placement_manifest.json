@@ -1,0 +1,12 @@
+{
+  "status": "PLACED_129_DRC_0",
+  "top": "Sklansky_16bit_Combined",
+  "lower8_sha256": "7d18e70e14caf5d6c6049e8613a2ebf3e7a9c4adf6aff47edca37f2dc5cb897c",
+  "preserved_gates": 54,
+  "new_gates": 75,
+  "total_gates": 129,
+  "upper_xschem_gates": 75,
+  "start_x_um": 4200,
+  "old_extent_right_um": 3857,
+  "upper_extension_sha256": "cfc1cadc8a13b4878d2c10704c61b8fde27c597d028d6c06e5b9e5d23b6d2d2e"
+}

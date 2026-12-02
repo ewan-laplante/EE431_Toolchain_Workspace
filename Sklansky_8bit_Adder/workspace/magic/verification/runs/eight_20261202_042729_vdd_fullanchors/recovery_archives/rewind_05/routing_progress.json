@@ -1,0 +1,802 @@
+{
+  "attempts": {
+    "signal:G4": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 955,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 1675.0
+    },
+    "signal:G4_0": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2560.0
+    },
+    "signal:G5": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1590.0
+    },
+    "signal:G5_0": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2910.0
+    },
+    "signal:G5_4": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {
+          "G3_0": 1
+        },
+        "existing_wire": 11,
+        "future_terminal": 1
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 2305.0
+    },
+    "signal:G6": {
+      "layer": "metal4",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 1161,
+        "future_terminal": 0
+      },
+      "trials": 1,
+      "trunk_um": 1770.0
+    },
+    "signal:G6_0": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 3260.0
+    },
+    "signal:G6_4": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 568,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 2810.0
+    },
+    "signal:G7": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 10,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 1595.0
+    },
+    "signal:G7_4": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2300.0
+    },
+    "signal:G7_6": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1950.0
+    },
+    "signal:P3_0": {
+      "attempted": 70,
+      "last": [
+        {
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [],
+                    "shorts": [
+                      {
+                        "logical_nets": {
+                          "p3_0": [
+                            "p3_0/y",
+                            "u_p7_0/b"
+                          ],
+                          "p5_4": [
+                            "u_p7_4/b",
+                            "u_p5_4/y",
+                            "u_n_and_12/b"
+                          ],
+                          "p7_4": [
+                            "u_p7_4/y",
+                            "u_n_and_14/a",
+                            "u_p7_0/a"
+                          ]
+                        },
+                        "node": "p3_0/y"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "index": 68
+        },
+        {
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [
+                      {
+                        "net": "p2",
+                        "node": "vdd"
+                      },
+                      {
+                        "net": "p3_0",
+                        "node": "vdd"
+                      },
+                      {
+                        "net": "p4",
+                        "node": "vdd"
+                      }
+                    ],
+                    "shorts": [
+                      {
+                        "logical_nets": {
+                          "p2": [
+                            "p2/y",
+                            "p3_2/b",
+                            "p2_and_g1_0/a",
+                            "s2/a"
+                          ],
+                          "p3_0": [
+                            "p3_0/y",
+                            "u_p7_0/b"
+                          ],
+                          "p4": [
+                            "u_p5_4/b",
+                            "u_n_and_11/a",
+                            "u_p4/y",
+                            "u_s4/a"
+                          ],
+                          "p7_6": [
+                            "u_p7_6/y",
+                            "u_n_and_08/a",
+                            "u_p7_4/a"
+                          ]
+                        },
+                        "node": "vdd"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "p2",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "p2_and_g1_0",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "p3_0",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "p3_2",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "s2",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_n_and_08",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_n_and_11",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p4",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p5_4",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p7_0",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p7_4",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p7_6",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_s4",
+                    "a"
+                  ]
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "index": 69
+        },
+        {
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [],
+                    "shorts": [
+                      {
+                        "logical_nets": {
+                          "p3_0": [
+                            "p3_0/y",
+                            "u_p7_0/b"
+                          ],
+                          "p5_4": [
+                            "u_p7_4/b",
+                            "u_p5_4/y",
+                            "u_n_and_12/b"
+                          ],
+                          "p7_4": [
+                            "u_p7_4/y",
+                            "u_n_and_14/a",
+                            "u_p7_0/a"
+                          ]
+                        },
+                        "node": "p3_0/y"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "index": 70
+        }
+      ],
+      "screened": {
+        "by_net": {
+          "B6": 9
+        },
+        "existing_wire": 0,
+        "future_terminal": 9
+      }
+    },
+    "signal:P4": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {
+          "G3_0": 10,
+          "G6": 33
+        },
+        "existing_wire": 967,
+        "future_terminal": 43
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 1600.0
+    },
+    "signal:P5": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 1044,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1760.0
+    },
+    "signal:P5_4": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {
+          "P3_0": 1
+        },
+        "existing_wire": 1,
+        "future_terminal": 1
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 2120.0
+    },
+    "signal:P6": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 4,
+        "future_terminal": 0
+      },
+      "shift_um": -6.0,
+      "trials": 1,
+      "trunk_um": 2230.0
+    },
+    "signal:P7": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 7,
+        "future_terminal": 0
+      },
+      "shift_um": 16.0,
+      "trials": 1,
+      "trunk_um": 2400.0
+    },
+    "signal:P7_4": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {
+          "P7_0": 31
+        },
+        "existing_wire": 257,
+        "future_terminal": 31
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1950.0
+    },
+    "signal:P7_6": {
+      "layer": "metal2/metal3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 567,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1930.0
+    },
+    "signal:n_AND_04": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1680.0
+    },
+    "signal:n_AND_05": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 3080.0
+    },
+    "signal:n_AND_06": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 1680.0
+    },
+    "signal:n_AND_08": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2030.0
+    },
+    "signal:n_AND_11": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2380.0
+    },
+    "signal:n_AND_12": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2730.0
+    },
+    "signal:n_AND_13": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2035.0
+    },
+    "signal:n_AND_14": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 2380.0
+    }
+  },
+  "created": "2026-12-02T04:27:29.853564",
+  "expected_new_internal": 28,
+  "expected_new_io": 14,
+  "expected_upper_supply_taps": 64,
+  "failed": {
+    "details": {
+      "attempted": 70,
+      "last": [
+        {
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [],
+                    "shorts": [
+                      {
+                        "logical_nets": {
+                          "p3_0": [
+                            "p3_0/y",
+                            "u_p7_0/b"
+                          ],
+                          "p5_4": [
+                            "u_p7_4/b",
+                            "u_p5_4/y",
+                            "u_n_and_12/b"
+                          ],
+                          "p7_4": [
+                            "u_p7_4/y",
+                            "u_n_and_14/a",
+                            "u_p7_0/a"
+                          ]
+                        },
+                        "node": "p3_0/y"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "index": 68
+        },
+        {
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [
+                      {
+                        "net": "p2",
+                        "node": "vdd"
+                      },
+                      {
+                        "net": "p3_0",
+                        "node": "vdd"
+                      },
+                      {
+                        "net": "p4",
+                        "node": "vdd"
+                      }
+                    ],
+                    "shorts": [
+                      {
+                        "logical_nets": {
+                          "p2": [
+                            "p2/y",
+                            "p3_2/b",
+                            "p2_and_g1_0/a",
+                            "s2/a"
+                          ],
+                          "p3_0": [
+                            "p3_0/y",
+                            "u_p7_0/b"
+                          ],
+                          "p4": [
+                            "u_p5_4/b",
+                            "u_n_and_11/a",
+                            "u_p4/y",
+                            "u_s4/a"
+                          ],
+                          "p7_6": [
+                            "u_p7_6/y",
+                            "u_n_and_08/a",
+                            "u_p7_4/a"
+                          ]
+                        },
+                        "node": "vdd"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "p2",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "p2_and_g1_0",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "p3_0",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "p3_2",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "s2",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_n_and_08",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_n_and_11",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p4",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p5_4",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p7_0",
+                    "b"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p7_4",
+                    "a"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_p7_6",
+                    "y"
+                  ]
+                },
+                {
+                  "node": "vdd",
+                  "supply_to_signal_short": [
+                    "u_s4",
+                    "a"
+                  ]
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "index": 69
+        },
+        {
+          "detail": {
+            "detail": {
+              "issues": [
+                {
+                  "signal": {
+                    "missing": [],
+                    "opens": [],
+                    "power_shorts": [],
+                    "shorts": [
+                      {
+                        "logical_nets": {
+                          "p3_0": [
+                            "p3_0/y",
+                            "u_p7_0/b"
+                          ],
+                          "p5_4": [
+                            "u_p7_4/b",
+                            "u_p5_4/y",
+                            "u_n_and_12/b"
+                          ],
+                          "p7_4": [
+                            "u_p7_4/y",
+                            "u_n_and_14/a",
+                            "u_p7_0/a"
+                          ]
+                        },
+                        "node": "p3_0/y"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "passed": false,
+              "signal_passed": false
+            },
+            "failure": "Extracted connectivity/port audit"
+          },
+          "index": 70
+        }
+      ],
+      "screened": {
+        "by_net": {
+          "B6": 9
+        },
+        "existing_wire": 0,
+        "future_terminal": 9
+      }
+    },
+    "name": "P3_0",
+    "stage": "signal"
+  },
+  "last_conflict_diagnosis": {
+    "blocked": "P3_0",
+    "candidate": {
+      "shift_um": 3.0,
+      "trunk_um": 1130.0
+    },
+    "checkpoint": "internal_25_P5.mag",
+    "examined": [],
+    "mode": "metal2/metal3"
+  },
+  "last_modified": "2026-12-02T04:59:03.540940",
+  "lower_internal_preserved": 17,
+  "lower_preserved": 22,
+  "original_seed_sha256": "9b8112db05a8b5ad30b21fe907e486cf3bca18ee746b1abb4a4b75db1bc40d7b",
+  "power_linked": false,
+  "power_taps": [],
+  "priority_nets": [
+    "P4",
+    "P5_4",
+    "G5_4",
+    "P6"
+  ],
+  "recoveries": [
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_8bit_Adder/workspace/magic/verification/runs/eight_20261202_042729_g6m4_general/recovery_archives/rewind_01",
+      "from_count": 24,
+      "priority_net": "P6",
+      "to_count": 16
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_8bit_Adder/workspace/magic/verification/runs/eight_20261202_042729_g6m4_general/recovery_archives/rewind_02",
+      "from_count": 21,
+      "priority_net": "G5_4",
+      "to_count": 13
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_8bit_Adder/workspace/magic/verification/runs/eight_20261202_042729_g6m4_conflict/recovery_archives/rewind_03",
+      "from_count": 22,
+      "priority_net": "P5_4",
+      "to_count": 17
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_8bit_Adder/workspace/magic/verification/runs/eight_20261202_042729_g6m4_conflict/recovery_archives/rewind_04",
+      "from_count": 23,
+      "priority_net": "P4",
+      "to_count": 19
+    }
+  ],
+  "routed_internal": [
+    "G6_0",
+    "n_AND_04",
+    "n_AND_05",
+    "n_AND_06",
+    "n_AND_11",
+    "n_AND_12",
+    "n_AND_14",
+    "G5_0",
+    "G4_0",
+    "n_AND_08",
+    "n_AND_13",
+    "G7_4",
+    "G7_6",
+    "G5_4",
+    "P6",
+    "G5",
+    "G7",
+    "P5_4",
+    "P7_4",
+    "P4",
+    "P7_6",
+    "G6",
+    "G6_4",
+    "G4",
+    "P5",
+    "P7"
+  ],
+  "routed_io": [],
+  "scope": "DRC/extraction routing only, not LVS",
+  "source_sha256": {
+    "AND.mag": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+    "NAND.mag": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+    "NOR.mag": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+    "OR.mag": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+    "XOR.mag": "87f14387af3b87c3f6e626f86af68193c0177132e0034442c7f97cb9df30b152",
+    "inverter.mag": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8"
+  },
+  "status": "STOPPED_NO_VERIFIED_ROUTE",
+  "upper_placed": 32
+}

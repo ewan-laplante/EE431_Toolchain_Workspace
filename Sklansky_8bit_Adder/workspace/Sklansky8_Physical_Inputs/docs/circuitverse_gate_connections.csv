@@ -1,0 +1,33 @@
+gate_kind,original_label,input1,input2,output_net,circuitverse_gate_index,depth
+AndGate,G4,A4,B4,G4,0,1
+AndGate,G5,A5,B5,G5,1,1
+AndGate,G6,A6,B6,G6,2,1
+AndGate,G7,A7,B7,G7,3,1
+AndGate,P5 & G4,P5,G4,n_AND_04,4,2
+AndGate,P6 & G 5:0,P6,G5_0,n_AND_05,5,6
+AndGate,P7 & G6,P7,G6,n_AND_06,6,2
+AndGate,P 7:6,P7,P6,P7_6,7,2
+AndGate,P 7:6 & G 5:4,P7_6,G5_4,n_AND_08,8,4
+AndGate,P 7:4,P7_6,P5_4,P7_4,9,3
+AndGate,P 5:4,P5,P4,P5_4,10,2
+AndGate,P4 & G 3:0,P4,G3_0,n_AND_11,11,2
+AndGate,G 4:0 & P 5:4,G4_0,P5_4,n_AND_12,12,4
+AndGate,P6 & G 5:4,P6,G5_4,n_AND_13,13,4
+AndGate,P 7:4 & G 3:0,P7_4,G3_0,n_AND_14,14,4
+AndGate,P 7:0,P7_4,P3_0,P7_0,15,4
+OrGate,G 5:4,G5,n_AND_04,G5_4,0,3
+OrGate,G 6:0,G6_4,n_AND_05,G6_0,1,7
+OrGate,G 7:6,G7,n_AND_06,G7_6,2,3
+OrGate,G 7:4,G7_6,n_AND_08,G7_4,3,5
+OrGate,G 4:0,G4,n_AND_11,G4_0,4,3
+OrGate,G 5:0,G5_4,n_AND_12,G5_0,5,5
+OrGate,G 6:4,G6,n_AND_13,G6_4,6,5
+OrGate,G 7:0,G7_4,n_AND_14,G7_0,7,6
+XorGate,P4,A4,B4,P4,0,1
+XorGate,P5,A5,B5,P5,1,1
+XorGate,P6,A6,B6,P6,2,1
+XorGate,P7,A7,B7,P7,3,1
+XorGate,S5,P5,G4_0,S5,4,4
+XorGate,S6,P6,G5_0,S6,5,6
+XorGate,S7,P7,G6_0,S7,6,8
+XorGate,S4,P4,G3_0,S4,7,2

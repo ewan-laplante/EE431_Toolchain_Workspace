@@ -20,6 +20,9 @@ import sys
 from collections import Counter
 
 from layout_data import CELL_NAMES, TOP, SCALE, read_placement, read_layout, signal_nets, boxpaint
+# Direct script execution also needs the shared module in magic/router/.
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from contact_recipe import terminal_escape_layers
 from spice_check import check, parse_spice, logical_pins
 
 HERE=Path(__file__).resolve().parent
@@ -122,16 +125,10 @@ def paint_candidate(name,pts,trunk,dy,pady,port_index):
         y=p.y+dy
         ys.append(y)
         cmd.append(f'# Gate terminal {p.inst}/{p.pin} (on {p.layer})')
-        if p.layer=='poly':
-            put('polycont',square(p.x,p.y,17))
-            put('viali',square(p.x,p.y,18))
-        elif p.layer=='locali':
-            put('viali',square(p.x,p.y,18))
-        elif p.layer!='metal1':
-            raise ValueError(f'Unroutable pin layer {p.layer}: {p.inst}/{p.pin}')
-        put('metal1',square(p.x,p.y,20))
-        put('via1',square(p.x,p.y,18))
-        put('metal2',square(p.x,p.y,22))
+        # Contact surround recipe shared by internal and I/O routing.
+        # Saved candidates must still pass forced full-area DRC + extraction.
+        for layer,half in terminal_escape_layers(p.layer):
+            put(layer,square(p.x,p.y,half))
         if dy:put('metal2',segment(p.x,p.y,p.x,y,10))
         put('metal2',segment(p.x,y,trunk,y,10))
         put('metal2',square(trunk,y,27))
@@ -172,7 +169,8 @@ def magic(work,script,log,executable,rc,timeout):
 def audit(work,cell,prefix,executable,rc,timeout):
     spice=prefix+'.spice'; log=work/(prefix+'.log')
     script='\n'.join([f'load {cell}','select top cell','expand',
-        'drc style drc(full)','drc catchup',
+        'drc style drc(full)',
+        'box values -500um -200um 1400um 1100um','drc check','drc catchup',
         # Some Magic 8.3 builds return an empty Tcl result for a successful
         # `port check` (including before any top-level ports exist).  Treat an
         # empty result as zero, but never swallow Tcl errors or nonnumeric data.
