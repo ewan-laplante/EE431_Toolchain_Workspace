@@ -1,0 +1,949 @@
+{
+  "candidate_attempts": [
+    {
+      "candidate": 1,
+      "contact": [
+        110,
+        670,
+        140,
+        690
+      ],
+      "contact_geometry": {
+        "NAND_0_transform": [
+          0,
+          950
+        ],
+        "candidate_rect": [
+          110,
+          670,
+          140,
+          690
+        ],
+        "inserted": "rect 110 670 140 690",
+        "locali_rectangles_intersecting": [
+          [
+            100,
+            650,
+            950,
+            720
+          ]
+        ],
+        "nand0_poly_rectangles_intersecting": [
+          [
+            100,
+            450,
+            150,
+            900
+          ]
+        ]
+      },
+      "folder": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_01",
+      "power_edits": {
+        "GND": {
+          "coordinate": [
+            1300,
+            -1000
+          ],
+          "metal1_rectangles": [
+            [
+              800,
+              -1150,
+              1850,
+              -850
+            ]
+          ],
+          "new": "rlabel metal1 1300 -1000 1300 -1000 7 GND",
+          "old": "rlabel space 3120 -1000 3120 -1000 7 GND"
+        },
+        "VDD": {
+          "coordinate": [
+            1250,
+            2750
+          ],
+          "metal1_rectangles": [
+            [
+              1100,
+              2600,
+              1800,
+              2900
+            ]
+          ],
+          "new": "rlabel metal1 1250 2750 1250 2750 7 VDD",
+          "old": "rlabel space 3210 2780 3210 2780 7 VDD"
+        }
+      },
+      "status": "XOR_CONNECTION_FAILED",
+      "xor_logic": {
+        "canonical_equations": [
+          "t=NAND(A,B)",
+          "u=NAND(A,t)",
+          "v=NAND(t,B)",
+          "Y=NAND(u,v)"
+        ],
+        "issues": [
+          "NAND_0/A: extracted 'nand_2/a'; expected 'a'"
+        ],
+        "nand_signal_nodes": {
+          "nand_0": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_2/a"
+          },
+          "nand_1": {
+            "a": "a",
+            "b": "nand_2/a",
+            "y": "nand_3/a"
+          },
+          "nand_2": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_3/b"
+          },
+          "nand_3": {
+            "a": "nand_3/a",
+            "b": "nand_3/b",
+            "y": "y"
+          }
+        },
+        "passed": false,
+        "xor_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      },
+      "xor_magic": {
+        "drc": 0,
+        "first_error": null,
+        "log": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_01/XOR_magic.log",
+        "passed": true,
+        "return_code": 0,
+        "spice": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_01/xor_extracted.spice"
+      },
+      "xor_power": {
+        "issues": [],
+        "nand_power_nodes": [
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_0"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_1"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_2"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_3"
+          }
+        ],
+        "passed": true,
+        "subckt_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      }
+    },
+    {
+      "candidate": 2,
+      "contact": [
+        110,
+        665,
+        140,
+        695
+      ],
+      "contact_geometry": {
+        "NAND_0_transform": [
+          0,
+          950
+        ],
+        "candidate_rect": [
+          110,
+          665,
+          140,
+          695
+        ],
+        "inserted": "rect 110 665 140 695",
+        "locali_rectangles_intersecting": [
+          [
+            100,
+            650,
+            950,
+            720
+          ]
+        ],
+        "nand0_poly_rectangles_intersecting": [
+          [
+            100,
+            450,
+            150,
+            900
+          ]
+        ]
+      },
+      "folder": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_02",
+      "power_edits": {
+        "GND": {
+          "coordinate": [
+            1300,
+            -1000
+          ],
+          "metal1_rectangles": [
+            [
+              800,
+              -1150,
+              1850,
+              -850
+            ]
+          ],
+          "new": "rlabel metal1 1300 -1000 1300 -1000 7 GND",
+          "old": "rlabel space 3120 -1000 3120 -1000 7 GND"
+        },
+        "VDD": {
+          "coordinate": [
+            1250,
+            2750
+          ],
+          "metal1_rectangles": [
+            [
+              1100,
+              2600,
+              1800,
+              2900
+            ]
+          ],
+          "new": "rlabel metal1 1250 2750 1250 2750 7 VDD",
+          "old": "rlabel space 3210 2780 3210 2780 7 VDD"
+        }
+      },
+      "status": "XOR_CONNECTION_FAILED",
+      "xor_logic": {
+        "canonical_equations": [
+          "t=NAND(A,B)",
+          "u=NAND(A,t)",
+          "v=NAND(t,B)",
+          "Y=NAND(u,v)"
+        ],
+        "issues": [
+          "NAND_0/A: extracted 'nand_2/a'; expected 'a'"
+        ],
+        "nand_signal_nodes": {
+          "nand_0": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_2/a"
+          },
+          "nand_1": {
+            "a": "a",
+            "b": "nand_2/a",
+            "y": "nand_3/a"
+          },
+          "nand_2": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_3/b"
+          },
+          "nand_3": {
+            "a": "nand_3/a",
+            "b": "nand_3/b",
+            "y": "y"
+          }
+        },
+        "passed": false,
+        "xor_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      },
+      "xor_magic": {
+        "drc": 0,
+        "first_error": null,
+        "log": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_02/XOR_magic.log",
+        "passed": true,
+        "return_code": 0,
+        "spice": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_02/xor_extracted.spice"
+      },
+      "xor_power": {
+        "issues": [],
+        "nand_power_nodes": [
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_0"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_1"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_2"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_3"
+          }
+        ],
+        "passed": true,
+        "subckt_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      }
+    },
+    {
+      "candidate": 3,
+      "contact": [
+        110,
+        660,
+        140,
+        700
+      ],
+      "contact_geometry": {
+        "NAND_0_transform": [
+          0,
+          950
+        ],
+        "candidate_rect": [
+          110,
+          660,
+          140,
+          700
+        ],
+        "inserted": "rect 110 660 140 700",
+        "locali_rectangles_intersecting": [
+          [
+            100,
+            650,
+            950,
+            720
+          ]
+        ],
+        "nand0_poly_rectangles_intersecting": [
+          [
+            100,
+            450,
+            150,
+            900
+          ]
+        ]
+      },
+      "folder": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_03",
+      "power_edits": {
+        "GND": {
+          "coordinate": [
+            1300,
+            -1000
+          ],
+          "metal1_rectangles": [
+            [
+              800,
+              -1150,
+              1850,
+              -850
+            ]
+          ],
+          "new": "rlabel metal1 1300 -1000 1300 -1000 7 GND",
+          "old": "rlabel space 3120 -1000 3120 -1000 7 GND"
+        },
+        "VDD": {
+          "coordinate": [
+            1250,
+            2750
+          ],
+          "metal1_rectangles": [
+            [
+              1100,
+              2600,
+              1800,
+              2900
+            ]
+          ],
+          "new": "rlabel metal1 1250 2750 1250 2750 7 VDD",
+          "old": "rlabel space 3210 2780 3210 2780 7 VDD"
+        }
+      },
+      "status": "XOR_CONNECTION_FAILED",
+      "xor_logic": {
+        "canonical_equations": [
+          "t=NAND(A,B)",
+          "u=NAND(A,t)",
+          "v=NAND(t,B)",
+          "Y=NAND(u,v)"
+        ],
+        "issues": [
+          "NAND_0/A: extracted 'nand_2/a'; expected 'a'"
+        ],
+        "nand_signal_nodes": {
+          "nand_0": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_2/a"
+          },
+          "nand_1": {
+            "a": "a",
+            "b": "nand_2/a",
+            "y": "nand_3/a"
+          },
+          "nand_2": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_3/b"
+          },
+          "nand_3": {
+            "a": "nand_3/a",
+            "b": "nand_3/b",
+            "y": "y"
+          }
+        },
+        "passed": false,
+        "xor_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      },
+      "xor_magic": {
+        "drc": 0,
+        "first_error": null,
+        "log": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_03/XOR_magic.log",
+        "passed": true,
+        "return_code": 0,
+        "spice": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_03/xor_extracted.spice"
+      },
+      "xor_power": {
+        "issues": [],
+        "nand_power_nodes": [
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_0"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_1"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_2"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_3"
+          }
+        ],
+        "passed": true,
+        "subckt_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      }
+    },
+    {
+      "candidate": 4,
+      "contact": [
+        105,
+        665,
+        145,
+        695
+      ],
+      "contact_geometry": {
+        "NAND_0_transform": [
+          0,
+          950
+        ],
+        "candidate_rect": [
+          105,
+          665,
+          145,
+          695
+        ],
+        "inserted": "rect 105 665 145 695",
+        "locali_rectangles_intersecting": [
+          [
+            100,
+            650,
+            950,
+            720
+          ]
+        ],
+        "nand0_poly_rectangles_intersecting": [
+          [
+            100,
+            450,
+            150,
+            900
+          ]
+        ]
+      },
+      "folder": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_04",
+      "power_edits": {
+        "GND": {
+          "coordinate": [
+            1300,
+            -1000
+          ],
+          "metal1_rectangles": [
+            [
+              800,
+              -1150,
+              1850,
+              -850
+            ]
+          ],
+          "new": "rlabel metal1 1300 -1000 1300 -1000 7 GND",
+          "old": "rlabel space 3120 -1000 3120 -1000 7 GND"
+        },
+        "VDD": {
+          "coordinate": [
+            1250,
+            2750
+          ],
+          "metal1_rectangles": [
+            [
+              1100,
+              2600,
+              1800,
+              2900
+            ]
+          ],
+          "new": "rlabel metal1 1250 2750 1250 2750 7 VDD",
+          "old": "rlabel space 3210 2780 3210 2780 7 VDD"
+        }
+      },
+      "status": "XOR_CONNECTION_FAILED",
+      "xor_logic": {
+        "canonical_equations": [
+          "t=NAND(A,B)",
+          "u=NAND(A,t)",
+          "v=NAND(t,B)",
+          "Y=NAND(u,v)"
+        ],
+        "issues": [
+          "NAND_0/A: extracted 'nand_2/a'; expected 'a'"
+        ],
+        "nand_signal_nodes": {
+          "nand_0": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_2/a"
+          },
+          "nand_1": {
+            "a": "a",
+            "b": "nand_2/a",
+            "y": "nand_3/a"
+          },
+          "nand_2": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_3/b"
+          },
+          "nand_3": {
+            "a": "nand_3/a",
+            "b": "nand_3/b",
+            "y": "y"
+          }
+        },
+        "passed": false,
+        "xor_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      },
+      "xor_magic": {
+        "drc": 0,
+        "first_error": null,
+        "log": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_04/XOR_magic.log",
+        "passed": true,
+        "return_code": 0,
+        "spice": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_04/xor_extracted.spice"
+      },
+      "xor_power": {
+        "issues": [],
+        "nand_power_nodes": [
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_0"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_1"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_2"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_3"
+          }
+        ],
+        "passed": true,
+        "subckt_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      }
+    },
+    {
+      "candidate": 5,
+      "contact": [
+        105,
+        660,
+        145,
+        700
+      ],
+      "contact_geometry": {
+        "NAND_0_transform": [
+          0,
+          950
+        ],
+        "candidate_rect": [
+          105,
+          660,
+          145,
+          700
+        ],
+        "inserted": "rect 105 660 145 700",
+        "locali_rectangles_intersecting": [
+          [
+            100,
+            650,
+            950,
+            720
+          ]
+        ],
+        "nand0_poly_rectangles_intersecting": [
+          [
+            100,
+            450,
+            150,
+            900
+          ]
+        ]
+      },
+      "folder": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_05",
+      "power_edits": {
+        "GND": {
+          "coordinate": [
+            1300,
+            -1000
+          ],
+          "metal1_rectangles": [
+            [
+              800,
+              -1150,
+              1850,
+              -850
+            ]
+          ],
+          "new": "rlabel metal1 1300 -1000 1300 -1000 7 GND",
+          "old": "rlabel space 3120 -1000 3120 -1000 7 GND"
+        },
+        "VDD": {
+          "coordinate": [
+            1250,
+            2750
+          ],
+          "metal1_rectangles": [
+            [
+              1100,
+              2600,
+              1800,
+              2900
+            ]
+          ],
+          "new": "rlabel metal1 1250 2750 1250 2750 7 VDD",
+          "old": "rlabel space 3210 2780 3210 2780 7 VDD"
+        }
+      },
+      "status": "XOR_CONNECTION_FAILED",
+      "xor_logic": {
+        "canonical_equations": [
+          "t=NAND(A,B)",
+          "u=NAND(A,t)",
+          "v=NAND(t,B)",
+          "Y=NAND(u,v)"
+        ],
+        "issues": [
+          "NAND_0/A: extracted 'nand_2/a'; expected 'a'"
+        ],
+        "nand_signal_nodes": {
+          "nand_0": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_2/a"
+          },
+          "nand_1": {
+            "a": "a",
+            "b": "nand_2/a",
+            "y": "nand_3/a"
+          },
+          "nand_2": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_3/b"
+          },
+          "nand_3": {
+            "a": "nand_3/a",
+            "b": "nand_3/b",
+            "y": "y"
+          }
+        },
+        "passed": false,
+        "xor_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      },
+      "xor_magic": {
+        "drc": 0,
+        "first_error": null,
+        "log": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_05/XOR_magic.log",
+        "passed": true,
+        "return_code": 0,
+        "spice": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_05/xor_extracted.spice"
+      },
+      "xor_power": {
+        "issues": [],
+        "nand_power_nodes": [
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_0"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_1"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_2"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_3"
+          }
+        ],
+        "passed": true,
+        "subckt_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      }
+    },
+    {
+      "candidate": 6,
+      "contact": [
+        100,
+        660,
+        150,
+        710
+      ],
+      "contact_geometry": {
+        "NAND_0_transform": [
+          0,
+          950
+        ],
+        "candidate_rect": [
+          100,
+          660,
+          150,
+          710
+        ],
+        "inserted": "rect 100 660 150 710",
+        "locali_rectangles_intersecting": [
+          [
+            100,
+            650,
+            950,
+            720
+          ]
+        ],
+        "nand0_poly_rectangles_intersecting": [
+          [
+            100,
+            450,
+            150,
+            900
+          ]
+        ]
+      },
+      "folder": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_06",
+      "power_edits": {
+        "GND": {
+          "coordinate": [
+            1300,
+            -1000
+          ],
+          "metal1_rectangles": [
+            [
+              800,
+              -1150,
+              1850,
+              -850
+            ]
+          ],
+          "new": "rlabel metal1 1300 -1000 1300 -1000 7 GND",
+          "old": "rlabel space 3120 -1000 3120 -1000 7 GND"
+        },
+        "VDD": {
+          "coordinate": [
+            1250,
+            2750
+          ],
+          "metal1_rectangles": [
+            [
+              1100,
+              2600,
+              1800,
+              2900
+            ]
+          ],
+          "new": "rlabel metal1 1250 2750 1250 2750 7 VDD",
+          "old": "rlabel space 3210 2780 3210 2780 7 VDD"
+        }
+      },
+      "status": "XOR_CONNECTION_FAILED",
+      "xor_logic": {
+        "canonical_equations": [
+          "t=NAND(A,B)",
+          "u=NAND(A,t)",
+          "v=NAND(t,B)",
+          "Y=NAND(u,v)"
+        ],
+        "issues": [
+          "NAND_0/A: extracted 'nand_2/a'; expected 'a'"
+        ],
+        "nand_signal_nodes": {
+          "nand_0": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_2/a"
+          },
+          "nand_1": {
+            "a": "a",
+            "b": "nand_2/a",
+            "y": "nand_3/a"
+          },
+          "nand_2": {
+            "a": "nand_2/a",
+            "b": "b",
+            "y": "nand_3/b"
+          },
+          "nand_3": {
+            "a": "nand_3/a",
+            "b": "nand_3/b",
+            "y": "y"
+          }
+        },
+        "passed": false,
+        "xor_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      },
+      "xor_magic": {
+        "drc": 0,
+        "first_error": null,
+        "log": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_06/XOR_magic.log",
+        "passed": true,
+        "return_code": 0,
+        "spice": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORRepair/runs/repair_20261202_020243/candidate_06/xor_extracted.spice"
+      },
+      "xor_power": {
+        "issues": [],
+        "nand_power_nodes": [
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_0"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_1"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_2"
+          },
+          {
+            "GND": "gnd",
+            "VDD": "vdd",
+            "instance": "XNAND_3"
+          }
+        ],
+        "passed": true,
+        "subckt_ports": [
+          "a",
+          "b",
+          "y",
+          "vdd",
+          "gnd"
+        ]
+      }
+    }
+  ],
+  "created": "2026-12-02T02:02:43",
+  "full_lvs_passed": false,
+  "note": "Only candidate XOR master repair; no global power routing or full LVS.",
+  "original_top_sha256": "0fd090d684b6f4d379b7ddc0abaae3bdb7891966e3ee94e6b957e68254584b29",
+  "original_xor_sha256": "75544881d768b4fae2e475b54ccb71e0c3157e54fdfb98a7231ddf68f10fba1d",
+  "power_routed": false,
+  "seed": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4IORouter_v1_1/Sklansky4IORouter/runs/io_20261202_015139",
+  "selected_candidate": null,
+  "status": "NO_CANDIDATE_PASSED"
+}

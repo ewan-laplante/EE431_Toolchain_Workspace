@@ -1,0 +1,31 @@
+{
+  "accepted_ports": [],
+  "created": "2026-12-02T01:46:55",
+  "cursor": {},
+  "expected_input_ports": [
+    "A0",
+    "B0",
+    "A1",
+    "B1",
+    "A2",
+    "B2",
+    "A3",
+    "B3"
+  ],
+  "expected_output_ports": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "Cout"
+  ],
+  "failed": {},
+  "full_lvs_passed": false,
+  "internal_signal_nets_verified": 17,
+  "note": "No VDD/GND routing. Fresh DRC/extracted signal port checks are not LVS.",
+  "original_gate_instances": 22,
+  "power_routed": false,
+  "seed_path": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4IncrementalRouter/runs/batch_20261202_013535",
+  "seed_sha256": "5f2d8611695d043dc0c4e318e382a1cd4fbef13f4af136b4eee36e8aba01b3d2",
+  "status": "PREPARED_NO_IO"
+}

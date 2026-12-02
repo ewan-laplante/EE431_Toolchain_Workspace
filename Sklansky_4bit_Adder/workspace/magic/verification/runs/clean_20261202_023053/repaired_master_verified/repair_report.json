@@ -1,0 +1,6 @@
+{
+  "status": "XOR_MASTER_REPAIRED_DRC_AND_EXTRACTION_VERIFIED",
+  "selected_candidate": "already_repaired_and_freshly_audited",
+  "accepted_layout": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_023053/repaired_master_verified/accepted/Sklansky_4bit_IO_Routed_XOR_Repaired.mag",
+  "note": "Already-repaired master separately DRC/extraction audited; only created compatible handoff."
+}

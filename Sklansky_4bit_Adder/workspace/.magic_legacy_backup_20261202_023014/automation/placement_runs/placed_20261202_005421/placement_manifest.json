@@ -1,0 +1,55 @@
+{
+  "top_cell": "Sklansky_4bit_Placed",
+  "gate_count": 22,
+  "by_cell": {
+    "AND": 11,
+    "XOR": 7,
+    "OR": 4
+  },
+  "stages": 6,
+  "cv_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/original_uploads/4_bit_Sklansky_Tree_Adder__11_22_2026__11_22_02_AM.cv",
+  "cv_sha256": "5ee8f5fc99ebe16f9bc13da73ff7ffd06fc79549ec196d656c93937ddc47c234",
+  "gate_connections": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/docs/gate_connections.csv",
+  "connections_sha256": "11eeaa5ca5bd2d2d012467c5e372a7703c49f6fdaa62ad3c7853de15d90dbded",
+  "xschem_schematic": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/sch/Sklansky_4bit_custom_SKY130.sch",
+  "xschem_sha256": "20f2a8db854c89644ad813f5803646b6267094522d61a73c999161d75d794188",
+  "cell_files": [
+    {
+      "file": "AND.mag",
+      "sha256": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+      "source": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/cells/AND.mag"
+    },
+    {
+      "file": "OR.mag",
+      "sha256": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+      "source": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/cells/OR.mag"
+    },
+    {
+      "file": "XOR.mag",
+      "sha256": "75544881d768b4fae2e475b54ccb71e0c3157e54fdfb98a7231ddf68f10fba1d",
+      "source": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/cells/XOR.mag"
+    },
+    {
+      "file": "NAND.mag",
+      "sha256": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+      "source": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/cells/NAND.mag"
+    },
+    {
+      "file": "NOR.mag",
+      "sha256": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+      "source": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/cells/NOR.mag"
+    },
+    {
+      "file": "inverter.mag",
+      "sha256": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8",
+      "source": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/cells/inverter.mag"
+    }
+  ],
+  "pitch_um": [
+    150,
+    100
+  ],
+  "status": "PLACED_DRC_0",
+  "routed": false,
+  "lvs_verified": false
+}

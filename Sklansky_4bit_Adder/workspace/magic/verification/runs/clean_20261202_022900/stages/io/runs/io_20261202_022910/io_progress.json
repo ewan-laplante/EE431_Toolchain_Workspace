@@ -1,0 +1,167 @@
+{
+  "accepted_ports": [
+    "A0",
+    "B0",
+    "A1",
+    "B1",
+    "A2",
+    "B2",
+    "A3",
+    "B3",
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "Cout"
+  ],
+  "created": "2026-12-02T02:29:10",
+  "cursor": {
+    "A0": 1,
+    "A1": 1,
+    "A2": 1,
+    "A3": 1,
+    "B0": 1,
+    "B1": 1,
+    "B2": 1,
+    "B3": 1,
+    "Cout": 1,
+    "S0": 1,
+    "S1": 1,
+    "S2": 1,
+    "S3": 1
+  },
+  "expected_input_ports": [
+    "A0",
+    "B0",
+    "A1",
+    "B1",
+    "A2",
+    "B2",
+    "A3",
+    "B3"
+  ],
+  "expected_output_ports": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "Cout"
+  ],
+  "failed": {},
+  "full_lvs_passed": false,
+  "internal_signal_nets_verified": 17,
+  "last_modified": "2026-12-02T02:29:18",
+  "note": "No VDD/GND routing. Fresh DRC/extracted signal port checks are not LVS.",
+  "original_gate_instances": 22,
+  "power_routed": false,
+  "remaining_ports": [],
+  "seed_path": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/Sklansky4Clean/verification/runs/clean_20261202_022900/stages/internal/runs/batch_20261202_022900",
+  "seed_sha256": "dbdf81d8ddccad6c40cd5712b9953dbf4317d48c0e31fbd5224c93e8d2694fac",
+  "status": "ALL_13_SIGNAL_PORTS_EXTRACTED",
+  "success": {
+    "A0": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_01_A0.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": -90.0,
+      "y_um": 663.1
+    },
+    "A1": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_03_A1.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": -104.0,
+      "y_um": 463.1
+    },
+    "A2": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_05_A2.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": -118.0,
+      "y_um": 263.1
+    },
+    "A3": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_07_A3.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": -132.0,
+      "y_um": 63.1
+    },
+    "B0": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_02_B0.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": -97.0,
+      "y_um": 663.5
+    },
+    "B1": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_04_B1.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": -111.0,
+      "y_um": 463.5
+    },
+    "B2": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_06_B2.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": -125.0,
+      "y_um": 263.5
+    },
+    "B3": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_08_B3.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": -139.0,
+      "y_um": 63.5
+    },
+    "Cout": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_13_Cout.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": 695.0,
+      "y_um": 863.0
+    },
+    "S0": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_09_S0.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": 120.0,
+      "y_um": 815.0
+    },
+    "S1": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_10_S1.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": 270.0,
+      "y_um": 827.0
+    },
+    "S2": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_11_S2.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": 570.0,
+      "y_um": 839.0
+    },
+    "S3": {
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_12_S3.mag",
+      "failures": {},
+      "magic_candidates_run": 1,
+      "x_um": 870.0,
+      "y_um": 851.0
+    }
+  }
+}

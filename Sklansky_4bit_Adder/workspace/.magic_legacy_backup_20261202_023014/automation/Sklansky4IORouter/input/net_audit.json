@@ -1,0 +1,12 @@
+{
+  "gate_instances": 22,
+  "multiterminal_nets": 25,
+  "terminals_in_multiterminal_nets": 61,
+  "excluded_top_level_outputs": [
+    "S1",
+    "P3_0",
+    "S2",
+    "G3_0",
+    "S3"
+  ]
+}

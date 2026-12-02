@@ -1,0 +1,63 @@
+* NGSPICE file created from Sklansky_4bit_IO_Candidate.ext - technology: sky130A
+
+.subckt NAND A B Y VDD GND
+X0 VDD A Y VDD sky130_fd_pr__pfet_01v8 ad=6 pd=10 as=2 ps=4 w=2 l=0.5
+X1 GND A a_n200_n1400# GND sky130_fd_pr__nfet_01v8 ad=6 pd=10 as=2 ps=4 w=2 l=0.5
+X2 Y B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=4 as=4 ps=8 w=2 l=0.5
+X3 a_n200_n1400# B Y GND sky130_fd_pr__nfet_01v8 ad=2 pd=4 as=4 ps=8 w=2 l=0.5
+.ends
+
+.subckt XOR A B Y
+XNAND_0 NAND_0/A B NAND_2/A NAND_3/VDD VSUBS NAND
+XNAND_1 A NAND_2/A NAND_3/A NAND_3/VDD VSUBS NAND
+XNAND_2 NAND_2/A B NAND_3/B NAND_3/VDD VSUBS NAND
+XNAND_3 NAND_3/A NAND_3/B Y NAND_3/VDD VSUBS NAND
+.ends
+
+.subckt inverter A Y VDD GND
+X0 Y A GND GND sky130_fd_pr__nfet_01v8 ad=4 pd=10 as=3 ps=8 w=1 l=0.5
+X1 Y A VDD VDD sky130_fd_pr__pfet_01v8 ad=5 pd=9 as=5 ps=9 w=2 l=0.5
+.ends
+
+.subckt NOR A B Y VDD GND
+X0 a_200_400# A VDD VDD sky130_fd_pr__pfet_01v8 ad=8 pd=8 as=14 ps=15 w=4 l=0.5
+X1 Y B a_200_400# VDD sky130_fd_pr__pfet_01v8 ad=16 pd=16 as=8 ps=8 w=4 l=0.5
+X2 GND B Y GND sky130_fd_pr__nfet_01v8 ad=4 pd=10 as=2 ps=5 w=1 l=0.5
+X3 Y A GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=5 as=4 ps=10 w=1 l=0.5
+.ends
+
+.subckt OR VDD A Y B GND
+Xinverter_0 NOR_0/Y Y VDD GND inverter
+XNOR_0 A B NOR_0/Y VDD GND NOR
+.ends
+
+.subckt AND B VDD Y GND A
+Xinverter_0 NAND_0/Y Y VDD GND inverter
+XNAND_0 A B NAND_0/Y VDD GND NAND
+.ends
+
+.subckt Sklansky_4bit_IO_Candidate A0 B0 A1 B1 A2 B2 A3 B3 S0 S1 S2
+XS1 S1/A S1/B S1 XOR
+XS0 A0 B0 S0 XOR
+XG3_0 G3_0/VDD G3_2/Y G3_0/Y G3_0/B VSUBS OR
+XS2 S2/A S2/B S2 XOR
+XS3 S3/A S3/B S3/Y XOR
+XP3_0 P3_0/B P3_0/VDD P3_0/Y VSUBS P3_2/Y AND
+XG3_2 G3_2/VDD G3/Y G3_2/Y G3_2/B VSUBS OR
+XG1_0 G1_0/VDD G1/Y S2/B G1_0/B VSUBS OR
+XP1 A1 B1 S1/A XOR
+XP3_2 S2/A P3_2/VDD P3_2/Y VSUBS S3/A AND
+XP2 A2 B2 S2/A XOR
+XP1_0 S0 P1_0/VDD P3_0/B VSUBS S1/A AND
+XP3 A3 B3 S3/A XOR
+XP3_and_G2 G2/Y P3_and_G2/VDD G3_2/B VSUBS S3/A AND
+XG0 B0 G0/VDD S1/B VSUBS A0 AND
+XG1 B1 G1/VDD G1/Y VSUBS A1 AND
+XG2 B2 G2/VDD G2/Y VSUBS A2 AND
+XG3 B3 G3/VDD G3/Y VSUBS A3 AND
+XG2_0 G2_0/VDD G2/Y S3/B G2_0/B VSUBS OR
+XP3_2_and_G1_0 S2/B P3_2_and_G1_0/VDD G3_0/B VSUBS P3_2/Y AND
+XP2_and_G1_0 S2/B P2_and_G1_0/VDD G2_0/B VSUBS S2/A AND
+XP1_and_G0 S1/B P1_and_G0/VDD G1_0/B VSUBS S1/A AND
+.ends
+

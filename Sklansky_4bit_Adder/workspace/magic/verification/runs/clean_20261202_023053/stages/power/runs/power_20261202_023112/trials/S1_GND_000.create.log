@@ -1,0 +1,18 @@
+
+Magic 8.3 revision 503 - Compiled on Wed Dec  4 02:02:58 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.504-0-gb9bcc58
+Cell Sklansky_4bit_Power_Routed read from current working directory
+Scaled magic input cell Sklansky_4bit_Power_Routed geometry by factor of 2
+PWR_BEGIN S1/GND
+PWR_SAVED S1/GND

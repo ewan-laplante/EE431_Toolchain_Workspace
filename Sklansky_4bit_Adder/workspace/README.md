@@ -1,141 +1,137 @@
-# 4-Bit Sklansky Adder — Xschem / SKY130 Workspace
+# 4-Bit Sklansky Adder — CircuitVerse, Xschem, SKY130 and Magic
 
-A command-by-command guide for the **reorganized** 4-bit Sklansky adder project. It explains **where** to run each command, **which commands to run in order**, and **what a successful result looks like**.
+**Project guide and verification record**  
+**Scope:** 4-bit unsigned adder, transistor-level schematic simulation, automated physical placement/routing, Magic DRC, and Netgen LVS. **The project stops at LVS.**
 
-> **Status:** The custom SKY130 transistor-level 4-bit adder previously passed all **256** input combinations in ngspice before the workspace reorganization. After moving files, rerun the full test to confirm the new paths work. Functional verification does **not** replace layout DRC, LVS, or post-layout timing verification.
+This README replaces the earlier Xschem-only workspace guide and incorporates the testbench repair notes and completed Magic workflow. Commands are intended to be run **inside the EE431 Docker container** unless otherwise stated.
 
-## 0. Important paths and rules
+> **Verification summary:** The schematic-level design previously passed the exhaustive **256 input-combination** ngspice test. The completed 4-bit Magic design separately reached **0 DRC violations**, and Netgen reported **`Final result: Circuits match uniquely.`** against an **interface-aligned** Xschem SPICE reference. Re-run the commands below when changing source files or moving the workspace. These are distinct checks; LVS is not a substitute for functional simulation.
 
-**Environment:** Run the terminal commands **inside the EE431 Docker container** unless otherwise noted. The paths below match the workspace location shown in your terminal output.
+## 1. Design at a glance
 
-**Workspace root (`workspace/`):**
+| Item | Implementation |
+| --- | --- |
+| Architecture | 4-bit Sklansky (parallel-prefix) adder |
+| Inputs | `A0`–`A3`, `B0`–`B3` (8 signals) |
+| Physical outputs | `S0`–`S3`, `Cout` (5 signals) |
+| Supplies | `VDD`, `GND`; 1.8 V schematic testbench |
+| Custom gate instances | **22:** 11 AND, 4 OR, 7 XOR |
+| Custom Magic masters | `AND`, `OR`, `XOR`, `NAND`, `NOR`, `inverter` |
+| Internal signal routes | **17/17** |
+| Physical I/O signal ports | **13/13** |
+| Cell power connections | **44/44** (VDD + GND for each of 22 gates) |
+| Physical layout top cell | `Sklansky_4bit_Power_Routed` |
+| Schematic top subcircuit | `Sklansky_4bit_custom_SKY130` |
+| Physical verification | Magic `drc(full)` = **0**; Netgen LVS **match** with aligned reference |
 
-```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
-pwd
-```
+The schematic additionally exposes an internal group-propagate output `P3_0`, and it calls the carry output `G3_0`. The physical interface intentionally uses `Cout` and does not export `P3_0`. **See [Section 9](#9-what-the-lvs-result-does-and-does-not-prove).**
 
-If your project was moved, adjust that `cd` path. In the remainder of this README, **"run from workspace root" means run the `cd` command above first**. Open a new terminal? Run it again.
+## 2. Current workspace layout
 
-**Parent folder (for backups):**
-
-```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder
-```
-
-**Don't run commands from `sch/` or `scripts/` unless a task explicitly tells you to.** The updated scripts expect the **workspace root** as their working directory. In particular, use `bash scripts/run_exhaustive.sh`, not `cd scripts && bash run_exhaustive.sh`.
-
-## 1. Expected folder structure
+The structure below reflects the current Ubuntu Files screenshot, rather than the old archived folder tree:
 
 ```text
 Sklansky_4bit_Adder/
-├── workspace/
-│   ├── sch/
-│   │   ├── Sklansky_4bit_custom_SKY130.sch
-│   │   ├── Sklansky_4bit_custom_SKY130.sym
-│   │   ├── Sklansky_4bit_tb.sch
-│   │   ├── TB_VSOURCE.sym
-│   │   ├── TB_SPICE_COMMANDS.sym
-│   │   ├── AND.sch / AND.sym
-│   │   ├── OR.sch / OR.sym
-│   │   ├── XOR.sch / XOR.sym
-│   │   ├── NAND.sch / NAND.sym
-│   │   ├── NOR.sch / NOR.sym
-│   │   └── Inverter.sch / Inverter.sym
-│   ├── scripts/
-│   │   ├── run_exhaustive.sh
-│   │   ├── configure_models.py
-│   │   ├── setup_sky130_symbols.py
-│   │   ├── verify_package.py
-│   │   ├── verify_testbench_structure.py
-│   │   └── verify_waveforms.py
-│   ├── simulation_results/      # generated SPICE netlists, logs, waveform data
-│   ├── layout/                  # future Magic layout files
-│   ├── docs/                    # gate_connections.csv, notes
-│   ├── devices/                 # locally copied built-in Xschem symbols
-│   ├── original_uploads/        # original unmodified source files
-│   ├── xschemrc                 # local Xschem library configuration
-│   └── README.md                # this guide
-└── workspace_backup_*.tar.gz   # backups created from parent folder
+└── workspace/
+    ├── circuit_verse/          # CircuitVerse source/design assets
+    ├── devices/                # Local Xschem symbols
+    ├── docs/                   # Connections and supporting notes
+    ├── layout/                 # Older/supporting layout material, if retained
+    ├── magic/                  # Active physical-design workspace
+    │   ├── cells/              # Six Magic master cells (corrected XOR.mag)
+    │   ├── placer/             # 22-gate placement generator + reference data
+    │   ├── router/             # Internal, I/O, power routing + XOR audits
+    │   └── verification/       # End-to-end DRC/LVS pipeline and run reports
+    │       ├── reference/      # Imported, interface-aligned Xschem SPICE
+    │       └── runs/           # Generated reproducibility results
+    ├── sch/                    # Xschem gate, adder and testbench .sch/.sym
+    ├── scripts/                # Xschem/ngspice simulation and checks
+    ├── simulation_results/     # Generated SPICE, waveforms and logs
+    ├── README.md               # This guide
+    ├── README_old.md           # Previous guide, optional historical copy
+    ├── REPAIR_NOTES.md         # Previous repair notes, included below
+    └── xschemrc                # Project-local Xschem library configuration
 ```
 
-Check what is actually present **from workspace root**:
+There are also individual technical READMEs in `magic/placer/`, `magic/router/`, and `magic/verification/`. This top-level README is the **single starting point** for operating the project.
 
-```bash
-pwd
-find . -maxdepth 2 -type f | sort
-```
-
-If you still have `.sch`, `.sym`, `.py`, and `.sh` files mixed together in the root, the one-time reorganization has **not** been completed. Do **not** run the reorganized commands until the files and script paths are updated.
-
----
-
-## 2. First-time setup after reorganizing (once)
-
-**Where:** workspace root. **Order:** commands 1–4.
-
-**1 — Enter workspace and check tools.**
+**Workspace root** (run this whenever opening a new terminal):
 
 ```bash
 cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
+pwd
+```
+
+Commands under `scripts/` expect the **workspace root** as the working directory. Run `bash scripts/run_exhaustive.sh`, not `cd scripts && bash run_exhaustive.sh`. The Magic runner can also be invoked from this root using `python3 magic/verification/pipeline.py`.
+
+## 3. Tool setup and project health checks
+
+Check that the EE431 Docker environment exposes the installed tools:
+
+```bash
 command -v xschem
 command -v ngspice
+command -v magic
+command -v netgen
 python3 --version
 ```
 
-Each command should return a path or Python version. If a tool isn't installed/on `PATH`, fix the EE431 environment before proceeding.
-
-**2 — Configure SKY130 transistor symbols and local schematic paths.**
+### Configure Xschem symbols
 
 ```bash
 python3 scripts/setup_sky130_symbols.py
 ```
 
-This finds `sky130_fd_pr` symbols, updates the local `xschemrc`, and should include the `sch/` and `devices/` directories in the Xschem library search path. Keep the local `devices/` copies of `ipin.sym`, `opin.sym`, `iopin.sym`, and `lab_pin.sym` if your installation needs them.
+This helper locates the SKY130 transistor symbols and updates the local `xschemrc` while retaining project-specific settings. The local `devices/` folder may contain `ipin.sym`, `opin.sym`, `iopin.sym` and `lab_pin.sym`. The project `sch/` and SKY130 symbol libraries must remain available on Xschem's library path.
 
-**3 — Configure the ngspice SKY130 TT model library.**
+If the SKY130 FET symbols cannot be found:
+
+```bash
+find /usr /opt /home -type f -path '*/sky130_fd_pr/nfet3_01v8.sym' 2>/dev/null
+```
+
+Check the resolved symbol location and rerun `scripts/setup_sky130_symbols.py`.
+
+### Configure ngspice models
 
 ```bash
 python3 scripts/configure_models.py
 ```
 
-Expected library path in your EE431 environment:
+The expected SKY130 model library is:
 
 ```text
 /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice
 ```
 
-If automatic model discovery fails, use the explicit model path:
+If discovery fails:
 
 ```bash
 python3 scripts/configure_models.py /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice
 ```
 
-**4 — Check the project files and testbench structure.**
+### Check the schematic/testbench structure
 
 ```bash
-python3 scripts/verify_package.py
 python3 scripts/verify_testbench_structure.py
 ```
 
-Expected: both checks report **PASS**. `verify_package.py` also requires your archived original files under `original_uploads/`. A structural PASS means references and pin definitions look consistent; it does **not** prove electrical function.
+**Important cleanup caveat:** The earlier `scripts/verify_package.py` was documented as requiring files under `original_uploads/`. Your current screenshot no longer shows that directory. Consequently, **do not assume `python3 scripts/verify_package.py` will pass after deleting `original_uploads/`**. If it fails because the archival originals are missing, that is a dependency of the legacy packaging check—not evidence that the current simulation or Magic layout is wrong. Restore an archived copy if you need that particular check, or revise the script deliberately to validate the active `sch/` tree instead; do not silently bypass other errors.
 
-**Setup note:** `bash scripts/run_exhaustive.sh` also calls the symbol-setup and model-configuration helpers automatically. You usually do not need to rerun Steps 2–3 manually after a successful first setup.
+The automated Magic pipeline has its **own** preflight check and does **not** rely on the legacy `original_uploads/` directory.
 
----
+## 4. Xschem schematics and the recorded repairs
 
-## 3. Open and inspect the 4-bit adder schematic
+### Open the adder or testbench
 
-**Where:** workspace root. **Order:** enter directory, launch Xschem.
+Run from `workspace/`:
 
 ```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
 xschem sch/Sklansky_4bit_custom_SKY130.sch
+xschem sch/Sklansky_4bit_tb.sch
 ```
 
-Inside Xschem, press **`f`** to fit the design to the window. You should see the custom AND / OR / XOR gates and signal labels.
-
-**To open a particular custom gate**, run one of these commands **from workspace root**:
+Open a particular gate:
 
 ```bash
 xschem sch/AND.sch
@@ -146,169 +142,263 @@ xschem sch/NOR.sch
 xschem sch/Inverter.sch
 ```
 
-You can also navigate into a gate hierarchy from within the Xschem editor.
+Press `f` inside Xschem to fit the drawing. The adder uses custom transistor-level gates; the testbench supplies eight independent pulse inputs and 1.8 V power.
 
----
+### Repairs made after the first ngspice logs
 
-## 4. Open the exhaustive testbench schematic
+These changes were made to address the earlier testbench/symbol issues:
 
-**Where:** workspace root.
+| File | Recorded change | Why it matters |
+| --- | --- | --- |
+| `sch/Sklansky_4bit_tb.sch` | Removed erroneous vertical connections between a pulse-source ground and the next input's positive node (`A1`, `A2`, `A3`, `B1`, `B2`, `B3`). | Avoids `Net shorted: 0 - A1` and a shorted voltage source such as `vb3`. |
+| `sch/XOR.sch` | Removed transistor **M6**, which coincided exactly with **M1**. | Corrects the duplicate schematic device. **This changed the schematic implementation**, so stale simulations must not be reused. |
+| `scripts/setup_sky130_symbols.py` | Checks for the SKY130 FET symbols and safely updates the local Xschem library search path. | Prevents missing-symbol failures and preserves local settings. |
+| `scripts/run_exhaustive.sh` | Sets up symbols before netlisting and stops on errors. | Prevents stale waveforms from being interpreted as a new pass. |
+| `scripts/verify_testbench_structure.py` | Adds checks for input-source separation and the XOR overlap. | Catches these specific schematic regressions early. |
+
+The old repair notes said the untouched schematic including M6 was saved as `original_uploads/XOR.sch`. **Because `original_uploads/` is no longer present in the current screenshot, that specific backup may have been removed.** Restore from an independent archive if you need the pre-repair schematic.
+
+> **Two distinct XOR fixes:** The removal of overlapping **M6 in `sch/XOR.sch`** was a *schematic* repair. The later `magic/cells/XOR.mag` repair added a *physical contact and interconnect* and fixed power-pin labeling. One repair does not replace the other.
+
+## 5. Run the 256-vector transistor-level simulation
+
+From `workspace/`:
 
 ```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
-xschem sch/Sklansky_4bit_tb.sch
-```
-
-The testbench contains the 4-bit adder symbol, eight independent PULSE input sources, a **1.8 V** supply, and an ngspice transient-analysis setup. This is a **4-bit unsigned adder with no external carry-in**.
-
----
-
-## 5. Run the complete 256-case transistor-level simulation
-
-**Where:** workspace root. **Order:** enter directory, run script, read PASS/FAIL.
-
-```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
 bash scripts/run_exhaustive.sh
 ```
 
-The script should perform these operations, in order:
+The runner checks the testbench, sets up symbols/models, generates SPICE with headless Xschem, simulates with ngspice, and verifies the results across all **256** combinations of the eight input bits.
 
-1. Check testbench and hierarchical pin structure.
-2. Configure SKY130 symbol-library paths in `xschemrc`.
-3. Configure the SKY130 TT transistor model in the testbench.
-4. Generate the hierarchical SPICE netlist using headless Xschem.
-5. Simulate the netlist with ngspice.
-6. Read the generated waveform table and verify **every one of the 256** A/B input combinations.
-
-**Success message:**
+**Expected functional-pass message** (the message must come from the current run, not an old log):
 
 ```text
 PASS: all 256 A/B input combinations; all four sums, carry-out G3_0, and P3_0
 ```
 
-**Important:** A message such as `No. of Data Rows : 30457` only shows that ngspice produced transient data. You need the **final Python PASS** to conclude that all outputs matched. The ngspice message `No ".plot", ".print", or ".fourier" lines; no simulations run` can appear when analysis is performed inside a `.control` block; judge success by the generated data and the waveform verifier.
+It checks `S0`–`S3`, `G3_0` (carry-out), and `P3_0` (group propagate) against the applied A/B inputs. Generating transient rows alone is **not** a functional pass; rely on the final Python verifier result.
 
-If you need to specify the model library explicitly, run **from workspace root**:
+Specify the PDK model library explicitly if needed:
 
 ```bash
 bash scripts/run_exhaustive.sh /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice
 ```
 
----
-
-## 6. Verify an EXISTING waveform without rerunning ngspice
-
-**Where:** workspace root. **Order:** make sure waveform exists, run checker.
+### Logs and saved-waveform recheck
 
 ```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
-ls -lh simulation_results/sklansky4_transient.dat
+ls -lh simulation_results/
+tail -n 80 simulation_results/xschem_netlist.log
+tail -n 80 simulation_results/ngspice.log
 python3 scripts/verify_waveforms.py simulation_results/sklansky4_transient.dat
 ```
 
-This is fast, but it only checks the **existing saved waveform**. If you edited the circuit or testbench, use the full simulation command in **Section 5** to generate fresh results.
+The last command tests an **existing** waveform only. If any schematic or stimulus changed, run `bash scripts/run_exhaustive.sh` to generate fresh data.
 
-The checker verifies:
-
-- `S0`–`S3`: the 4-bit sum (modulo 16)
-- `G3_0`: carry-out (`1` when A + B >= 16)
-- `P3_0`: group propagate (`1` when each bit position propagates)
-- The applied A and B values for all 256 vectors
-
----
-
-## 7. View simulation results and diagnose failures
-
-**Where:** workspace root.
-
-**Show the generated files:**
+For diagnostic searches:
 
 ```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
-ls -lh simulation_results/
+grep -inE 'error|fatal|symbol not found|overlapped|shorted|undriven' \
+    simulation_results/xschem_netlist.log simulation_results/ngspice.log
 ```
 
-**Read the final ngspice messages:**
+A `grep` with zero matches may exit with status 1; that alone is not a test failure.
+
+## 6. Magic physical-design organization and completed work
+
+The active physical workflow lives **only** under `magic/`:
+
+| Folder | Role |
+| --- | --- |
+| `magic/cells/` | Source Magic master layouts for AND, OR, XOR, NAND, NOR and inverter. Includes the **corrected** XOR. |
+| `magic/placer/` | Reads bundled CircuitVerse and connection information, places all 22 gate instances, and writes placement artifacts. |
+| `magic/router/internal/` | Connects 17 internally driven signal nets using adaptive incremental routing. |
+| `magic/router/io/` | Connects eight input and five output signals to top-level pins. |
+| `magic/router/power/` | Connects 22 VDD and 22 GND terminals to global supplies. |
+| `magic/router/xor_checks/` | Independently checks the repaired XOR's four-NAND circuit and supplies after extraction. |
+| `magic/verification/` | Fresh end-to-end runner, LVS reference import, final DRC/LVS, and generated reports. |
+
+**What was physically changed in `magic/cells/XOR.mag`:**
+
+1. Added a polysilicon contact to the previously disconnected `NAND_0/A` input.
+2. Added a local-interconnect bridge to the actual XOR `A` connection.
+3. Relocated the `VDD` and `GND` labels from nonconductive space onto the existing Metal1 supply rails.
+4. Re-extracted and checked the four-NAND XOR network, supplies, and full-adder connectivity.
+
+The accepted corrected XOR hash is:
+
+```text
+87f14387af3b87c3f6e626f86af68193c0177132e0034442c7f97cb9df30b152
+```
+
+The known old physical master hash was:
+
+```text
+75544881d768b4fae2e475b54ccb71e0c3157e54fdfb98a7231ddf68f10fba1d
+```
+
+Previously confirmed **active** layouts in the standalone XOR workspace and the 4-, 8- and 16-bit adder cell folders all matched the **corrected** hash. Historical copies under `.magic_legacy_backup_*` and `magic/verification/xor_backups/` may intentionally retain the older file. Do not overwrite the corrected active files with those backup copies. Matching XOR hashes do **not** independently prove that the 8-/16-bit complete adders pass DRC or LVS.
+
+The new Magic pipeline starts from the six source `.mag` cells, its bundled CircuitVerse/connection data, and an imported LVS reference. **It does not read the old `magic/automation/` scripts or their successful saved checkpoints.**
+
+## 7. Regenerate placement, routing, DRC, and LVS from scratch
+
+Run these commands from **`workspace/`**.
+
+### 7.1 Import the current Xschem reference
+
+If `magic/verification/reference/Sklansky4_reference_aligned.spice` already exists and the schematic has **not** changed, you may skip this step. Otherwise, first regenerate the schematic netlist with the simulation flow (Section 5), then import it:
 
 ```bash
-tail -n 80 simulation_results/ngspice.log
+python3 magic/verification/prepare_reference.py simulation_results/Sklansky_4bit_tb.spice
 ```
 
-**Read Xschem netlisting messages:**
+This creates:
+
+```text
+magic/verification/reference/Sklansky4_reference_aligned.spice
+magic/verification/reference/SOURCE.txt
+```
+
+The copy contains the schematic subcircuits but aligns the **top-level interface**: it consistently renames `G3_0` to `Cout` in the top-level circuit and removes only the external `P3_0` pin, retaining the `P3_0` internal node. Transistor instances and connectivity are preserved; the source `.sch` and `.spice` files are not modified.
+
+### 7.2 Check the source masters and reference
 
 ```bash
-tail -n 80 simulation_results/xschem_netlist.log
+python3 magic/verification/pipeline.py --preflight
 ```
 
-**Search both logs for common failure messages:**
+Expected indication:
+
+```text
+STATIC PREFLIGHT PASS: all 6 exact verified gate cells, bundled placer data, reference SPICE
+```
+
+This checks the input hashes and files; **it does not run Magic or LVS**.
+
+### 7.3 Reproduce the full layout and final verification
 
 ```bash
-grep -inE 'error|fatal|symbol not found|overlapped|shorted|undriven' simulation_results/xschem_netlist.log simulation_results/ngspice.log
+python3 magic/verification/pipeline.py
 ```
 
-The `grep` command can produce no matches (exit status 1) when there are no matching messages; that's normal. Treat the test script's exit status and the final waveform PASS/FAIL as the primary result.
+The runner starts with a new placement and performs:
 
-**View the generated SPICE netlist header:**
+1. Place **22** named gates from the supplied masters.
+2. Route and check **17** internal nets.
+3. Route and check **13** signal I/O ports.
+4. Independently DRC-check and extract the corrected XOR.
+5. Route and check **44** individual VDD/GND connections.
+6. Load the completed layout in Magic, run **`drc(full)`**, and extract SPICE.
+7. Run **Netgen LVS** against the interface-aligned Xschem reference.
+
+The final status required for a passing **fresh reproduction** is:
+
+```text
+REPRODUCTION VERIFIED: PASS_DRC_0_LVS_ALIGNED_REFERENCE
+```
+
+Check the actual report; do not infer success merely because the pipeline created files:
 
 ```bash
-head -n 80 simulation_results/Sklansky_4bit_tb.spice
+RUN=$(find magic/verification/runs -maxdepth 1 -type d -name 'clean_*' | sort | tail -n 1)
+python3 -m json.tool "$RUN/reproduction_report.json" | head -n 90
 ```
 
-### Missing symbol troubleshooting
+The report must contain:
 
-If `devices/ipin.sym`, `devices/opin.sym`, `devices/iopin.sym`, or `devices/lab_pin.sym` is missing, check the local folder and reconfigure library paths **from workspace root**:
+```json
+"status": "PASS_DRC_0_LVS_ALIGNED_REFERENCE"
+```
+
+The output for each fresh run is retained under `magic/verification/runs/clean_<timestamp>/`. Notable files are:
+
+```text
+reproduction_report.json
+placer.log
+internal.log
+io.log
+power.log
+placement/Sklansky_4bit_Placed.mag
+final_lvs/Sklansky_4bit_Power_Routed.mag
+final_lvs/Sklansky4_layout_lvs.spice
+final_lvs/Sklansky4_reference_aligned.spice
+final_lvs/magic_final.log
+final_lvs/netgen.log
+final_lvs/lvs_report.txt
+```
+
+To inspect the latest verification verdict:
 
 ```bash
-ls devices/*.sym
-python3 scripts/setup_sky130_symbols.py
+grep 'INDEPENDENT_FINAL_DRC:' "$RUN/final_lvs/magic_final.log"
+grep -i 'Final result:' "$RUN/final_lvs/lvs_report.txt"
 ```
 
-If SKY130 FET symbols are missing, locate the library on your system:
+Expected pass lines:
+
+```text
+INDEPENDENT_FINAL_DRC: 0
+Final result: Circuits match uniquely.
+```
+
+The previous manually routed/extracted design already reported DRC **0** and the aligned-reference Netgen match. A new pipeline run provides **independent reproducibility evidence** only when its own report reaches the PASS status above.
+
+## 8. What to do after changing a design file
+
+### If an Xschem schematic, testbench, or gate changes
+
+1. Save the updated schematic in `sch/`.
+2. Run the structural test: `python3 scripts/verify_testbench_structure.py`.
+3. Run `bash scripts/run_exhaustive.sh` and require a **fresh** 256-case functional PASS.
+4. Re-import the new `simulation_results/Sklansky_4bit_tb.spice` using `magic/verification/prepare_reference.py`.
+5. Re-run the complete `magic/verification/pipeline.py` and require DRC 0 / LVS match.
+
+If you change the schematic topology, the physical layout may also need modifying. **The Magic placer uses its own bundled `magic/placer/reference/Sklansky_4bit_custom_SKY130.sch`, `gate_connections.csv`, and CircuitVerse source; it does not automatically ingest edits to the live `sch/` folder.** For real connectivity changes, reconcile those placement references and routing inputs deliberately before rerunning. LVS comparing an unchanged layout against a changed schematic is expected to fail until they are reconciled.
+
+### If a Magic cell master changes
+
+The clean pipeline deliberately validates the six **exact verified cell hashes**. Editing a master is not a routine supported change: it will fail preflight until the new geometry is separately checked and the verification baseline is intentionally revised. Do **not** simply edit the expected hash to suppress a discrepancy. Recheck the changed master with DRC/extraction, rerun the full adder DRC/LVS, and record the new verified baseline.
+
+### If you need to check other XOR libraries
+
+From the workspace root:
 
 ```bash
-find /usr /opt /home -type f -path '*/sky130_fd_pr/nfet3_01v8.sym' 2>/dev/null
+python3 magic/verification/sync_xor.py /home/ee431/workspace/EE431_Toolchain_Workspace
 ```
 
-Then rerun `python3 scripts/setup_sky130_symbols.py` and restart Xschem. If the scripts or symbols still fail after reorganization, verify that `xschemrc` includes **both** your workspace `sch/` folder and the SKY130 PDK's Xschem library; moving `.sym` files without updating the search path will break references.
+This is a **read-only preview**. The previously inspected active XOR files all already matched the repaired hash; there is no need to apply it again. The optional `--apply` operation is for **exact old-hash copies only**, and it creates backups. Recheck the full designs if any cell library changes.
 
----
+## 9. What the LVS result does and does not prove
 
-## 8. Standard workflow after making a schematic change
+The original Xschem SPICE defines this interface:
 
-**Where:** workspace root. **Order matters.**
-
-**1 — Open the schematic:**
-
-```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
-xschem sch/Sklansky_4bit_custom_SKY130.sch
+```spice
+.subckt Sklansky_4bit_custom_SKY130 A0 B0 A1 B1 A2 B2 A3 B3 S0 S1 S2 S3 G3_0 P3_0 VDD GND
 ```
 
-**2 — Edit and save your schematic in Xschem.** Close the editor before running headless netlisting if you want to avoid editing the file at the same time.
+The extracted Magic layout defines:
 
-**3 — Run structural checks:**
-
-```bash
-python3 scripts/verify_package.py
-python3 scripts/verify_testbench_structure.py
+```spice
+.subckt Sklansky_4bit_Power_Routed A0 B0 A1 B1 A2 B2 A3 B3 S0 S1 S2 S3 Cout VDD GND
 ```
 
-**4 — Rerun the full electrical simulation and verification:**
+The first Netgen comparison against the **unaltered schematic** found a uniquely matching **internal circuit** but failed **top-level pin matching**: `Cout` versus `G3_0`, plus the schematic-only external `P3_0` pin.
 
-```bash
-bash scripts/run_exhaustive.sh
+The reference import script deliberately creates an **LVS-only** comparison copy by renaming the exposed carry pin `G3_0` to `Cout` and removing `P3_0` from the external pin list **while retaining it as an internal net**. With that aligned interface, Netgen reported:
+
+```text
+Final result: Circuits match uniquely.
 ```
 
-**5 — Confirm the final `PASS: all 256 ...` line.** If you intentionally add or change gate instances, `verify_package.py` may need its expected gate-count check updated before it can pass; do not disable verification just to hide a genuine error.
+This is a valid **interface-aligned hierarchical LVS pass** and verifies that the extracted topology matches the chosen reference. It is **not** a claim that the original schematic's 16-pin external interface is identical to the physical layout's 15-pin interface. For an exact unmodified-reference pin match, the physical top would need to expose `P3_0` and use the schematic's `G3_0` carry pin name.
 
----
+Also, DRC and LVS do **not** establish post-layout propagation delay, parasitic-aware power, reliability, or fabrication signoff. Those tasks are deliberately **out of scope** for this project.
 
-## 9. Make a backup BEFORE major changes
+## 10. Backups, historical files, and safe cleanup
 
-**Where:** **parent `Sklansky_4bit_Adder/`**, not `workspace/`.
-
-**Order:** enter parent, create archive, check archive exists, return to workspace.
+Before substantial edits, back up the entire workspace from its **parent** folder:
 
 ```bash
 cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder
@@ -317,60 +407,54 @@ ls -lh workspace_backup_*.tar.gz
 cd workspace
 ```
 
-This backs up all schematics, symbols, scripts, configuration, and simulation results. **Do not** run `rm -rf workspace` without first checking the backup and ensuring you really intend to erase local edits.
+Avoid deleting these active paths:
 
-**Inspect backup contents without restoring anything** (from the parent folder):
+- `sch/`, `scripts/`, `devices/`, `xschemrc` — schematic simulation inputs.
+- `magic/cells/`, `magic/placer/`, `magic/router/`, `magic/verification/` — reproducible physical flow.
+- `simulation_results/Sklansky_4bit_tb.spice` until it has been imported into `magic/verification/reference/` (it can otherwise be regenerated through the simulator flow).
 
-```bash
-cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder
-tar -tzf workspace_backup_YYYYMMDD_HHMMSS.tar.gz | head -n 30
-```
+`README_old.md` and `REPAIR_NOTES.md` are now represented in this consolidated guide; retain them as history or archive them after reviewing this file. The hidden `.magic_legacy_backup_*` and `magic/verification/xor_backups/` folders contain useful rollback copies—avoid deleting them until you have a complete workspace backup and have verified the current flow.
 
-Replace `YYYYMMDD_HHMMSS` with the timestamp from your real archive. Restoring can overwrite newer files, so make a new backup before any restore operation.
+If `original_uploads/` was removed, **do not delete or overwrite other copies expecting this guide to restore it**. The active simulation uses `sch/`, but the legacy `verify_package.py` may still refer to the archival folder (Section 3).
 
----
+`layout/` is not the active automated Magic routing tree in the current organization. Do not delete it solely because the live flow is under `magic/`; first inspect its contents for independent layouts or reports.
 
-## 10. Optional: clean generated simulation output
+## 11. Troubleshooting
 
-**Where:** workspace root. Only do this if you want to regenerate results from scratch. This does **not** delete schematics or scripts.
+| Symptom | Check |
+| --- | --- |
+| Xschem cannot locate a transistor symbol | Run `python3 scripts/setup_sky130_symbols.py`; verify the SKY130 library and `xschemrc`. |
+| ngspice reports input short/shorted VSRC | Inspect `sch/Sklansky_4bit_tb.sch` and run `scripts/verify_testbench_structure.py`. |
+| Simulation prints rows but no final 256-case PASS | Inspect `simulation_results/ngspice.log` and `scripts/verify_waveforms.py`; do not reuse old output. |
+| `verify_package.py` fails because `original_uploads` is absent | Restore an archival original or update that legacy packaging check intentionally; keep using the independent Magic checks. |
+| Magic `--preflight` reports wrong XOR hash | Compare `sha256sum magic/cells/XOR.mag` to Section 6; do not replace a verified master with an old snapshot. |
+| Full Magic reproduction fails | Inspect the latest `magic/verification/runs/clean_*/reproduction_report.json` and its corresponding stage log. |
+| DRC is nonzero | Inspect `final_lvs/magic_final.log` or the failing candidate's DRC log. |
+| LVS reports a port mismatch | Check reference import and distinguish `G3_0`/`Cout` and the extra original `P3_0` port. |
+| LVS reports device or connectivity differences | Inspect `final_lvs/lvs_report.txt`, not just the number of gates. |
+
+## 12. Quick command reference
+
+**All commands below start from the workspace root:**
 
 ```bash
 cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace
-rm -f simulation_results/Sklansky_4bit_tb.spice \
-      simulation_results/xschem_netlist.log \
-      simulation_results/ngspice.log \
-      simulation_results/sklansky4_transient.dat
-bash scripts/run_exhaustive.sh
 ```
-
-The full runner already removes the old transient waveform before starting, to avoid checking stale data after a failed run. Manual cleanup is usually unnecessary.
-
----
-
-## 11. Quick command reference
-
-**All of the following commands run from workspace root** (first run `cd /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace`):
 
 | Task | Command |
 | --- | --- |
-| Open adder schematic | `xschem sch/Sklansky_4bit_custom_SKY130.sch` |
-| Open adder testbench | `xschem sch/Sklansky_4bit_tb.sch` |
-| Open an AND gate | `xschem sch/AND.sch` |
-| Check installed Xschem | `command -v xschem` |
-| Check installed ngspice | `command -v ngspice` |
-| Configure SKY130 symbols | `python3 scripts/setup_sky130_symbols.py` |
+| Open top schematic | `xschem sch/Sklansky_4bit_custom_SKY130.sch` |
+| Open testbench | `xschem sch/Sklansky_4bit_tb.sch` |
+| Open XOR schematic | `xschem sch/XOR.sch` |
+| Configure Xschem symbols | `python3 scripts/setup_sky130_symbols.py` |
 | Configure SKY130 models | `python3 scripts/configure_models.py` |
-| Verify project structure | `python3 scripts/verify_package.py` |
-| Verify testbench structure | `python3 scripts/verify_testbench_structure.py` |
-| Run full 256-case simulation | `bash scripts/run_exhaustive.sh` |
-| Re-check saved waveform | `python3 scripts/verify_waveforms.py simulation_results/sklansky4_transient.dat` |
-| View simulator log | `tail -n 80 simulation_results/ngspice.log` |
-| View Xschem netlisting log | `tail -n 80 simulation_results/xschem_netlist.log` |
+| Check testbench repair | `python3 scripts/verify_testbench_structure.py` |
+| Simulate all 256 inputs | `bash scripts/run_exhaustive.sh` |
+| Check saved waveform only | `python3 scripts/verify_waveforms.py simulation_results/sklansky4_transient.dat` |
+| Import SPICE LVS reference | `python3 magic/verification/prepare_reference.py simulation_results/Sklansky_4bit_tb.spice` |
+| Preflight Magic inputs (no Magic executed) | `python3 magic/verification/pipeline.py --preflight` |
+| **Rebuild and verify layout through LVS** | **`python3 magic/verification/pipeline.py`** |
+| Inspect corrected XOR hash | `sha256sum magic/cells/XOR.mag` |
+| Scan other XOR masters (no modifications) | `python3 magic/verification/sync_xor.py /home/ee431/workspace/EE431_Toolchain_Workspace` |
 
----
-
-## 12. Future layout work (not automated by these scripts)
-
-The `layout/` folder is reserved for **Magic** custom-cell placement, routing, DRC, extraction, and LVS. The available `run_exhaustive.sh` is a **schematic-level transistor simulation and functional test**, not a physical-layout generator. No Magic layout, DRC, LVS, or post-layout run command has been established for this reorganized project yet; add those commands here only after that workflow is configured and tested.
-
-**Recommended development loop:** edit the Xschem schematic -> rerun structural checks -> rerun ngspice exhaustive verification -> implement or update Magic layout -> run DRC/LVS -> perform post-layout simulation and timing/power analysis.
+**Completion criteria:** Fresh schematic functional verification (when applicable), six corrected Magic masters, all 22 gate instances placed, 17 internal nets/13 signal ports/44 supply taps verified, **0 full-layout DRC errors**, and **Netgen `Circuits match uniquely` against the documented interface-aligned Xschem reference**. No additional physical-design stages are required for the chosen LVS stopping point.

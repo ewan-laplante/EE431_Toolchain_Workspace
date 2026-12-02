@@ -1,0 +1,161 @@
+{
+  "source_placement": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/placement_runs/placed_20261202_005421",
+  "gate_count": 22,
+  "cell_pin_labels": {
+    "AND": [
+      {
+        "name": "B",
+        "layer": "poly",
+        "line": "41",
+        "record": "rlabel poly -1550 750 -1550 750 1 B"
+      },
+      {
+        "name": "A",
+        "layer": "poly",
+        "line": "43",
+        "record": "rlabel poly -500 950 -500 950 1 A"
+      },
+      {
+        "name": "Y",
+        "layer": "locali",
+        "line": "45",
+        "record": "rlabel locali 1250 600 1250 600 1 Y"
+      },
+      {
+        "name": "VDD",
+        "layer": "metal1",
+        "line": "47",
+        "record": "rlabel metal1 150 1700 150 1700 1 VDD"
+      },
+      {
+        "name": "GND",
+        "layer": "metal1",
+        "line": "49",
+        "record": "rlabel metal1 -100 200 -100 200 1 GND"
+      }
+    ],
+    "OR": [
+      {
+        "name": "A",
+        "layer": "poly",
+        "line": "41",
+        "record": "rlabel poly 495 810 590 856 1 A"
+      },
+      {
+        "name": "B",
+        "layer": "poly",
+        "line": "43",
+        "record": "rlabel poly 1377 684 1551 765 1 B"
+      },
+      {
+        "name": "VDD",
+        "layer": "metal1",
+        "line": "45",
+        "record": "rlabel metal1 768 2520 1108 2627 1 VDD"
+      },
+      {
+        "name": "GND",
+        "layer": "metal1",
+        "line": "47",
+        "record": "rlabel metal1 3045 -336 3526 -170 1 GND"
+      },
+      {
+        "name": "Y",
+        "layer": "locali",
+        "line": "49",
+        "record": "rlabel locali 3674 1631 3785 1662 1 Y"
+      }
+    ],
+    "XOR": [
+      {
+        "name": "A",
+        "layer": "locali",
+        "line": "99",
+        "record": "rlabel locali 170 500 170 500 7 A"
+      },
+      {
+        "name": "B",
+        "layer": "poly",
+        "line": "101",
+        "record": "rlabel poly -520 790 -520 790 7 B"
+      },
+      {
+        "name": "Y",
+        "layer": "locali",
+        "line": "103",
+        "record": "rlabel locali 5190 680 5190 680 3 Y"
+      },
+      {
+        "name": "VDD",
+        "layer": "space",
+        "line": "105",
+        "record": "rlabel space 3210 2780 3210 2780 7 VDD"
+      },
+      {
+        "name": "GND",
+        "layer": "space",
+        "line": "107",
+        "record": "rlabel space 3120 -1000 3120 -1000 7 GND"
+      }
+    ]
+  },
+  "chosen_pin_labels": {
+    "AND": {
+      "A": "A",
+      "B": "B",
+      "Y": "Y",
+      "VDD": "VDD",
+      "GND": "GND"
+    },
+    "OR": {
+      "A": "A",
+      "B": "B",
+      "Y": "Y",
+      "VDD": "VDD",
+      "GND": "GND"
+    },
+    "XOR": {
+      "A": "A",
+      "B": "B",
+      "Y": "Y",
+      "VDD": "VDD",
+      "GND": "GND"
+    }
+  },
+  "pin_problems": [],
+  "source_hashes": {
+    "Sklansky_4bit_Placed.mag": "9b34ae58f614cf2906a0cc4989d689376f4003a8d511b4a0e87bf78d05323b45",
+    "AND.mag": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+    "OR.mag": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+    "XOR.mag": "75544881d768b4fae2e475b54ccb71e0c3157e54fdfb98a7231ddf68f10fba1d",
+    "NAND.mag": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+    "NOR.mag": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+    "inverter.mag": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8"
+  },
+  "routing_experiment": true,
+  "status": "ROUTE_FILES_READY",
+  "power_routed": false,
+  "external_io_routed": false,
+  "electrically_verified": false,
+  "signal_nets_prepared": 25,
+  "unrouted_single_terminal_nets": [
+    "S1",
+    "P3_0",
+    "S2",
+    "G3_0",
+    "S3"
+  ],
+  "primary_input_nets": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "B0",
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "magic_return_code": -11,
+  "drc_errors": null,
+  "route_status": "ATTEMPTED_NOT_LVS_VERIFIED"
+}

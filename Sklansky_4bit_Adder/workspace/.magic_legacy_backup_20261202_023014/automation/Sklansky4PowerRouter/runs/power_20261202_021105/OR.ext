@@ -1,0 +1,85 @@
+timestamp 1796171931
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use NOR NOR_0 1 0 1300 0 1 2400
+use inverter inverter_0 1 0 6600 0 1 3300
+port "GND" 5 6090 -672 7052 -340 m1
+port "VDD" 1 1536 5040 2216 5254 m1
+port "Y" 3 7348 3262 7570 3324 li
+port "B" 4 2754 1368 3102 1530 p
+port "A" 2 990 1620 1180 1712 p
+node "GND" 1 10479.8 6090 -672 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9584916 21376 0 0 0 0 0 0 0 0 0 0
+node "VDD" 1 8622.46 1536 5040 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8096772 16824 0 0 0 0 0 0 0 0 0 0
+node "Y" 54 347.604 7348 3262 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 75576 1396 0 0 0 0 0 0 0 0 0 0 0 0
+node "B" 137 2021.52 2754 1368 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 445896 3044 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "A" 113 982.458 990 1620 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 178848 1848 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_6586_3266#" 465 2899.74 6586 3266 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14688 552 0 0 837084 9628 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "GND" "Y" 2.57075
+cap "a_6586_3266#" "GND" 11.5917
+cap "A" "GND" 5.91423
+cap "B" "GND" 20.7273
+cap "a_6586_3266#" "Y" 6.09165
+cap "a_6586_3266#" "B" 7.11515
+cap "A" "B" 2.67961
+cap "Y" "VDD" 0.930646
+cap "a_6586_3266#" "VDD" 7.12649
+cap "NOR_0/GND" "NOR_0/A" 0.273677
+cap "NOR_0/GND" "NOR_0/B" -0.37688
+cap "NOR_0/A" "NOR_0/GND" -0.519936
+cap "NOR_0/GND" "NOR_0/B" 1.7799
+cap "NOR_0/A" "NOR_0/VDD" 1.45075
+cap "NOR_0/A" "NOR_0/GND" 16.0083
+cap "NOR_0/A" "NOR_0/VDD" 3.66456
+cap "NOR_0/VDD" "NOR_0/A" 0.328223
+cap "NOR_0/VDD" "NOR_0/B" 1.73823
+cap "NOR_0/GND" "NOR_0/A" 0.352572
+cap "NOR_0/GND" "NOR_0/Y" 1.00339
+cap "NOR_0/A" "NOR_0/Y" 10.6053
+cap "NOR_0/VDD" "NOR_0/A" 0.878831
+cap "NOR_0/GND" "NOR_0/B" 36.3213
+cap "NOR_0/A" "NOR_0/B" -2.6379
+cap "NOR_0/B" "NOR_0/Y" 20.8852
+cap "NOR_0/VDD" "NOR_0/GND" -0.141609
+cap "NOR_0/Y" "NOR_0/GND" 1.11257
+cap "NOR_0/B" "NOR_0/GND" 70.2003
+cap "NOR_0/VDD" "NOR_0/B" 4.05587
+cap "NOR_0/Y" "NOR_0/B" 4.49219
+cap "NOR_0/VDD" "NOR_0/A" 1.70261
+cap "NOR_0/VDD" "NOR_0/A" 0.385207
+cap "NOR_0/Y" "NOR_0/B" 7.22121
+cap "NOR_0/Y" "NOR_0/A" 3.55271e-15
+cap "NOR_0/Y" "NOR_0/B" 4.79252
+cap "NOR_0/Y" "NOR_0/GND" 1.45085
+cap "NOR_0/Y" "NOR_0/VDD" 24.0158
+cap "inverter_0/GND" "NOR_0/Y" 28.822
+cap "NOR_0/VDD" "NOR_0/Y" 3.4562
+cap "inverter_0/GND" "inverter_0/A" 126.06
+cap "inverter_0/A" "inverter_0/Y" 1.87961
+cap "NOR_0/VDD" "inverter_0/A" 122.797
+cap "inverter_0/GND" "NOR_0/VDD" -27.2888
+cap "inverter_0/GND" "inverter_0/Y" 5.07097
+cap "inverter_0/Y" "inverter_0/A" -2.90985
+cap "inverter_0/VDD" "inverter_0/Y" 39.923
+cap "NOR_0/VDD" "NOR_0/Y" -1.42109e-14
+cap "NOR_0/VDD" "NOR_0/B" 0.903304
+cap "NOR_0/VDD" "NOR_0/A" 0.903304
+cap "NOR_0/VDD" "NOR_0/Y" 0.497815
+cap "NOR_0/Y" "NOR_0/VDD" 0.0170411
+cap "NOR_0/VDD" "inverter_0/GND" -12.4913
+cap "NOR_0/VDD" "inverter_0/A" 18.8529
+cap "inverter_0/GND" "inverter_0/Y" -0.42721
+cap "inverter_0/VDD" "inverter_0/Y" 0.545434
+merge "inverter_0/GND" "NOR_0/GND" -3998.33 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2335660 -11552 0 0 0 0 0 0 0 0 0 0
+merge "NOR_0/GND" "VSUBS"
+merge "VSUBS" "GND"
+merge "inverter_0/VDD" "NOR_0/VDD" -4638.53 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2591460 -13232 0 0 0 0 0 0 0 0 0 0
+merge "NOR_0/VDD" "VDD"
+merge "inverter_0/A" "NOR_0/Y" -658.319 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6480 -324 0 0 -15936 -524 0 0 0 0 0 0 0 0 0 0 0 0
+merge "NOR_0/Y" "a_6586_3266#"
+merge "NOR_0/A" "A" -282.866 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -27600 -752 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "NOR_0/B" "B" -334.178 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -27720 -932 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "inverter_0/Y" "Y" -193.866 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -13936 -476 0 0 0 0 0 0 0 0 0 0 0 0

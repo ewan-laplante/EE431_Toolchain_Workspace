@@ -1,0 +1,42 @@
+RUN: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_023053/stages/internal/runs/batch_20261202_023054
+INPUTS: 22 named gates, 25 multi-terminal signal nets; 17 driven internal nets
+SCOPE: no VDD/GND, external input or top-level output routing; no full-adder LVS.
+BASELINE: DRC 0; extracted nets verified: 0
+ROUTING G0: 3 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (1/17)
+ROUTING G2_0: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (2/17)
+ROUTING P1_0: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (3/17)
+ROUTING S0: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (4/17)
+ROUTING P2_and_G1_0: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (5/17)
+ROUTING P3_2_and_G1_0: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (6/17)
+ROUTING P1: 4 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (7/17)
+ROUTING G1_0: 4 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (8/17)
+ROUTING P1_and_G0: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (9/17)
+ROUTING P3_and_G2: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (10/17)
+ROUTING G3_2: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (11/17)
+ROUTING P3_2: 3 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (12/17)
+ROUTING G1: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (13/17)
+ROUTING G3: 2 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (14/17)
+ROUTING P2: 4 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (15/17)
+ROUTING G2: 3 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (16/17)
+ROUTING P3: 4 terminals
+  PASS: DRC=0, intended terminals connected, no cross-net shorts (17/17)
+RESULT: 17/17 driven signal nets verified; 0 remain.
+LAYOUT: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_023053/stages/internal/runs/batch_20261202_023054/Sklansky_4bit_Routed.mag
+REPORT: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_023053/stages/internal/runs/batch_20261202_023054/progress.json
+Even 17/17 is NOT finished routing: input ports, output ports, VDD/GND, full LVS remain.

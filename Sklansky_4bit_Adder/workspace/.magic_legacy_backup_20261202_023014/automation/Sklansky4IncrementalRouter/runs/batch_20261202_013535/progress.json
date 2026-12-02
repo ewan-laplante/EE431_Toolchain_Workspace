@@ -1,0 +1,199 @@
+{
+  "accepted": [
+    "G0",
+    "G2_0",
+    "P1_0",
+    "S0",
+    "P2_and_G1_0",
+    "P3_2_and_G1_0",
+    "P1",
+    "G1_0",
+    "P1_and_G0",
+    "P3_and_G2",
+    "G3_2",
+    "P3_2",
+    "G1",
+    "G3",
+    "P2",
+    "G2",
+    "P3"
+  ],
+  "candidate_cursor": {
+    "G1": 1,
+    "G1_0": 1,
+    "G2": 10,
+    "G2_0": 1,
+    "G3": 10,
+    "G3_2": 1,
+    "P1": 1,
+    "P1_0": 1,
+    "P1_and_G0": 1,
+    "P2": 4,
+    "P2_and_G1_0": 1,
+    "P3": 172,
+    "P3_2": 1,
+    "P3_2_and_G1_0": 7,
+    "P3_and_G2": 7,
+    "S0": 1
+  },
+  "created": "2026-12-02T01:35:35",
+  "external_inputs_routed": false,
+  "failed": {},
+  "full_adder_lvs_passed": false,
+  "internally_driven_nets": 17,
+  "last_modified": "2026-12-02T01:36:13",
+  "multi_terminal_signal_nets": 25,
+  "note": "DRC plus signal-net extraction are incremental checks, not complete LVS.",
+  "order": [
+    "G0",
+    "G2_0",
+    "P1_0",
+    "S0",
+    "P2_and_G1_0",
+    "P3_2_and_G1_0",
+    "P1",
+    "G1_0",
+    "P1_and_G0",
+    "P3_and_G2",
+    "G3_2",
+    "P3_2",
+    "G1",
+    "G3",
+    "P2",
+    "G2",
+    "P3"
+  ],
+  "placement_instances": 22,
+  "power_routed": false,
+  "remaining": [],
+  "seed_g0_requires_fresh_validation": false,
+  "seed_g0_revalidated": true,
+  "seed_g0_source": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4SingleNetRouter/runs/trial_20261202_011840/Sklansky_4bit_Placed_G0_Trial.mag",
+  "source_sha256": {
+    "AND.mag": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+    "NAND.mag": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+    "NOR.mag": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+    "OR.mag": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+    "Sklansky_4bit_Placed.mag": "9b34ae58f614cf2906a0cc4989d689376f4003a8d511b4a0e87bf78d05323b45",
+    "Sklansky_4bit_Signal_Routes.net": "51107b4ccc7359b96f394f995876bed7c51a86d63fe57fb24b07a4d596e43248",
+    "XOR.mag": "75544881d768b4fae2e475b54ccb71e0c3157e54fdfb98a7231ddf68f10fba1d",
+    "inverter.mag": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8",
+    "placement_map.csv": "9282f6e742113bbff6f99ce24e5c29f8c401d9d2fc2122dd881dc91898dc9130"
+  },
+  "status": "ALL_17_INTERNAL_SIGNAL_NETS_VERIFIED",
+  "success": {
+    "G1": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_13_G1.mag",
+      "magic_candidates_run": 1,
+      "x_um": 170.0
+    },
+    "G1_0": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_08_G1_0.mag",
+      "magic_candidates_run": 1,
+      "x_um": 400.0
+    },
+    "G2": {
+      "branch_shift_um": 0.0,
+      "candidate": 9,
+      "checkpoint": "checkpoints/after_16_G2.mag",
+      "magic_candidates_run": 1,
+      "x_um": 325.0
+    },
+    "G2_0": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_02_G2_0.mag",
+      "magic_candidates_run": 1,
+      "x_um": 700.0
+    },
+    "G3": {
+      "branch_shift_um": 0.0,
+      "candidate": 9,
+      "checkpoint": "checkpoints/after_14_G3.mag",
+      "magic_candidates_run": 1,
+      "x_um": 175.0
+    },
+    "G3_2": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_11_G3_2.mag",
+      "magic_candidates_run": 1,
+      "x_um": 470.0
+    },
+    "P1": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_07_P1.mag",
+      "magic_candidates_run": 1,
+      "x_um": 115.0
+    },
+    "P1_0": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_03_P1_0.mag",
+      "magic_candidates_run": 1,
+      "x_um": 240.0
+    },
+    "P1_and_G0": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_09_P1_and_G0.mag",
+      "magic_candidates_run": 1,
+      "x_um": 245.0
+    },
+    "P2": {
+      "branch_shift_um": 6.0,
+      "candidate": 3,
+      "checkpoint": "checkpoints/after_15_P2.mag",
+      "magic_candidates_run": 1,
+      "x_um": 265.0
+    },
+    "P2_and_G1_0": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_05_P2_and_G1_0.mag",
+      "magic_candidates_run": 1,
+      "x_um": 545.0
+    },
+    "P3": {
+      "branch_shift_um": 0.0,
+      "candidate": 171,
+      "checkpoint": "checkpoints/after_17_P3.mag",
+      "magic_candidates_run": 1,
+      "x_um": 465.0
+    },
+    "P3_2": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_12_P3_2.mag",
+      "magic_candidates_run": 1,
+      "x_um": 320.0
+    },
+    "P3_2_and_G1_0": {
+      "branch_shift_um": -10.0,
+      "candidate": 6,
+      "checkpoint": "checkpoints/after_06_P3_2_and_G1_0.mag",
+      "magic_candidates_run": 1,
+      "x_um": 545.0
+    },
+    "P3_and_G2": {
+      "branch_shift_um": -10.0,
+      "candidate": 6,
+      "checkpoint": "checkpoints/after_10_P3_and_G2.mag",
+      "magic_candidates_run": 1,
+      "x_um": 245.0
+    },
+    "S0": {
+      "branch_shift_um": 0.0,
+      "candidate": 0,
+      "checkpoint": "checkpoints/after_04_S0.mag",
+      "magic_candidates_run": 1,
+      "x_um": 110.0
+    }
+  },
+  "top_level_outputs_routed": false
+}

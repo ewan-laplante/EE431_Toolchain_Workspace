@@ -19,6 +19,7 @@ rect 3810 760 3880 790
 rect 4660 160 4690 190
 rect 1770 -190 1820 -160
 rect 2710 -790 2730 -770
+rect 110 490 140 510
 << locali >>
 rect 2700 1850 3600 2000
 rect 990 1720 2140 1730
@@ -66,6 +67,7 @@ rect 2690 -790 2710 -770
 rect 2730 -790 2770 -770
 rect 2690 -810 2770 -790
 rect 2320 -830 2770 -810
+rect 100 475 210 525
 << metal1 >>
 rect 1100 2600 1800 2900
 rect 3350 2600 3900 2900
@@ -102,8 +104,8 @@ rlabel poly -520 790 -520 790 7 B
 port 2 w signal input
 rlabel locali 5190 680 5190 680 3 Y
 port 3 e signal output
-rlabel space 3210 2780 3210 2780 7 VDD
+rlabel metal1 1250 2750 1250 2750 7 VDD
 port 4 w power default
-rlabel space 3120 -1000 3120 -1000 7 GND
+rlabel metal1 1300 -1000 1300 -1000 7 GND
 port 5 w ground default
 << end >>

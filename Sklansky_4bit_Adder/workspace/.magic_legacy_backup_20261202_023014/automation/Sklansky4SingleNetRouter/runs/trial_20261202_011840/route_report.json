@@ -1,0 +1,52 @@
+{
+  "net": "G0",
+  "trunk_x_um": 95.0,
+  "candidate": "Sklansky_4bit_Placed_G0_Trial.mag",
+  "terminals": [
+    {
+      "instance": "G0",
+      "pin": "Y",
+      "cell": "AND",
+      "layer": "locali",
+      "x_um": 29.8,
+      "y_um": 606.0
+    },
+    {
+      "instance": "P1_and_G0",
+      "pin": "B",
+      "cell": "AND",
+      "layer": "poly",
+      "x_um": 152.2,
+      "y_um": 507.7
+    },
+    {
+      "instance": "S1",
+      "pin": "B",
+      "cell": "XOR",
+      "layer": "poly",
+      "x_um": 157.3,
+      "y_um": 719.3
+    }
+  ],
+  "routing_layers": [
+    "metal2",
+    "metal3"
+  ],
+  "source_cells_changed": false,
+  "full_routing_complete": false,
+  "signal_connectivity_verified": false,
+  "power_routed": false,
+  "top_level_io_routed": false,
+  "status": "EXPERIMENTAL_MAGIC_RUN_NOT_CONNECTIVITY_VERIFIED",
+  "input_sha256": {
+    "Sklansky_4bit_Placed.mag": "9b34ae58f614cf2906a0cc4989d689376f4003a8d511b4a0e87bf78d05323b45",
+    "AND.mag": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+    "OR.mag": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+    "XOR.mag": "75544881d768b4fae2e475b54ccb71e0c3157e54fdfb98a7231ddf68f10fba1d",
+    "NAND.mag": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+    "NOR.mag": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+    "inverter.mag": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8"
+  },
+  "magic_return_code": 0,
+  "drc_errors": 62
+}

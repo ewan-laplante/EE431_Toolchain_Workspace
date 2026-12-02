@@ -1,0 +1,16 @@
+cell,available_label,layer,line
+AND,B,poly,41
+AND,A,poly,43
+AND,Y,locali,45
+AND,VDD,metal1,47
+AND,GND,metal1,49
+OR,A,poly,41
+OR,B,poly,43
+OR,VDD,metal1,45
+OR,GND,metal1,47
+OR,Y,locali,49
+XOR,A,locali,99
+XOR,B,poly,101
+XOR,Y,locali,103
+XOR,VDD,space,105
+XOR,GND,space,107

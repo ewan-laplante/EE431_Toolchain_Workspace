@@ -1,0 +1,9 @@
+Prepared 22 CircuitVerse gates in /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/Sklansky4Clean/verification/runs/clean_20261202_022900/placement
+  Types: {'AND': 11, 'XOR': 7, 'OR': 4}
+  Dependency stages: 6
+  Named placement map: placement_map.csv
+  Source cell .mag files were copied without modification.
+PASS: all 22 named instances placed; top-level DRC 0.
+  Layout: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/Sklansky4Clean/verification/runs/clean_20261202_022900/placement/Sklansky_4bit_Placed.mag
+  Map: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/Sklansky4Clean/verification/runs/clean_20261202_022900/placement/placement_map.csv
+  This is a placement only: no signal or power routing, no full-adder LVS.

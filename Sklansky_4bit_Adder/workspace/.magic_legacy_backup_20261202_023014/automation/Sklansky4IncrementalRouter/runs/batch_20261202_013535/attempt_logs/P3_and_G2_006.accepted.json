@@ -1,0 +1,44 @@
+{
+  "branch_shift_um": -10.0,
+  "candidate": 6,
+  "checkpoint": "checkpoints/after_10_P3_and_G2.mag",
+  "drc_errors": 0,
+  "electrical": {
+    "checked_signal_nets": [
+      "g0",
+      "g1_0",
+      "g2_0",
+      "p1",
+      "p1_0",
+      "p1_and_g0",
+      "p2_and_g1_0",
+      "p3_2_and_g1_0",
+      "p3_and_g2",
+      "s0"
+    ],
+    "connected_nodes": {
+      "g0": "s1/b",
+      "g1_0": "s2/b",
+      "g2_0": "s3/b",
+      "p1": "s1/a",
+      "p1_0": "p3_0/b",
+      "p1_and_g0": "g1_0/b",
+      "p2_and_g1_0": "g2_0/b",
+      "p3_2_and_g1_0": "g3_0/b",
+      "p3_and_g2": "g3_2/b",
+      "s0": "s0/y"
+    },
+    "missing": [],
+    "opens": [],
+    "passed": true,
+    "power_shorts": [],
+    "scope": "signal-terminal connectivity only; NOT full LVS or full power/IO verification",
+    "shorts": []
+  },
+  "filtered": {
+    "static_collision": 6
+  },
+  "magic_candidates_run": 1,
+  "net": "P3_and_G2",
+  "x_um": 245.0
+}

@@ -1,0 +1,96 @@
+RUN: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/Sklansky4Clean/verification/runs/clean_20261202_022900/stages/power/runs/power_20261202_022918
+SOURCE: accepted XOR master repair; 22 unchanged gates, 17 internal nets, 13 I/O ports.
+SCOPE: 44 supply taps + 2 top-level power ports; NO full LVS.
+BASELINE PASS: DRC=0, signal nets and ports preserved; 0/44 power taps.
+ROUTING G0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (1/44)
+ROUTING G0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (2/44)
+ROUTING S0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (3/44)
+ROUTING S0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (4/44)
+ROUTING G1/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (5/44)
+ROUTING G1/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (6/44)
+ROUTING P1/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (7/44)
+ROUTING P1/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (8/44)
+ROUTING G2/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (9/44)
+ROUTING G2/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (10/44)
+ROUTING P2/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (11/44)
+ROUTING P2/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (12/44)
+ROUTING G3/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (13/44)
+ROUTING G3/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (14/44)
+ROUTING P3/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (15/44)
+ROUTING P3/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (16/44)
+ROUTING P1_and_G0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (17/44)
+ROUTING P1_and_G0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (18/44)
+ROUTING S1/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (19/44)
+ROUTING S1/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (20/44)
+ROUTING P1_0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (21/44)
+ROUTING P1_0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (22/44)
+ROUTING P3_and_G2/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (23/44)
+ROUTING P3_and_G2/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (24/44)
+ROUTING P3_2/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (25/44)
+ROUTING P3_2/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (26/44)
+ROUTING G1_0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (27/44)
+ROUTING G1_0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (28/44)
+ROUTING G3_2/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (29/44)
+ROUTING G3_2/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (30/44)
+ROUTING P3_0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (31/44)
+ROUTING P3_0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (32/44)
+ROUTING P2_and_G1_0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (33/44)
+ROUTING P2_and_G1_0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (34/44)
+ROUTING S2/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (35/44)
+ROUTING S2/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (36/44)
+ROUTING P3_2_and_G1_0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (37/44)
+ROUTING P3_2_and_G1_0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (38/44)
+ROUTING G2_0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (39/44)
+ROUTING G2_0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (40/44)
+ROUTING G3_0/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (41/44)
+ROUTING G3_0/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (42/44)
+ROUTING S3/VDD
+  PASS: DRC=0, extracted power connectivity, no signal shorts (43/44)
+ROUTING S3/GND
+  PASS: DRC=0, extracted power connectivity, no signal shorts (44/44)
+RESULT: 44/44 supply taps verified; 0 remain.
+LAYOUT: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/Sklansky4Clean/verification/runs/clean_20261202_022900/stages/power/runs/power_20261202_022918/Sklansky_4bit_Power_Routed.mag
+REPORT: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/Sklansky4Clean/verification/runs/clean_20261202_022900/stages/power/runs/power_20261202_022918/power_progress.json
+FULL NETGEN LVS NOT YET RUN.

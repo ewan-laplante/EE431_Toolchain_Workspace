@@ -1,0 +1,25 @@
+magic
+tech sky130A
+timestamp 1796172273
+<< checkpaint >>
+rect -630 -630 2230 2530
+rect 9370 -630 17230 4780
+rect 24370 -630 28830 2580
+rect 39370 -630 44780 3849
+use AND  AND_0
+timestamp 1792615410
+transform 1 0 26750 0 1 0
+box -1750 0 1450 1950
+use NAND  NAND_0
+timestamp 1791403440
+transform 1 0 800 0 1 1150
+box -800 -1150 800 750
+use OR  OR_0
+timestamp 1796171931
+transform 1 0 40050 0 1 408
+box -50 -408 4100 2811
+use XOR  XOR_0
+timestamp 1796164100
+transform 1 0 11250 0 1 1150
+box -1250 -1150 5350 3000
+<< end >>

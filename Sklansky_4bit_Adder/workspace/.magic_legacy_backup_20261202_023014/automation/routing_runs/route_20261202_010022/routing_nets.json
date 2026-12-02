@@ -1,0 +1,213 @@
+[
+  {
+    "net": "G0",
+    "terminals": [
+      "G0/Y",
+      "P1_and_G0/B",
+      "S1/B"
+    ],
+    "count": 3
+  },
+  {
+    "net": "A0",
+    "terminals": [
+      "G0/A",
+      "S0/A"
+    ],
+    "count": 2
+  },
+  {
+    "net": "B0",
+    "terminals": [
+      "G0/B",
+      "S0/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "S0",
+    "terminals": [
+      "S0/Y",
+      "P1_0/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "G1",
+    "terminals": [
+      "G1/Y",
+      "G1_0/A"
+    ],
+    "count": 2
+  },
+  {
+    "net": "A1",
+    "terminals": [
+      "G1/A",
+      "P1/A"
+    ],
+    "count": 2
+  },
+  {
+    "net": "B1",
+    "terminals": [
+      "G1/B",
+      "P1/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "P1",
+    "terminals": [
+      "P1/Y",
+      "P1_and_G0/A",
+      "S1/A",
+      "P1_0/A"
+    ],
+    "count": 4
+  },
+  {
+    "net": "G2",
+    "terminals": [
+      "G2/Y",
+      "P3_and_G2/B",
+      "G2_0/A"
+    ],
+    "count": 3
+  },
+  {
+    "net": "A2",
+    "terminals": [
+      "G2/A",
+      "P2/A"
+    ],
+    "count": 2
+  },
+  {
+    "net": "B2",
+    "terminals": [
+      "G2/B",
+      "P2/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "P2",
+    "terminals": [
+      "P2/Y",
+      "P3_2/B",
+      "P2_and_G1_0/A",
+      "S2/A"
+    ],
+    "count": 4
+  },
+  {
+    "net": "G3",
+    "terminals": [
+      "G3/Y",
+      "G3_2/A"
+    ],
+    "count": 2
+  },
+  {
+    "net": "A3",
+    "terminals": [
+      "G3/A",
+      "P3/A"
+    ],
+    "count": 2
+  },
+  {
+    "net": "B3",
+    "terminals": [
+      "G3/B",
+      "P3/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "P3",
+    "terminals": [
+      "P3/Y",
+      "P3_and_G2/A",
+      "P3_2/A",
+      "S3/A"
+    ],
+    "count": 4
+  },
+  {
+    "net": "P1_and_G0",
+    "terminals": [
+      "P1_and_G0/Y",
+      "G1_0/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "P1_0",
+    "terminals": [
+      "P1_0/Y",
+      "P3_0/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "P3_and_G2",
+    "terminals": [
+      "P3_and_G2/Y",
+      "G3_2/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "P3_2",
+    "terminals": [
+      "P3_2/Y",
+      "P3_0/A",
+      "P3_2_and_G1_0/A"
+    ],
+    "count": 3
+  },
+  {
+    "net": "G1_0",
+    "terminals": [
+      "G1_0/Y",
+      "P2_and_G1_0/B",
+      "S2/B",
+      "P3_2_and_G1_0/B"
+    ],
+    "count": 4
+  },
+  {
+    "net": "G3_2",
+    "terminals": [
+      "G3_2/Y",
+      "G3_0/A"
+    ],
+    "count": 2
+  },
+  {
+    "net": "P2_and_G1_0",
+    "terminals": [
+      "P2_and_G1_0/Y",
+      "G2_0/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "P3_2_and_G1_0",
+    "terminals": [
+      "P3_2_and_G1_0/Y",
+      "G3_0/B"
+    ],
+    "count": 2
+  },
+  {
+    "net": "G2_0",
+    "terminals": [
+      "G2_0/Y",
+      "S3/B"
+    ],
+    "count": 2
+  }
+]

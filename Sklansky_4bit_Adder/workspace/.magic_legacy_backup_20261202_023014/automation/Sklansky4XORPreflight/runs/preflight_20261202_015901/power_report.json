@@ -1,0 +1,225 @@
+{
+  "status": "XOR_REPAIR_REQUIRED",
+  "created": "2026-12-02T01:59:01",
+  "seed": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4IORouter_v1_1/Sklansky4IORouter/runs/io_20261202_015139",
+  "seed_sha256": "0fd090d684b6f4d379b7ddc0abaae3bdb7891966e3ee94e6b957e68254584b29",
+  "original": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORPreflight/runs/preflight_20261202_015901/original",
+  "corrected": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORPreflight/runs/preflight_20261202_015901/corrected",
+  "xor_label_edits": {
+    "VDD": {
+      "old": "rlabel space 3210 2780 3210 2780 7 VDD",
+      "new": "rlabel metal1 1250 2750 1250 2750 7 VDD",
+      "coordinate": [
+        1250,
+        2750
+      ],
+      "metal1_rectangles": [
+        [
+          1100,
+          2600,
+          1800,
+          2900
+        ]
+      ]
+    },
+    "GND": {
+      "old": "rlabel space 3120 -1000 3120 -1000 7 GND",
+      "new": "rlabel metal1 1300 -1000 1300 -1000 7 GND",
+      "coordinate": [
+        1300,
+        -1000
+      ],
+      "metal1_rectangles": [
+        [
+          800,
+          -1150,
+          1850,
+          -850
+        ]
+      ]
+    }
+  },
+  "power_routed": false,
+  "full_lvs_passed": false,
+  "note": "No supply rails added. Port-label repair is experimental until fresh Magic extraction passes.",
+  "original_audit": {
+    "passed": true,
+    "exit_code": 0,
+    "drc": 0,
+    "spice": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORPreflight/runs/preflight_20261202_015901/original/original.spice",
+    "log": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORPreflight/runs/preflight_20261202_015901/original/magic_audit.log"
+  },
+  "original_power": {
+    "passed": false,
+    "subckt_ports": [
+      "a",
+      "b",
+      "y"
+    ],
+    "nand_power_nodes": [],
+    "issues": [
+      "XOR lacks extracted VDD port",
+      "XOR lacks extracted GND port"
+    ]
+  },
+  "original_xor_logic": {
+    "passed": false,
+    "issues": [
+      "NAND_0/A: extracted 'nand_0/a'; expected 'a'"
+    ],
+    "nand_signal_nodes": {
+      "nand_0": {
+        "a": "nand_0/a",
+        "b": "b",
+        "y": "nand_2/a"
+      },
+      "nand_1": {
+        "a": "a",
+        "b": "nand_2/a",
+        "y": "nand_3/a"
+      },
+      "nand_2": {
+        "a": "nand_2/a",
+        "b": "b",
+        "y": "nand_3/b"
+      },
+      "nand_3": {
+        "a": "nand_3/a",
+        "b": "nand_3/b",
+        "y": "y"
+      }
+    },
+    "xor_ports": [
+      "a",
+      "b",
+      "y"
+    ],
+    "canonical_equations": [
+      "t=NAND(A,B)",
+      "u=NAND(A,t)",
+      "v=NAND(t,B)",
+      "Y=NAND(u,v)"
+    ]
+  },
+  "original_signals": {
+    "passed": true,
+    "issues": [],
+    "signal_connectivity": true,
+    "top_level_ports": [
+      "a0",
+      "b0",
+      "a1",
+      "b1",
+      "a2",
+      "b2",
+      "a3",
+      "b3",
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "cout"
+    ]
+  },
+  "corrected_audit": {
+    "passed": true,
+    "exit_code": 0,
+    "drc": 0,
+    "spice": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORPreflight/runs/preflight_20261202_015901/corrected/corrected.spice",
+    "log": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/automation/Sklansky4XORPreflight/runs/preflight_20261202_015901/corrected/magic_audit.log"
+  },
+  "corrected_power": {
+    "passed": true,
+    "subckt_ports": [
+      "a",
+      "b",
+      "vdd",
+      "gnd",
+      "y"
+    ],
+    "nand_power_nodes": [
+      {
+        "instance": "XNAND_0",
+        "VDD": "vdd",
+        "GND": "gnd"
+      },
+      {
+        "instance": "XNAND_1",
+        "VDD": "vdd",
+        "GND": "gnd"
+      },
+      {
+        "instance": "XNAND_2",
+        "VDD": "vdd",
+        "GND": "gnd"
+      },
+      {
+        "instance": "XNAND_3",
+        "VDD": "vdd",
+        "GND": "gnd"
+      }
+    ],
+    "issues": []
+  },
+  "corrected_xor_logic": {
+    "passed": false,
+    "issues": [
+      "NAND_0/A: extracted 'nand_0/a'; expected 'a'"
+    ],
+    "nand_signal_nodes": {
+      "nand_0": {
+        "a": "nand_0/a",
+        "b": "b",
+        "y": "nand_2/a"
+      },
+      "nand_1": {
+        "a": "a",
+        "b": "nand_2/a",
+        "y": "nand_3/a"
+      },
+      "nand_2": {
+        "a": "nand_2/a",
+        "b": "b",
+        "y": "nand_3/b"
+      },
+      "nand_3": {
+        "a": "nand_3/a",
+        "b": "nand_3/b",
+        "y": "y"
+      }
+    },
+    "xor_ports": [
+      "a",
+      "b",
+      "vdd",
+      "gnd",
+      "y"
+    ],
+    "canonical_equations": [
+      "t=NAND(A,B)",
+      "u=NAND(A,t)",
+      "v=NAND(t,B)",
+      "Y=NAND(u,v)"
+    ]
+  },
+  "corrected_signals": {
+    "passed": true,
+    "issues": [],
+    "signal_connectivity": true,
+    "top_level_ports": [
+      "a0",
+      "b0",
+      "a1",
+      "b1",
+      "a2",
+      "b2",
+      "a3",
+      "b3",
+      "s0",
+      "s1",
+      "s2",
+      "s3",
+      "cout"
+    ]
+  }
+}

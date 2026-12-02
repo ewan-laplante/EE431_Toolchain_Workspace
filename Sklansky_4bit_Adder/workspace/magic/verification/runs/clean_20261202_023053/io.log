@@ -1,0 +1,34 @@
+RUN: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_023053/stages/io/runs/io_20261202_023104
+SOURCE: 22 unchanged Magic gate placements; 17/17 internal signal nets accepted.
+SCOPE: 8 operand inputs and 5 top-level outputs only; NO POWER OR LVS.
+BASELINE: DRC=0; 17 internal nets preserved; 0/13 top-level ports accepted.
+ROUTING PORT A0
+  PASS: physical port, fresh DRC=0, extracted connectivity (1/13)
+ROUTING PORT B0
+  PASS: physical port, fresh DRC=0, extracted connectivity (2/13)
+ROUTING PORT A1
+  PASS: physical port, fresh DRC=0, extracted connectivity (3/13)
+ROUTING PORT B1
+  PASS: physical port, fresh DRC=0, extracted connectivity (4/13)
+ROUTING PORT A2
+  PASS: physical port, fresh DRC=0, extracted connectivity (5/13)
+ROUTING PORT B2
+  PASS: physical port, fresh DRC=0, extracted connectivity (6/13)
+ROUTING PORT A3
+  PASS: physical port, fresh DRC=0, extracted connectivity (7/13)
+ROUTING PORT B3
+  PASS: physical port, fresh DRC=0, extracted connectivity (8/13)
+ROUTING PORT S0
+  PASS: physical port, fresh DRC=0, extracted connectivity (9/13)
+ROUTING PORT S1
+  PASS: physical port, fresh DRC=0, extracted connectivity (10/13)
+ROUTING PORT S2
+  PASS: physical port, fresh DRC=0, extracted connectivity (11/13)
+ROUTING PORT S3
+  PASS: physical port, fresh DRC=0, extracted connectivity (12/13)
+ROUTING PORT Cout
+  PASS: physical port, fresh DRC=0, extracted connectivity (13/13)
+RESULT: 13/13 top-level ports verified; 0 remain.
+LAYOUT: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_023053/stages/io/runs/io_20261202_023104/Sklansky_4bit_IO_Routed.mag
+REPORT: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/magic/verification/runs/clean_20261202_023053/stages/io/runs/io_20261202_023104/io_progress.json
+NO VDD/GND power routing, and NOT complete-adder LVS.
