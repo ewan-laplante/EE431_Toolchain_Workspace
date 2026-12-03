@@ -1,0 +1,9 @@
+{
+  "gates": 129,
+  "new_internal_routes": 67,
+  "extension_io_routes": 25,
+  "physical_supply_straps": 258,
+  "extension_supply_straps": 150,
+  "named_signal_port_bindings": 82,
+  "status": "PASS"
+}

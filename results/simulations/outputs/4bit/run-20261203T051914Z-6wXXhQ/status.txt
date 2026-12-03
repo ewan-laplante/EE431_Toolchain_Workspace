@@ -1,0 +1,1 @@
+FAIL [4bit] Xschem could not netlist the testbench.

@@ -1,0 +1,221 @@
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Sklansky_8bit_extension_tb.sch
+**.subckt Sklansky_8bit_extension_tb
+xDUT ?1 A4 ?1 B4 ?1 A5 ?1 B5 ?1 A6 ?1 B6 ?1 A7 ?1 B7 ?1 G3_0 ?1 P3_0 ?1 S4 ?1 S5 ?1 S6 ?1 S7 ?1 G7_0 ?1 P7_0 ?1 VDD ?1 0  Sklansky_8bit_extension_custom_SKY130
+**** end_element
+VA4 ?1 A4 ?1 0  PULSE(0 1.8 100n 100p 100p 100n 200n)
+**** end_element
+VB4 ?1 B4 ?1 0  PULSE(0 1.8 1.6u 100p 100p 1.6u 3.2u)
+**** end_element
+VA5 ?1 A5 ?1 0  PULSE(0 1.8 200n 100p 100p 200n 400n)
+**** end_element
+VB5 ?1 B5 ?1 0  PULSE(0 1.8 3.2u 100p 100p 3.2u 6.4u)
+**** end_element
+VA6 ?1 A6 ?1 0  PULSE(0 1.8 400n 100p 100p 400n 800n)
+**** end_element
+VB6 ?1 B6 ?1 0  PULSE(0 1.8 6.4u 100p 100p 6.4u 12.8u)
+**** end_element
+VA7 ?1 A7 ?1 0  PULSE(0 1.8 800n 100p 100p 800n 1.6u)
+**** end_element
+VB7 ?1 B7 ?1 0  PULSE(0 1.8 12.8u 100p 100p 12.8u 25.6u)
+**** end_element
+VG3_0 ?1 G3_0 ?1 0  PULSE(0 1.8 25.6u 100p 100p 25.6u 51.2u)
+**** end_element
+VP3_0 ?1 P3_0 ?1 0  PULSE(0 1.8 51.2u 100p 100p 51.2u 102.4u)
+**** end_element
+VSUP ?1 VDD ?1 0  1.8
+**** end_element
+**** begin user architecture code
+* SKY130 TT test; model path updated by configure_models.py
+.lib /usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+.temp 27
+.options reltol=1e-4
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=15
+tran 2n 102400n 0 2n
+wrdata sklansky8_ext1024_transient.dat v(a4) v(b4) v(a5) v(b5) v(a6) v(b6) v(a7) v(b7) v(g3_0) v(p3_0) v(s4) v(s5) v(s6) v(s7) v(g7_0) v(p7_0)
+.endc
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  Sklansky_8bit_extension_custom_SKY130.sym # of pins=18
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Sklansky_8bit_extension_custom_SKY130.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Sklansky_8bit_extension_custom_SKY130.sch
+.subckt Sklansky_8bit_extension_custom_SKY130 A4 B4 A5 B5 A6 B6 A7 B7 G3_0 P3_0 S4 S5 S6 S7 G7_0 P7_0 VDD GND 
+*.ipin A4
+*.ipin B4
+*.ipin A5
+*.ipin B5
+*.ipin A6
+*.ipin B6
+*.ipin A7
+*.ipin B7
+*.ipin G3_0
+*.ipin P3_0
+*.opin S4
+*.opin S5
+*.opin S6
+*.opin S7
+*.opin G7_0
+*.opin P7_0
+*.iopin VDD
+*.iopin GND
+xe01 ?1 A4 ?1 B4 ?1 VDD ?1 G4 ?1 GND  AND
+**** end_element
+xe02 ?1 A5 ?1 B5 ?1 VDD ?1 G5 ?1 GND  AND
+**** end_element
+xe03 ?1 A6 ?1 B6 ?1 VDD ?1 G6 ?1 GND  AND
+**** end_element
+xe04 ?1 A7 ?1 B7 ?1 VDD ?1 G7 ?1 GND  AND
+**** end_element
+xe05 ?1 VDD ?1 A4 ?1 B4 ?1 P4 ?1 GND  XOR
+**** end_element
+xe06 ?1 VDD ?1 A5 ?1 B5 ?1 P5 ?1 GND  XOR
+**** end_element
+xe07 ?1 VDD ?1 A6 ?1 B6 ?1 P6 ?1 GND  XOR
+**** end_element
+xe08 ?1 VDD ?1 A7 ?1 B7 ?1 P7 ?1 GND  XOR
+**** end_element
+xe09 ?1 P5 ?1 G4 ?1 VDD ?1 n_AND_04 ?1 GND  AND
+**** end_element
+xe10 ?1 P7 ?1 G6 ?1 VDD ?1 n_AND_06 ?1 GND  AND
+**** end_element
+xe11 ?1 P7 ?1 P6 ?1 VDD ?1 P7_6 ?1 GND  AND
+**** end_element
+xe12 ?1 P5 ?1 P4 ?1 VDD ?1 P5_4 ?1 GND  AND
+**** end_element
+xe13 ?1 P4 ?1 G3_0 ?1 VDD ?1 n_AND_11 ?1 GND  AND
+**** end_element
+xe14 ?1 VDD ?1 P4 ?1 G3_0 ?1 S4 ?1 GND  XOR
+**** end_element
+xe15 ?1 P7_6 ?1 P5_4 ?1 VDD ?1 P7_4 ?1 GND  AND
+**** end_element
+xe16 ?1 G5 ?1 n_AND_04 ?1 G5_4 ?1 GND ?1 VDD  OR
+**** end_element
+xe17 ?1 G7 ?1 n_AND_06 ?1 G7_6 ?1 GND ?1 VDD  OR
+**** end_element
+xe18 ?1 G4 ?1 n_AND_11 ?1 G4_0 ?1 GND ?1 VDD  OR
+**** end_element
+xe19 ?1 P7_6 ?1 G5_4 ?1 VDD ?1 n_AND_08 ?1 GND  AND
+**** end_element
+xe20 ?1 G4_0 ?1 P5_4 ?1 VDD ?1 n_AND_12 ?1 GND  AND
+**** end_element
+xe21 ?1 P6 ?1 G5_4 ?1 VDD ?1 n_AND_13 ?1 GND  AND
+**** end_element
+xe22 ?1 P7_4 ?1 G3_0 ?1 VDD ?1 n_AND_14 ?1 GND  AND
+**** end_element
+xe23 ?1 P7_4 ?1 P3_0 ?1 VDD ?1 P7_0 ?1 GND  AND
+**** end_element
+xe24 ?1 VDD ?1 P5 ?1 G4_0 ?1 S5 ?1 GND  XOR
+**** end_element
+xe25 ?1 G7_6 ?1 n_AND_08 ?1 G7_4 ?1 GND ?1 VDD  OR
+**** end_element
+xe26 ?1 G5_4 ?1 n_AND_12 ?1 G5_0 ?1 GND ?1 VDD  OR
+**** end_element
+xe27 ?1 G6 ?1 n_AND_13 ?1 G6_4 ?1 GND ?1 VDD  OR
+**** end_element
+xe28 ?1 P6 ?1 G5_0 ?1 VDD ?1 n_AND_05 ?1 GND  AND
+**** end_element
+xe29 ?1 G7_4 ?1 n_AND_14 ?1 G7_0 ?1 GND ?1 VDD  OR
+**** end_element
+xe30 ?1 VDD ?1 P6 ?1 G5_0 ?1 S6 ?1 GND  XOR
+**** end_element
+xe31 ?1 G6_4 ?1 n_AND_05 ?1 G6_0 ?1 GND ?1 VDD  OR
+**** end_element
+xe32 ?1 VDD ?1 P7 ?1 G6_0 ?1 S7 ?1 GND  XOR
+**** end_element
+.ends
+
+
+* expanding   symbol:  AND.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/AND.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/AND.sch
+.subckt AND A B VDD Y GND 
+*.ipin A
+*.ipin B
+*.iopin VDD
+*.opin Y
+*.iopin GND
+x1 ?1 VDD ?1 A ?1 net1 ?1 B ?1 GND  NAND
+**** end_element
+x2 ?1 net1 ?1 Y ?1 VDD ?1 GND  Inverter
+**** end_element
+.ends
+
+
+* expanding   symbol:  XOR.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/XOR.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/XOR.sch
+.subckt XOR VDD A B Y GND 
+*.ipin A
+*.ipin B
+*.iopin VDD
+*.iopin GND
+*.opin Y
+x1 ?1 VDD ?1 A ?1 net1 ?1 B ?1 GND  NAND
+**** end_element
+x2 ?1 VDD ?1 A ?1 net2 ?1 net1 ?1 GND  NAND
+**** end_element
+x3 ?1 VDD ?1 net1 ?1 net3 ?1 B ?1 GND  NAND
+**** end_element
+x4 ?1 VDD ?1 net2 ?1 Y ?1 net3 ?1 GND  NAND
+**** end_element
+.ends
+
+
+* expanding   symbol:  OR.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/OR.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/OR.sch
+.subckt OR A B Y GND VDD 
+*.ipin A
+*.ipin B
+*.opin Y
+*.iopin GND
+*.iopin VDD
+x1 ?1 A ?1 B ?1 GND ?1 VDD ?1 net1  NOR
+**** end_element
+x2 ?1 net1 ?1 Y ?1 VDD ?1 GND  Inverter
+**** end_element
+.ends
+
+
+* expanding   symbol:  NAND.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/NAND.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/NAND.sch
+.subckt NAND VDD A Y B GND 
+*.ipin A
+*.opin Y
+*.iopin VDD
+*.iopin GND
+*.ipin B
+**** spice_prefix X
+M4 ?1 Y ?1 A ?1 VDD ?1 VDD  sky130_fd_pr__pfet_01v8 L=0.5 W=2
++ nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)'
++ nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 
++ mult=1 m=1
+**** end_element
+**** spice_prefix X
+M3 ?1 Y ?1 B ?1 VDD ?1 VDD  sky130_fd_pr__pfet_01v8 L=0.5 W=2
++ nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)'
++ nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 
++ mult=1 m=1
+**** end_element
+**** spice_prefix X
+M2 ?1 Y ?1 B ?1 net1 ?1 GND  sky130_fd_pr__nfet_01v8 L=0.5 W=2
++ nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)'
++ nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 
++ mult=1 m=1
+**** end_element
+**** spice_prefix X
+M1 ?1 net1 ?1 A ?1 GND ?1 GND  sky130_fd_pr__nfet_01v8 L=0.5 W=2
++ nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)'
++ nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 
++ mult=1 m=1
+**** end_element
+.ends
+
+
+* expanding   symbol:  Inverter.sym # of pins=4
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Inverter.sym
+** sch_path: /hom

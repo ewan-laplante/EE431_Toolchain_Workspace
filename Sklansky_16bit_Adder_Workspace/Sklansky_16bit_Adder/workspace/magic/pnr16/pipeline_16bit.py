@@ -100,6 +100,11 @@ def preflight(require_tools=False):
     return provenance
 
 def verify(run,reference):
+    sys.path.insert(0,str(MPR.parent))
+    from shared import (EXT_IN as EXTENSION_INPUTS, EXT_OUT as EXTENSION_OUTPUTS,
+                        cells_and_nets, electrical, metal_supply_connections)
+    from spice_check import logical_pins, parse_spice
+
     final=run/'final_lvs';final.mkdir(exist_ok=True)
     for name in (TOP+'.mag',*(cell+'.mag' for cell in CELLS)):
         shutil.copy2(run/name,final/name)
@@ -119,6 +124,28 @@ def verify(run,reference):
          'Independent full DRC or extraction failed; see '+str(final/'magic_final.log'))
     spice=final/'Sklansky16_layout_lvs.spice'
     need(spice.is_file() and spice.stat().st_size>100,'Magic did not write extracted SPICE')
+    rows,_,_,_,lower,remaining=cells_and_nets(run)
+    signal_ports=EXT_IN|EXT_OUT
+    power={(row['magic_instance'],rail) for row in rows for rail in ('VDD','GND')}
+    connectivity=electrical(final,spice,rows,lower|remaining|signal_ports,
+                            signal_ports|{'VDD','GND'},power)
+    need(connectivity['passed'],'Independent extracted connectivity failed: '+repr(connectivity['issues']))
+    wired=metal_supply_connections(final/(TOP+'.ext'),rows)
+    missing_power={f'{inst}/{rail}' for inst,rail in power}-wired
+    need(not missing_power,'Independent physical supply check found opens: '+repr(sorted(missing_power)))
+    pins=logical_pins(rows)
+    physical,missing=parse_spice(spice,{inst for inst,_ in pins})
+    named_ports={port.lower() for port in signal_ports}
+    named_pins={pin:net for pin,net in pins.items() if net in named_ports}
+    wrong_pins={pin:(net,physical.get(pin)) for pin,net in named_pins.items()
+                if physical.get(pin)!=net}
+    need(not missing and not wrong_pins,'Independent named port checks failed: '+repr(wrong_pins))
+    connectivity_log=final/'connectivity.json'
+    connectivity_log.write_text(json.dumps({'gates':len(rows), 'new_internal_routes':len(remaining),
+        'extension_io_routes':len(EXTENSION_INPUTS)+len(EXTENSION_OUTPUTS),
+        'physical_supply_straps':len(wired),
+        'extension_supply_straps':sum(row['origin']=='upper8' for row in rows)*2,
+        'named_signal_port_bindings':len(named_pins), 'status':'PASS'},indent=2)+'\n')
     cmd=['netgen','-batch','lvs',str(spice)+' '+TOP,
          str(reference)+' '+REF_TOP,str(NETGEN_RC),'lvs_report.txt']
     with (final/'netgen.log').open('w') as f:
@@ -132,7 +159,8 @@ def verify(run,reference):
     print('FINAL NETGEN:',verdict)
     print('SUCCESS: PASS_DRC_0_FULL_16BIT_XSCHEM_LVS')
     return {'status':'PASS_DRC_0_FULL_16BIT_XSCHEM_LVS',
-            'layout':str(final/(TOP+'.mag')),'lvs_report':str(report)}
+            'layout':str(final/(TOP+'.mag')),'lvs_report':str(report),
+            'connectivity_report':str(connectivity_log)}
 
 def main():
     ap=argparse.ArgumentParser()

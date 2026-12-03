@@ -1,0 +1,1 @@
+FAIL [8bit_extension] Xschem could not netlist the testbench.

@@ -324,12 +324,8 @@ def maze_variants(old, supply, anchor, limit=4):
             return
 
 
-    # Fallback: escape on Metal2 when the source Metal3 is blocked.
-    idx = RectangleIndex(old, supply)
-
-    if idx.clear(3, square(*anchor, 34)):
-        return
-
+    # A clear Metal3 landing can still be boxed in by existing routes.
+    # Try shifting the Via2 landing along Metal2 after direct paths run out.
     for m2path in _m2_source_escapes(old, supply, anchor):
 
         exit_pt = m2path[-1]

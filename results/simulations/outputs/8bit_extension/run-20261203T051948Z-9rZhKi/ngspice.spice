@@ -1,0 +1,199 @@
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Sklansky_8bit_extension_tb.sch
+**.subckt Sklansky_8bit_extension_tb
+xDUT A4 B4 A5 B5 A6 B6 A7 B7 G3_0 P3_0 S4 S5 S6 S7 G7_0 P7_0 VDD 0
++ Sklansky_8bit_extension_custom_SKY130
+VA4 A4 0 PULSE(0 1.8 100n 100p 100p 100n 200n)
+VB4 B4 0 PULSE(0 1.8 1.6u 100p 100p 1.6u 3.2u)
+VA5 A5 0 PULSE(0 1.8 200n 100p 100p 200n 400n)
+VB5 B5 0 PULSE(0 1.8 3.2u 100p 100p 3.2u 6.4u)
+VA6 A6 0 PULSE(0 1.8 400n 100p 100p 400n 800n)
+VB6 B6 0 PULSE(0 1.8 6.4u 100p 100p 6.4u 12.8u)
+VA7 A7 0 PULSE(0 1.8 800n 100p 100p 800n 1.6u)
+VB7 B7 0 PULSE(0 1.8 12.8u 100p 100p 12.8u 25.6u)
+VG3_0 G3_0 0 PULSE(0 1.8 25.6u 100p 100p 25.6u 51.2u)
+VP3_0 P3_0 0 PULSE(0 1.8 51.2u 100p 100p 51.2u 102.4u)
+VSUP VDD 0 1.8
+**** begin user architecture code
+* SKY130 TT test; model path updated by configure_models.py
+.lib "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+.options reltol=1e-4
+.control
+set wr_singlescale
+set wr_vecnames
+option numdgt=15
+tran 2n 102400n 0 2n
+wrdata sklansky8_ext1024_transient.dat v(a4) v(b4) v(a5) v(b5) v(a6) v(b6) v(a7) v(b7) v(g3_0)
++ v(p3_0) v(s4) v(s5) v(s6) v(s7) v(g7_0) v(p7_0)
+quit
+.endc
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  Sklansky_8bit_extension_custom_SKY130.sym # of pins=18
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Sklansky_8bit_extension_custom_SKY130.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Sklansky_8bit_extension_custom_SKY130.sch
+.subckt Sklansky_8bit_extension_custom_SKY130 A4 B4 A5 B5 A6 B6 A7 B7 G3_0 P3_0 S4 S5 S6 S7 G7_0
++ P7_0 VDD GND
+*.ipin A4
+*.ipin B4
+*.ipin A5
+*.ipin B5
+*.ipin A6
+*.ipin B6
+*.ipin A7
+*.ipin B7
+*.ipin G3_0
+*.ipin P3_0
+*.opin S4
+*.opin S5
+*.opin S6
+*.opin S7
+*.opin G7_0
+*.opin P7_0
+*.iopin VDD
+*.iopin GND
+xe01 A4 B4 VDD G4 GND AND
+xe02 A5 B5 VDD G5 GND AND
+xe03 A6 B6 VDD G6 GND AND
+xe04 A7 B7 VDD G7 GND AND
+xe05 VDD A4 B4 P4 GND XOR
+xe06 VDD A5 B5 P5 GND XOR
+xe07 VDD A6 B6 P6 GND XOR
+xe08 VDD A7 B7 P7 GND XOR
+xe09 P5 G4 VDD n_AND_04 GND AND
+xe10 P7 G6 VDD n_AND_06 GND AND
+xe11 P7 P6 VDD P7_6 GND AND
+xe12 P5 P4 VDD P5_4 GND AND
+xe13 P4 G3_0 VDD n_AND_11 GND AND
+xe14 VDD P4 G3_0 S4 GND XOR
+xe15 P7_6 P5_4 VDD P7_4 GND AND
+xe16 G5 n_AND_04 G5_4 GND VDD OR
+xe17 G7 n_AND_06 G7_6 GND VDD OR
+xe18 G4 n_AND_11 G4_0 GND VDD OR
+xe19 P7_6 G5_4 VDD n_AND_08 GND AND
+xe20 G4_0 P5_4 VDD n_AND_12 GND AND
+xe21 P6 G5_4 VDD n_AND_13 GND AND
+xe22 P7_4 G3_0 VDD n_AND_14 GND AND
+xe23 P7_4 P3_0 VDD P7_0 GND AND
+xe24 VDD P5 G4_0 S5 GND XOR
+xe25 G7_6 n_AND_08 G7_4 GND VDD OR
+xe26 G5_4 n_AND_12 G5_0 GND VDD OR
+xe27 G6 n_AND_13 G6_4 GND VDD OR
+xe28 P6 G5_0 VDD n_AND_05 GND AND
+xe29 G7_4 n_AND_14 G7_0 GND VDD OR
+xe30 VDD P6 G5_0 S6 GND XOR
+xe31 G6_4 n_AND_05 G6_0 GND VDD OR
+xe32 VDD P7 G6_0 S7 GND XOR
+.ends
+
+
+* expanding   symbol:  AND.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/AND.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/AND.sch
+.subckt AND A B VDD Y GND
+*.ipin A
+*.ipin B
+*.iopin VDD
+*.opin Y
+*.iopin GND
+x1 VDD A net1 B GND NAND
+x2 net1 Y VDD GND Inverter
+.ends
+
+
+* expanding   symbol:  XOR.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/XOR.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/XOR.sch
+.subckt XOR VDD A B Y GND
+*.ipin A
+*.ipin B
+*.iopin VDD
+*.iopin GND
+*.opin Y
+x1 VDD A net1 B GND NAND
+x2 VDD A net2 net1 GND NAND
+x3 VDD net1 net3 B GND NAND
+x4 VDD net2 Y net3 GND NAND
+.ends
+
+
+* expanding   symbol:  OR.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/OR.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/OR.sch
+.subckt OR A B Y GND VDD
+*.ipin A
+*.ipin B
+*.opin Y
+*.iopin GND
+*.iopin VDD
+x1 A B GND VDD net1 NOR
+x2 net1 Y VDD GND Inverter
+.ends
+
+
+* expanding   symbol:  NAND.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/NAND.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/NAND.sch
+.subckt NAND VDD A Y B GND
+*.ipin A
+*.opin Y
+*.iopin VDD
+*.iopin GND
+*.ipin B
+XM4 Y A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM3 Y B VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y B net1 GND sky130_fd_pr__nfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM1 net1 A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  Inverter.sym # of pins=4
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Inverter.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/Inverter.sch
+.subckt Inverter A Y VDD GND
+*.ipin A
+*.opin Y
+*.iopin VDD
+*.iopin GND
+XM1 Y A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  NOR.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/NOR.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/results/xschem/8bit_extension/NOR.sch
+.subckt NOR A B GND VDD Y
+*.ipin A
+*.ipin B
+*.iopin GND
+*.iopin VDD
+*.opin Y
+XM1 Y A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y B GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM3 Y B net1 VDD sky130_fd_pr__pfet_01v8 L=0.5 W=4 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=4 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+.end

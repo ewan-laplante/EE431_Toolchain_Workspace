@@ -16,7 +16,7 @@ from spice_check import check,parse_spice
 from power_maze import maze_variants, build_maze_power_tcl
 from shared import (TOP,CAND,CELLS,SIGNAL_IN,SIGNAL_OUT,EXT_IN,EXT_OUT,POWER,
                     ALL_FINAL_PORTS,require,sha,rect,square,segment,cells_and_nets,
-                    top_signature,top_ports,magic,fresh,electrical,tcl_add_shape,
+                    top_signature,top_ports,magic,fresh,electrical,metal_supply_connections,tcl_add_shape,
                     route_m2m3,route_m4_overpass,route_m5_overpass,static_overlap,
                     static_overlap_with_terminal_access)
 
@@ -299,7 +299,8 @@ def signal_order(nets,remaining):
 def audit_state(work,state,rows,lower,rc,timeout,tag='state',candidate=False):
     cell=CAND if candidate else TOP
     report=fresh(work,cell,tag,rc,timeout)
-    if report['exit'] or report['drc']!=0 or not report['extracted'] or not report['spice'].is_file():
+    if (report['exit'] or report['drc']!=0 or not report['extracted']
+            or not report['spice'].is_file() or not report['ext'].is_file()):
         return False,{'failure':'Magic DRC or extraction','audit':report}
     ports=BASE_PORTS|set(state['routed_io'])
     power=set((x.split('/')[0],x.split('/')[1]) for x in state['power_taps'])
@@ -311,7 +312,14 @@ def audit_state(work,state,rows,lower,rc,timeout,tag='state',candidate=False):
         checked=set(lower)|set(state['routed_internal'])|set(SIGNAL_IN[:16])|set(state['routed_io'])
         verified=electrical(work,report['spice'],rows,sorted(checked),ports,power,work/((CAND if candidate else TOP)+'.mag'))
     if not verified['passed']:return False,{'failure':'Extracted connectivity/port audit','detail':verified}
-    return True,{'drc':0,'connectivity':True,'spice_file':str(report['spice'])}
+    expected_power=set(state['power_taps'])|{
+        f'{row["magic_instance"]}/{supply}' for row in rows
+        if row['origin']!='upper8' for supply in POWER}
+    missing_power=expected_power-metal_supply_connections(report['ext'],rows)
+    if missing_power:
+        return False,{'failure':'Missing physical supply straps','taps':sorted(missing_power)}
+    return True,{'drc':0,'connectivity':True,'spice_file':str(report['spice']),
+                 'ext_file':str(report['ext'])}
 
 def commit_candidate(work,state,rows,lower,rc,timeout,tag,port=None,power=None):
     trial=dict(state)
@@ -555,7 +563,7 @@ def power_route_plans(supply):
     if supply == 'GND':
         return (
             ('m5', 0, 0), ('m5_late', 0, 1000), ('m5_late', 0, 800),
-            ('m5_late', 0, 1200), ('m4', 0, 0),
+            ('m5_late', 0, 1200),
             ('m5', 500, 0), ('m5_late', 500, 1000),
             ('m5', -500, 0), ('m5_late', -500, 1000),
             ('m5_late', 0, 1600), ('m5', 1000, 0),
@@ -652,11 +660,7 @@ def power_route_candidates(work, placements, inst, supply):
                 good.append((cost,candidate))
             else:
                 fallback.append(candidate)
-    # Geometry-screened candidates first. Full Magic/extraction is mandatory.
-    for _,candidate in sorted(good,key=lambda p:p[0]):
-        yield candidate
-    # Preserve original option to try physically legal same-net overlaps.
-    yield from fallback
+    return [candidate for _,candidate in sorted(good,key=lambda p:p[0])],fallback
 
 
 def power_maze_candidates(work, placements, inst, supply, max_paths=6):
@@ -696,29 +700,45 @@ def power_maze_candidates(work, placements, inst, supply, max_paths=6):
 
 
 def try_power(work,state,rows,lower,placements,inst,supply,rc,timeout,
-              max_attempts,power_maze=False):
+              max_attempts,power_maze=False,verified_ext=None):
     """Mixed legacy and bounded A* power routing, all Magic audited.
 
     Try a few known working shapes first. If those fail, test novel maze
     routes, then retain the older geometric proposals as a fallback.
     The state is unchanged until commit_candidate validates the route.
     """
+    name=f'{inst}/{supply}'
+    if verified_ext is not None:
+        if name in metal_supply_connections(verified_ext,rows):
+            tag=f'pwr_{inst}_{supply}_existing'
+            trial={**state,'power_taps':state['power_taps']+[name]}
+            ok,details=audit_state(work,trial,rows,lower,rc,timeout,tag)
+            if not ok:
+                return False,details
+            checkpoint=work/'checkpoints'/f'{len(state["routed_internal"]):02d}_{len(state["routed_io"]):02d}_{len(trial["power_taps"]):02d}_{tag}.mag'
+            checkpoint.parent.mkdir(exist_ok=True)
+            shutil.copy2(work/(TOP+'.mag'),checkpoint)
+            return True,{'trials':0,'mode':'existing',**details}
+
     tried=0; last=[]
-    old_candidates=iter(power_route_candidates(work,placements,inst,supply))
-    first=itertools.islice(old_candidates,4)
+    screened,fallback=power_route_candidates(work,placements,inst,supply)
+    failed=state.get('failed') or {}
+    fixed_first=0 if failed.get('name')==name and power_maze else 4
     def plans():
-        for pt,mode,offset,escape in first:
+        for pt,mode,offset,escape in screened[:fixed_first]:
             yield pt,mode,offset,escape,None
         if power_maze:
             for pt,route in power_maze_candidates(work,placements,inst,supply):
                 yield pt,'maze',0,0,route
-        for pt,mode,offset,escape in old_candidates:
+        # Keep fixed paths with possible same-net overlap as a fallback.
+        for pt,mode,offset,escape in itertools.chain(screened[fixed_first:],fallback):
             yield pt,mode,offset,escape,None
 
     for point,mode,offset,escape_dy,maze_route in plans():
         if tried>=max_attempts: break
         tried+=1
-        tag=f'pwr_{inst}_{supply}_{tried:02d}'
+        suffix=f'maze_{tried:02d}' if maze_route is not None else f'{tried:02d}'
+        tag=f'pwr_{inst}_{supply}_{suffix}'
         (work/(CAND+'.mag')).unlink(missing_ok=True)
         if maze_route is None:
             tcl=build_power_tap(inst,supply,point,mode,offset,escape_dy)
@@ -735,8 +755,8 @@ def try_power(work,state,rows,lower,placements,inst,supply,rc,timeout,
             last.append({**info,'reason':'Magic generation failure','exit':code})
             continue
         ok,details=commit_candidate(work,state,rows,lower,rc,timeout,tag,
-                                    power=f'{inst}/{supply}')
-        if ok:return True,{'trials':tried,**info}
+                                    power=name)
+        if ok:return True,{'trials':tried,**info,**details}
         last.append({**info,'detail':details})
     return False,{'attempted':tried,'last':last[-3:]}
 
@@ -841,6 +861,11 @@ def main(argv=None):
                 remember('power_link','VDD_GND',False,detail);return 7
             state['power_linked']=True;remember('power_link','VDD_GND',True,detail)
             print(' PASS DRC 0 + extraction',flush=True)
+        # The layout can change during signal, I/O or bus routing. Use an
+        # extraction of the accepted power-routing seed before examining pins.
+        ok,detail=audit_state(work,state,rows,lower,args.magicrc,args.timeout,'power_seed')
+        require(ok,'Power-routing seed failed its audit: '+repr(detail))
+        verified_ext=Path(detail['ext_file'])
         upper=[r['magic_instance'] for r in rows if r['origin']=='upper8']
         for inst in upper:
             for supply in POWER:
@@ -848,9 +873,11 @@ def main(argv=None):
                 if name in state['power_taps']:continue
                 print(f'ROUTE SUPPLY {name} ({len(state["power_taps"])+1}/{2*len(upper)})',flush=True)
                 ok,detail=try_power(work,state,rows,lower,placements,inst,supply,
-                                    args.magicrc,args.timeout,args.max_power_attempts,args.power_maze)
+                                    args.magicrc,args.timeout,args.max_power_attempts,args.power_maze,
+                                    verified_ext=verified_ext)
                 if not ok:
                     remember('power',name,False,detail);return 8
+                verified_ext=Path(detail['ext_file'])
                 state['power_taps'].append(name);remember('power',name,True,detail)
                 print(' PASS DRC 0 + full supply connectivity',flush=True)
         require(len(state['routed_internal'])==len(remaining) and len(state['routed_io'])==len(EXT_IN+EXT_OUT) and len(state['power_taps'])==2*len(upper),

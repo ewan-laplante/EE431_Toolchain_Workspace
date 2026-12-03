@@ -1,0 +1,5 @@
+# Open Xschem from the directory containing the packaged schematic.
+set XSCHEM_LIBRARY_PATH "[pwd]:${XSCHEM_SHAREDIR}/xschem_library"
+if {[info exists env(SKLANSKY_XSCHEM_CONF)]} {
+    set USER_CONF_DIR $env(SKLANSKY_XSCHEM_CONF)
+}

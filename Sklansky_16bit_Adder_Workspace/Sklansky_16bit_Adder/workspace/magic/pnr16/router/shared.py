@@ -95,7 +95,38 @@ def fresh(work,cell,tag,rc,timeout):
     log=work/(tag+'.log');code=magic(work,tcl,log,rc,timeout)
     s=log.read_text(errors='replace');m=re.findall(r'FULL_DRC:\s*(\d+)',s)
     return {'exit':code,'drc':int(m[-1]) if m else None,'extracted':'FRESH_EXTRACTED' in s,
-            'spice':work/(tag+'.spice'),'log':str(log)}
+            'spice':work/(tag+'.spice'),'ext':work/(cell+'.ext'),'log':str(log)}
+
+def metal_supply_connections(ext, rows):
+    """Find physical supply ties from Magic's top-level connectivity records.
+
+    ext2spice also merges child substrate nodes, which can make a gate's GND
+    look connected even when its Metal1 pin has no strap to the chip rail.
+    Keep this audit in the top cell and skip substrate edges explicitly.
+    """
+    parents = {}
+
+    def root(node):
+        while node in parents:
+            node = parents[node]
+        return node
+
+    records = ext.read_text().splitlines()
+    substrates = {'VSUBS', 'VSUB'}
+    substrates.update(line.split('"')[1] for line in records
+                      if line.startswith('substrate "'))
+    for line in records:
+        if not line.startswith(('merge "', 'equiv "')):
+            continue
+        _, left, _, right, _ = line.split('"', 4)
+        if left.rsplit('/', 1)[-1] in substrates or right.rsplit('/', 1)[-1] in substrates:
+            continue
+        lhs, rhs = root(left), root(right)
+        if lhs != rhs:
+            parents[lhs] = rhs
+
+    return {f'{row["magic_instance"]}/{supply}' for row in rows for supply in POWER
+            if root(f'{row["magic_instance"]}/{supply}') == root(supply)}
 
 def electrical(work,spice,rows,committed,needed_ports,expect_power,mag_file=None):
     issues=[]

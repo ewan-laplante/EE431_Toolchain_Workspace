@@ -1,0 +1,1 @@
+PASS [4bit] Waveform verification passed.

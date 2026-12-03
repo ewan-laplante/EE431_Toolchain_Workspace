@@ -1,0 +1,23 @@
+{
+  "status": "PASS_DRC_0_FULL_16BIT_XSCHEM_LVS",
+  "layout": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/final_lvs/Sklansky_16bit_Combined.mag",
+  "lvs_report": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/final_lvs/lvs_report.txt",
+  "connectivity_report": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/final_lvs/connectivity.json",
+  "lower8": {
+    "status": "IMPORTED_DRC_0_LVS_MATCH",
+    "source_8bit_workspace": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_8bit_Adder/workspace",
+    "verified_run": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_8bit_Adder/workspace/magic/verification/runs/eight_20261202_042729_vdd_fullanchors",
+    "lower_layout_sha256": "7d18e70e14caf5d6c6049e8613a2ebf3e7a9c4adf6aff47edca37f2dc5cb897c",
+    "masters_sha256": {
+      "AND": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+      "OR": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+      "XOR": "87f14387af3b87c3f6e626f86af68193c0177132e0034442c7f97cb9df30b152",
+      "NAND": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+      "NOR": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+      "inverter": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8"
+    },
+    "gate_count": 54,
+    "source_placement_map_sha256": "3601c5501a9b3e5499076fe062d0bbe916e485681558bf7cfbbefa2f9b1252d5"
+  },
+  "reference": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/final_lvs/reference/Sklansky16_original_Xschem_LVS.spice"
+}

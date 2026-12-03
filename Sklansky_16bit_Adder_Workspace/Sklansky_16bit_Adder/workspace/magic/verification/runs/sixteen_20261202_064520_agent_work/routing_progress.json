@@ -1,0 +1,3187 @@
+{
+  "attempts": {
+    "io:A10": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4090.0
+    },
+    "io:A11": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4110.0
+    },
+    "io:A12": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4115.0
+    },
+    "io:A13": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4120.0
+    },
+    "io:A14": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4140.0
+    },
+    "io:A15": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4145.0
+    },
+    "io:A8": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4080.0
+    },
+    "io:A9": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4085.0
+    },
+    "io:B10": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4105.0
+    },
+    "io:B11": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4125.0
+    },
+    "io:B12": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4130.0
+    },
+    "io:B13": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4135.0
+    },
+    "io:B14": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4160.0
+    },
+    "io:B15": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4165.0
+    },
+    "io:B8": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4095.0
+    },
+    "io:B9": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4100.0
+    },
+    "io:Cout": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5545.0
+    },
+    "io:S10": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5045.0
+    },
+    "io:S11": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5395.0
+    },
+    "io:S12": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5410.0
+    },
+    "io:S13": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5745.0
+    },
+    "io:S14": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 6095.0
+    },
+    "io:S15": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 6445.0
+    },
+    "io:S8": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4520.0
+    },
+    "io:S9": {
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4870.0
+    },
+    "power:U16_Cout/GND": {
+      "anchor_um": [
+        5458.35,
+        212.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_Cout_GND_01.spice",
+      "track_offset_um": 5.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_Cout/VDD": {
+      "anchor_um": [
+        5434.88,
+        239.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 335485,
+      "maze_expanded": 20162,
+      "maze_nodes": 644,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_Cout_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G10/GND": {
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m4_bus_via",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G10_GND_m4_bus_via.spice"
+    },
+    "power:U16_G10/VDD": {
+      "anchor_um": [
+        4219.0,
+        1592.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G10_0/GND": {
+      "anchor_um": [
+        5108.35,
+        527.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5_late",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G10_0_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 12.0,
+      "trials": 1
+    },
+    "power:U16_G10_0/VDD": {
+      "anchor_um": [
+        5084.88,
+        554.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 266955,
+      "maze_expanded": 50444,
+      "maze_nodes": 513,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G10_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G10_8/GND": {
+      "anchor_um": [
+        4933.35,
+        737.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G10_8_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G10_8/VDD": {
+      "anchor_um": [
+        4909.88,
+        765.26
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 228244,
+      "maze_expanded": 61071,
+      "maze_nodes": 435,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G10_8_VDD_maze_02.spice",
+      "trials": 2
+    },
+    "power:U16_G11/GND": {
+      "anchor_um": [
+        4216.5,
+        1472.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 20.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G11/VDD": {
+      "anchor_um": [
+        4219.0,
+        1487.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G11_0/GND": {
+      "anchor_um": [
+        5108.35,
+        422.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 196596,
+      "maze_expanded": 36629,
+      "maze_nodes": 360,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G11_0_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G11_0/VDD": {
+      "anchor_um": [
+        5084.88,
+        449.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 277771,
+      "maze_expanded": 62302,
+      "maze_nodes": 534,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G11_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G11_10/GND": {
+      "anchor_um": [
+        4583.35,
+        842.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G11_10_GND_01.spice",
+      "track_offset_um": 10.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G11_10/VDD": {
+      "anchor_um": [
+        4559.88,
+        869.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 182623,
+      "maze_expanded": 44499,
+      "maze_nodes": 345,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G11_10_VDD_maze_05.spice",
+      "trials": 5
+    },
+    "power:U16_G11_8/GND": {
+      "anchor_um": [
+        4933.35,
+        632.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G11_8_GND_01.spice",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G11_8/VDD": {
+      "anchor_um": [
+        4909.88,
+        659.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 242045,
+      "maze_expanded": 118734,
+      "maze_nodes": 457,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G11_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G12/GND": {
+      "anchor_um": [
+        4216.5,
+        1367.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 25.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G12/VDD": {
+      "anchor_um": [
+        4219.0,
+        1382.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G12_0/GND": {
+      "anchor_um": [
+        5458.35,
+        107.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G12_0_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G12_0/VDD": {
+      "anchor_um": [
+        5434.88,
+        134.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 344789,
+      "maze_expanded": 77212,
+      "maze_nodes": 669,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G12_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G12_8/GND": {
+      "anchor_um": [
+        5283.35,
+        422.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G12_8_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G12_8/VDD": {
+      "anchor_um": [
+        5259.88,
+        449.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 287073,
+      "maze_expanded": 50131,
+      "maze_nodes": 567,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G12_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G12_8_P13_12/GND": {
+      "anchor_um": [
+        5441.5,
+        2.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 235694,
+      "maze_expanded": 44452,
+      "maze_nodes": 444,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G12_8_P13_12_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G12_8_P13_12/VDD": {
+      "anchor_um": [
+        5444.0,
+        17.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 356416,
+      "maze_expanded": 155380,
+      "maze_nodes": 692,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G12_8_P13_12_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G13/GND": {
+      "anchor_um": [
+        4216.5,
+        1262.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 30.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G13/VDD": {
+      "anchor_um": [
+        4219.0,
+        1277.0
+      ],
+      "mode": "m4",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G13_0/GND": {
+      "anchor_um": [
+        5808.35,
+        107.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G13_0_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G13_0/VDD": {
+      "anchor_um": [
+        5784.88,
+        134.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 378657,
+      "maze_expanded": 43067,
+      "maze_nodes": 371,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G13_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G13_12/GND": {
+      "anchor_um": [
+        4583.35,
+        737.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G13_12_GND_01.spice",
+      "track_offset_um": -10.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G13_12/VDD": {
+      "anchor_um": [
+        4559.88,
+        764.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 193289,
+      "maze_expanded": 51195,
+      "maze_nodes": 366,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G13_12_VDD_maze_05.spice",
+      "trials": 5
+    },
+    "power:U16_G13_8/GND": {
+      "anchor_um": [
+        5633.35,
+        107.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G13_8_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G13_8/VDD": {
+      "anchor_um": [
+        5609.88,
+        134.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 361157,
+      "maze_expanded": 42122,
+      "maze_nodes": 353,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G13_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G14/GND": {
+      "anchor_um": [
+        4216.5,
+        1157.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 35.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G14/VDD": {
+      "anchor_um": [
+        4219.0,
+        1172.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 2
+    },
+    "power:U16_G14_0/GND": {
+      "anchor_um": [
+        6158.35,
+        2.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G14_0_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G14_0/VDD": {
+      "anchor_um": [
+        6134.88,
+        29.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 424157,
+      "maze_expanded": 66895,
+      "maze_nodes": 417,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G14_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G14_12/GND": {
+      "anchor_um": [
+        4933.35,
+        527.4
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5_late",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G14_12_GND_01.spice",
+      "track_offset_um": -10.0,
+      "transition_offset_um": 10.0,
+      "trials": 1
+    },
+    "power:U16_G14_12/VDD": {
+      "anchor_um": [
+        4909.88,
+        554.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 255437,
+      "maze_expanded": 101519,
+      "maze_nodes": 478,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G14_12_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G14_8/GND": {
+      "anchor_um": [
+        5983.35,
+        107.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G14_8_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G14_8/VDD": {
+      "anchor_um": [
+        5959.88,
+        134.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 396157,
+      "maze_expanded": 50829,
+      "maze_nodes": 388,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G14_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G15/GND": {
+      "anchor_um": [
+        4216.5,
+        1052.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 40.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G15/VDD": {
+      "anchor_um": [
+        4219.0,
+        1067.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 2
+    },
+    "power:U16_G15_12/GND": {
+      "anchor_um": [
+        4933.35,
+        422.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 198212,
+      "maze_expanded": 45650,
+      "maze_nodes": 362,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G15_12_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G15_12/VDD": {
+      "anchor_um": [
+        4909.88,
+        449.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 265771,
+      "maze_expanded": 104886,
+      "maze_nodes": 499,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G15_12_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G15_14/GND": {
+      "anchor_um": [
+        4583.35,
+        632.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G15_14_GND_01.spice",
+      "track_offset_um": -15.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G15_14/VDD": {
+      "anchor_um": [
+        4559.88,
+        659.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 207045,
+      "maze_expanded": 75429,
+      "maze_nodes": 387,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G15_14_VDD_maze_05.spice",
+      "trials": 5
+    },
+    "power:U16_G15_8/GND": {
+      "anchor_um": [
+        5283.35,
+        317.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G15_8_GND_01.spice",
+      "track_offset_um": 5.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G15_8/VDD": {
+      "anchor_um": [
+        5259.88,
+        344.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 297573,
+      "maze_expanded": 51223,
+      "maze_nodes": 588,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G15_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G8/GND": {
+      "anchor_um": [
+        4216.5,
+        947.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 10.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G8/VDD": {
+      "anchor_um": [
+        4219.0,
+        962.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 2
+    },
+    "power:U16_G8_0/GND": {
+      "anchor_um": [
+        4583.35,
+        527.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 193926,
+      "maze_expanded": 68720,
+      "maze_nodes": 343,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G8_0_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G8_0/VDD": {
+      "anchor_um": [
+        4559.88,
+        554.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 219971,
+      "maze_expanded": 77170,
+      "maze_nodes": 416,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G8_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_G9/GND": {
+      "anchor_um": [
+        4216.5,
+        842.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 15.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G9/VDD": {
+      "anchor_um": [
+        4219.0,
+        857.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 2
+    },
+    "power:U16_G9_0/GND": {
+      "anchor_um": [
+        4758.35,
+        947.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G9_0_GND_01.spice",
+      "track_offset_um": 30.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_G9_0/VDD": {
+      "anchor_um": [
+        4734.88,
+        975.26
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 188716,
+      "maze_expanded": 31573,
+      "maze_nodes": 356,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G9_0_VDD_maze_02.spice",
+      "trials": 2
+    },
+    "power:U16_G9_8/GND": {
+      "anchor_um": [
+        4583.35,
+        422.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 206414,
+      "maze_expanded": 77035,
+      "maze_nodes": 360,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G9_8_GND_maze_05.spice",
+      "trials": 5
+    },
+    "power:U16_G9_8/VDD": {
+      "anchor_um": [
+        4559.88,
+        449.81
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 225973,
+      "maze_expanded": 56307,
+      "maze_nodes": 433,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_G9_8_VDD_maze_05.spice",
+      "trials": 5
+    },
+    "power:U16_P10/GND": {
+      "anchor_um": [
+        4225.5,
+        736.5
+      ],
+      "mode": "m5",
+      "track_offset_um": 40.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P10/VDD": {
+      "anchor_um": [
+        4225.0,
+        774.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P10_8/GND": {
+      "anchor_um": [
+        4566.5,
+        317.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 228784,
+      "maze_expanded": 75283,
+      "maze_nodes": 387,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P10_8_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P10_8/VDD": {
+      "anchor_um": [
+        4569.0,
+        332.0
+      ],
+      "maze_cost": 248154,
+      "maze_expanded": 71351,
+      "maze_nodes": 456,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P10_8_G7_0/GND": {
+      "anchor_um": [
+        4741.5,
+        842.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P10_8_G7_0_GND_01.spice",
+      "track_offset_um": 30.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P10_8_G7_0/VDD": {
+      "anchor_um": [
+        4744.0,
+        857.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 201666,
+      "maze_expanded": 37746,
+      "maze_nodes": 387,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P10_8_G7_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P10_G9_8/GND": {
+      "anchor_um": [
+        4741.5,
+        737.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P10_G9_8_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P10_G9_8/VDD": {
+      "anchor_um": [
+        4744.0,
+        752.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 212000,
+      "maze_expanded": 75463,
+      "maze_nodes": 408,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P10_G9_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P11/GND": {
+      "anchor_um": [
+        4225.5,
+        631.5
+      ],
+      "mode": "m5",
+      "track_offset_um": 45.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P11/VDD": {
+      "anchor_um": [
+        4225.0,
+        669.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P11_10/GND": {
+      "anchor_um": [
+        4391.5,
+        947.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P11_10/VDD": {
+      "anchor_um": [
+        4393.15,
+        962.0
+      ],
+      "maze_cost": 156367,
+      "maze_expanded": 15855,
+      "maze_nodes": 291,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P11_10_G9_8/GND": {
+      "anchor_um": [
+        4741.5,
+        632.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P11_10_G9_8_GND_01.spice",
+      "track_offset_um": 5.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P11_10_G9_8/VDD": {
+      "anchor_um": [
+        4744.0,
+        647.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 226270,
+      "maze_expanded": 95606,
+      "maze_nodes": 429,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P11_10_G9_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P11_8/GND": {
+      "anchor_um": [
+        4566.5,
+        211.55
+      ],
+      "maze_cost": 216801,
+      "maze_expanded": 21724,
+      "maze_nodes": 402,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P11_8/VDD": {
+      "anchor_um": [
+        4567.7,
+        226.55
+      ],
+      "maze_cost": 255815,
+      "maze_expanded": 152418,
+      "maze_nodes": 475,
+      "mode": "maze",
+      "trials": 7
+    },
+    "power:U16_P11_8_G7_0/GND": {
+      "anchor_um": [
+        4741.5,
+        527.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 193094,
+      "maze_expanded": 51844,
+      "maze_nodes": 343,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P11_8_G7_0_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P11_8_G7_0/VDD": {
+      "anchor_um": [
+        4744.0,
+        542.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 240250,
+      "maze_expanded": 81865,
+      "maze_nodes": 451,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P11_8_G7_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P11_G10/GND": {
+      "anchor_um": [
+        4391.5,
+        842.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P11_G10/VDD": {
+      "anchor_um": [
+        4393.15,
+        857.0
+      ],
+      "maze_cost": 167165,
+      "maze_expanded": 25105,
+      "maze_nodes": 314,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P12/GND": {
+      "anchor_um": [
+        4225.5,
+        526.5
+      ],
+      "mode": "m5",
+      "track_offset_um": 50.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P12/VDD": {
+      "anchor_um": [
+        4225.0,
+        564.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P12_8/GND": {
+      "anchor_um": [
+        4741.5,
+        422.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 213296,
+      "maze_expanded": 62053,
+      "maze_nodes": 370,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P12_8_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P12_8/VDD": {
+      "anchor_um": [
+        4744.0,
+        437.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 253650,
+      "maze_expanded": 155542,
+      "maze_nodes": 471,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P12_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P12_8_G7_0/GND": {
+      "anchor_um": [
+        4916.5,
+        317.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 217530,
+      "maze_expanded": 102408,
+      "maze_nodes": 388,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P12_8_G7_0_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P12_8_G7_0/VDD": {
+      "anchor_um": [
+        4919.0,
+        332.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 282068,
+      "maze_expanded": 153284,
+      "maze_nodes": 524,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P12_8_G7_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P12_G11_8/GND": {
+      "anchor_um": [
+        5091.5,
+        317.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P12_G11_8_GND_01.spice",
+      "track_offset_um": 25.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P12_G11_8/VDD": {
+      "anchor_um": [
+        5094.0,
+        332.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 289500,
+      "maze_expanded": 62152,
+      "maze_nodes": 561,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P12_G11_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P13/GND": {
+      "anchor_um": [
+        4225.5,
+        421.5
+      ],
+      "mode": "m5_late",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 10.0,
+      "trials": 2
+    },
+    "power:U16_P13/VDD": {
+      "anchor_um": [
+        4225.0,
+        459.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P13_12/GND": {
+      "anchor_um": [
+        4391.5,
+        737.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 15.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P13_12/VDD": {
+      "anchor_um": [
+        4393.15,
+        752.0
+      ],
+      "maze_cost": 179347,
+      "maze_expanded": 18617,
+      "maze_nodes": 337,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P13_8/GND": {
+      "anchor_um": [
+        4916.5,
+        211.55
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 228629,
+      "maze_expanded": 99812,
+      "maze_nodes": 410,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P13_8_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P13_8/VDD": {
+      "anchor_um": [
+        4919.0,
+        227.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 296220,
+      "maze_expanded": 220383,
+      "maze_nodes": 545,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P13_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P13_8_G7_0/GND": {
+      "anchor_um": [
+        5091.5,
+        211.55
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 219595,
+      "maze_expanded": 51106,
+      "maze_nodes": 405,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P13_8_G7_0_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P13_8_G7_0/VDD": {
+      "anchor_um": [
+        5094.0,
+        227.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 300332,
+      "maze_expanded": 62802,
+      "maze_nodes": 582,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P13_8_G7_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P13_G12/GND": {
+      "anchor_um": [
+        4391.5,
+        632.0
+      ],
+      "mode": "m5",
+      "track_offset_um": 10.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P13_G12/VDD": {
+      "anchor_um": [
+        4393.15,
+        647.0
+      ],
+      "maze_cost": 191445,
+      "maze_expanded": 98097,
+      "maze_nodes": 360,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P14/GND": {
+      "anchor_um": [
+        4225.5,
+        316.5
+      ],
+      "mode": "m5",
+      "track_offset_um": -240.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P14/VDD": {
+      "anchor_um": [
+        4225.0,
+        354.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P14_8/GND": {
+      "anchor_um": [
+        5091.5,
+        107.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 231046,
+      "maze_expanded": 97054,
+      "maze_nodes": 428,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P14_8_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P14_8/VDD": {
+      "anchor_um": [
+        5094.0,
+        122.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 311366,
+      "maze_expanded": 92231,
+      "maze_nodes": 601,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P14_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P14_8_G7_0/GND": {
+      "anchor_um": [
+        5266.5,
+        211.55
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 213845,
+      "maze_expanded": 39637,
+      "maze_nodes": 402,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P14_8_G7_0_GND_maze_05.spice",
+      "trials": 5
+    },
+    "power:U16_P14_8_G7_0/VDD": {
+      "anchor_um": [
+        5269.0,
+        227.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 310100,
+      "maze_expanded": 43971,
+      "maze_nodes": 613,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P14_8_G7_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P14_G13_12/GND": {
+      "anchor_um": [
+        4741.5,
+        317.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 222780,
+      "maze_expanded": 61922,
+      "maze_nodes": 387,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P14_G13_12_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P14_G13_12/VDD": {
+      "anchor_um": [
+        4744.0,
+        332.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 280996,
+      "maze_expanded": 246963,
+      "maze_nodes": 489,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P14_G13_12_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P14_G13_8/GND": {
+      "anchor_um": [
+        5791.5,
+        2.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P14_G13_8_GND_01.spice",
+      "track_offset_um": 180.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P14_G13_8/VDD": {
+      "anchor_um": [
+        5794.0,
+        17.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 391350,
+      "maze_expanded": 48115,
+      "maze_nodes": 384,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P14_G13_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15/GND": {
+      "anchor_um": [
+        4225.5,
+        211.5
+      ],
+      "mode": "m5",
+      "track_offset_um": -245.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P15/VDD": {
+      "anchor_um": [
+        4225.0,
+        249.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P15_12/GND": {
+      "anchor_um": [
+        4566.5,
+        107.0
+      ],
+      "maze_cost": 230332,
+      "maze_expanded": 43067,
+      "maze_nodes": 428,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P15_12/VDD": {
+      "anchor_um": [
+        4569.0,
+        122.0
+      ],
+      "maze_cost": 272298,
+      "maze_expanded": 207440,
+      "maze_nodes": 504,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P15_12_G11_8/GND": {
+      "anchor_um": [
+        5091.5,
+        2.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 240160,
+      "maze_expanded": 89881,
+      "maze_nodes": 444,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P15_12_G11_8_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15_12_G11_8/VDD": {
+      "anchor_um": [
+        5094.0,
+        17.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 321866,
+      "maze_expanded": 130841,
+      "maze_nodes": 622,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P15_12_G11_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15_14/GND": {
+      "anchor_um": [
+        4391.5,
+        527.0
+      ],
+      "maze_cost": 190092,
+      "maze_expanded": 49797,
+      "maze_nodes": 345,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P15_14/VDD": {
+      "anchor_um": [
+        4393.15,
+        542.0
+      ],
+      "maze_cost": 199561,
+      "maze_expanded": 48751,
+      "maze_nodes": 377,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P15_14_G13_12/GND": {
+      "anchor_um": [
+        4741.5,
+        211.55
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 232061,
+      "maze_expanded": 96982,
+      "maze_nodes": 407,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P15_14_G13_12_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15_14_G13_12/VDD": {
+      "anchor_um": [
+        4744.0,
+        227.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 275136,
+      "maze_expanded": 115480,
+      "maze_nodes": 512,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P15_14_G13_12_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15_8/GND": {
+      "anchor_um": [
+        4741.5,
+        107.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 227782,
+      "maze_expanded": 26312,
+      "maze_nodes": 433,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P15_8_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15_8/VDD": {
+      "anchor_um": [
+        4744.0,
+        122.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 301614,
+      "maze_expanded": 372872,
+      "maze_nodes": 557,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P15_8_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15_8_G7_0/GND": {
+      "anchor_um": [
+        4916.5,
+        107.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 239630,
+      "maze_expanded": 107252,
+      "maze_nodes": 432,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P15_8_G7_0_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15_8_G7_0/VDD": {
+      "anchor_um": [
+        4919.0,
+        122.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 310538,
+      "maze_expanded": 304936,
+      "maze_nodes": 566,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_P15_8_G7_0_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_P15_G14/GND": {
+      "anchor_um": [
+        4391.5,
+        422.0
+      ],
+      "maze_cost": 200826,
+      "maze_expanded": 48927,
+      "maze_nodes": 365,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P15_G14/VDD": {
+      "anchor_um": [
+        4393.15,
+        437.0
+      ],
+      "maze_cost": 209781,
+      "maze_expanded": 118486,
+      "maze_nodes": 398,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P8/GND": {
+      "anchor_um": [
+        4225.5,
+        106.5
+      ],
+      "mode": "m5",
+      "track_offset_um": -230.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P8/VDD": {
+      "anchor_um": [
+        4225.0,
+        144.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P8_G7_0/GND": {
+      "anchor_um": [
+        4391.5,
+        317.0
+      ],
+      "maze_cost": 216524,
+      "maze_expanded": 62074,
+      "maze_nodes": 388,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P8_G7_0/VDD": {
+      "anchor_um": [
+        4391.5,
+        332.0
+      ],
+      "maze_cost": 224948,
+      "maze_expanded": 118924,
+      "maze_nodes": 419,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P9/GND": {
+      "anchor_um": [
+        4225.5,
+        1.5
+      ],
+      "mode": "m5",
+      "track_offset_um": -235.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_P9/VDD": {
+      "anchor_um": [
+        4225.0,
+        39.0
+      ],
+      "mode": "m5",
+      "track_offset_um": -5.0,
+      "transition_offset_um": 0.0,
+      "trials": 8
+    },
+    "power:U16_P9_8/GND": {
+      "anchor_um": [
+        4391.5,
+        211.55
+      ],
+      "maze_cost": 209911,
+      "maze_expanded": 3522,
+      "maze_nodes": 406,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P9_8/VDD": {
+      "anchor_um": [
+        4394.0,
+        227.0
+      ],
+      "maze_cost": 238022,
+      "maze_expanded": 180065,
+      "maze_nodes": 440,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P9_G7_0/GND": {
+      "anchor_um": [
+        4566.5,
+        2.0
+      ],
+      "maze_cost": 245100,
+      "maze_expanded": 77263,
+      "maze_nodes": 448,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P9_G7_0/VDD": {
+      "anchor_um": [
+        4569.0,
+        17.0
+      ],
+      "maze_cost": 280216,
+      "maze_expanded": 254012,
+      "maze_nodes": 517,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P9_G8/GND": {
+      "anchor_um": [
+        4391.5,
+        107.0
+      ],
+      "maze_cost": 220532,
+      "maze_expanded": 5142,
+      "maze_nodes": 426,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_P9_G8/VDD": {
+      "anchor_um": [
+        4394.0,
+        122.0
+      ],
+      "maze_cost": 248950,
+      "maze_expanded": 248227,
+      "maze_nodes": 461,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_S10/GND": {
+      "anchor_um": [
+        4925.5,
+        1.5
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 238500,
+      "maze_expanded": 31638,
+      "maze_nodes": 455,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S10_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_S10/VDD": {
+      "anchor_um": [
+        4925.0,
+        39.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 307367,
+      "maze_expanded": 256531,
+      "maze_nodes": 590,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S10_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_S11/GND": {
+      "anchor_um": [
+        5275.5,
+        106.5
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S11_GND_01.spice",
+      "track_offset_um": 0.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_S11/VDD": {
+      "anchor_um": [
+        5275.0,
+        144.45
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 318955,
+      "maze_expanded": 35527,
+      "maze_nodes": 631,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S11_VDD_maze_02.spice",
+      "trials": 2
+    },
+    "power:U16_S12/GND": {
+      "anchor_um": [
+        5275.5,
+        1.5
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 237249,
+      "maze_expanded": 46889,
+      "maze_nodes": 447,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S12_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_S12/VDD": {
+      "anchor_um": [
+        5275.45,
+        39.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 329711,
+      "maze_expanded": 36164,
+      "maze_nodes": 653,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S12_VDD_maze_04.spice",
+      "trials": 4
+    },
+    "power:U16_S13/GND": {
+      "anchor_um": [
+        5625.5,
+        1.5
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 235915,
+      "maze_expanded": 45482,
+      "maze_nodes": 444,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S13_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_S13/VDD": {
+      "anchor_um": [
+        5625.0,
+        39.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 369400,
+      "maze_expanded": 24414,
+      "maze_nodes": 367,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S13_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_S14/GND": {
+      "anchor_um": [
+        5975.5,
+        1.5
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S14_GND_01.spice",
+      "track_offset_um": 15.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_S14/VDD": {
+      "anchor_um": [
+        5975.0,
+        39.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 407583,
+      "maze_expanded": 53015,
+      "maze_nodes": 400,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S14_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_S15/GND": {
+      "anchor_um": [
+        6325.5,
+        1.5
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "mode": "m5",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S15_GND_01.spice",
+      "track_offset_um": 5.0,
+      "transition_offset_um": 0.0,
+      "trials": 1
+    },
+    "power:U16_S15/VDD": {
+      "anchor_um": [
+        6325.0,
+        39.0
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 442250,
+      "maze_expanded": 63231,
+      "maze_nodes": 435,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S15_VDD_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_S8/GND": {
+      "anchor_um": [
+        4400.5,
+        1.5
+      ],
+      "maze_cost": 237950,
+      "maze_expanded": 29986,
+      "maze_nodes": 456,
+      "mode": "maze",
+      "trials": 5
+    },
+    "power:U16_S8/VDD": {
+      "anchor_um": [
+        4400.0,
+        39.45
+      ],
+      "maze_cost": 260855,
+      "maze_expanded": 228256,
+      "maze_nodes": 479,
+      "mode": "maze",
+      "trials": 6
+    },
+    "power:U16_S9/GND": {
+      "anchor_um": [
+        4750.5,
+        1.5
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 244298,
+      "maze_expanded": 65299,
+      "maze_nodes": 454,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S9_GND_maze_01.spice",
+      "trials": 1
+    },
+    "power:U16_S9/VDD": {
+      "anchor_um": [
+        4750.0,
+        39.45
+      ],
+      "connectivity": true,
+      "drc": 0,
+      "ext_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/Sklansky_16bit_Candidate.ext",
+      "maze_cost": 297121,
+      "maze_expanded": 254430,
+      "maze_nodes": 551,
+      "mode": "maze",
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_agent_work/pwr_U16_S9_VDD_maze_02.spice",
+      "trials": 2
+    },
+    "power_link:VDD_GND": {
+      "connectivity": true,
+      "drc": 0,
+      "spice_file": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520_g7maze/power_link.spice"
+    },
+    "signal:G10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4570.0
+    },
+    "signal:G10_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5190.0
+    },
+    "signal:G10_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5010.0
+    },
+    "signal:G11": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4395.0
+    },
+    "signal:G11_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5195.0
+    },
+    "signal:G11_10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4750.0
+    },
+    "signal:G11_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5015.0
+    },
+    "signal:G12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 12,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 4745.0
+    },
+    "signal:G12_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5540.0
+    },
+    "signal:G12_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5365.0
+    },
+    "signal:G12_8_P13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5530.0
+    },
+    "signal:G13": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 18,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4385.0
+    },
+    "signal:G13_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5890.0
+    },
+    "signal:G13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {
+          "P13_8_G7_0": 2
+        },
+        "existing_wire": 21,
+        "future_terminal": 2
+      },
+      "shift_um": 11.0,
+      "trials": 1,
+      "trunk_um": 5095.0
+    },
+    "signal:G13_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5710.0
+    },
+    "signal:G14": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 21,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 4565.0
+    },
+    "signal:G14_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 6240.0
+    },
+    "signal:G14_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 16,
+        "future_terminal": 0
+      },
+      "shift_um": 16.0,
+      "trials": 1,
+      "trunk_um": 5455.0
+    },
+    "signal:G14_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 6060.0
+    },
+    "signal:G15": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4390.0
+    },
+    "signal:G15_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5100.0
+    },
+    "signal:G15_14": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4755.0
+    },
+    "signal:G15_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5360.0
+    },
+    "signal:G7_0": {
+      "layer": "m3m4m5_maze",
+      "maze": {
+        "branches": 9,
+        "expansions": [
+          6240,
+          17657,
+          21941,
+          6010,
+          6643,
+          6559,
+          18864,
+          7748,
+          11488
+        ],
+        "total_path_nodes": 43
+      },
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "trials": 1
+    },
+    "signal:G8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 28,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 4400.0
+    },
+    "signal:G8_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 18,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4655.0
+    },
+    "signal:G9": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4395.0
+    },
+    "signal:G9_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4840.0
+    },
+    "signal:G9_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4665.0
+    },
+    "signal:P10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 533,
+        "future_terminal": 0
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 4740.0
+    },
+    "signal:P10_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 27,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4670.0
+    },
+    "signal:P10_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4920.0
+    },
+    "signal:P10_G9_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P11": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 12,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 4765.0
+    },
+    "signal:P11_10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4575.0
+    },
+    "signal:P11_10_G9_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P11_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4660.0
+    },
+    "signal:P11_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4920.0
+    },
+    "signal:P11_G10": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4480.0
+    },
+    "signal:P12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 3,
+        "future_terminal": 0
+      },
+      "shift_um": 6.0,
+      "trials": 1,
+      "trunk_um": 4760.0
+    },
+    "signal:P12_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P12_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 37,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 5170.0
+    },
+    "signal:P12_G11_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5180.0
+    },
+    "signal:P13": {
+      "layer": "m4",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 1161,
+        "future_terminal": 0
+      },
+      "trials": 1,
+      "trunk_um": 4940.0
+    },
+    "signal:P13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 15,
+        "future_terminal": 0
+      },
+      "shift_um": -11.0,
+      "trials": 1,
+      "trunk_um": 4925.0
+    },
+    "signal:P13_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5010.0
+    },
+    "signal:P13_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 2,
+        "future_terminal": 0
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 5450.0
+    },
+    "signal:P13_G12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4480.0
+    },
+    "signal:P14": {
+      "layer": "m5",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "trials": 1,
+      "trunk_um": 5110.0
+    },
+    "signal:P14_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5180.0
+    },
+    "signal:P14_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5715.0
+    },
+    "signal:P14_G13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4835.0
+    },
+    "signal:P14_G13_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5880.0
+    },
+    "signal:P15": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 632,
+        "future_terminal": 0
+      },
+      "shift_um": -16.0,
+      "trials": 1,
+      "trunk_um": 5430.0
+    },
+    "signal:P15_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 4,
+        "future_terminal": 0
+      },
+      "shift_um": -6.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P15_12_G11_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 5185.0
+    },
+    "signal:P15_14": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 2,
+        "future_terminal": 0
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 4570.0
+    },
+    "signal:P15_14_G13_12": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 18,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4825.0
+    },
+    "signal:P15_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4830.0
+    },
+    "signal:P15_8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 19,
+        "future_terminal": 0
+      },
+      "shift_um": 3.0,
+      "trials": 1,
+      "trunk_um": 5175.0
+    },
+    "signal:P15_G14": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 6,
+        "future_terminal": 0
+      },
+      "shift_um": -11.0,
+      "trials": 1,
+      "trunk_um": 4480.0
+    },
+    "signal:P8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4330.0
+    },
+    "signal:P8_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 9,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4485.0
+    },
+    "signal:P9": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {
+          "S8": 1
+        },
+        "existing_wire": 1,
+        "future_terminal": 1
+      },
+      "shift_um": -3.0,
+      "trials": 1,
+      "trunk_um": 4500.0
+    },
+    "signal:P9_8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 0,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4480.0
+    },
+    "signal:P9_G7_0": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 36,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4650.0
+    },
+    "signal:P9_G8": {
+      "layer": "m2m3",
+      "screened": {
+        "by_net": {},
+        "existing_wire": 18,
+        "future_terminal": 0
+      },
+      "shift_um": 0.0,
+      "trials": 1,
+      "trunk_um": 4475.0
+    }
+  },
+  "created": "2026-12-02T06:45:21.308377",
+  "expected_new_internal": 67,
+  "expected_new_io": 25,
+  "expected_upper_supply_taps": 150,
+  "failed": null,
+  "last_conflict_diagnosis": {
+    "blocked": "P13_12",
+    "candidate": {
+      "shift_um": -11.0,
+      "trunk_um": 4925.0
+    },
+    "checkpoint": "internal_58_G8.mag",
+    "examined": [
+      {
+        "count": 62,
+        "m2_available": false,
+        "m4_available": false,
+        "m5_available": false
+      },
+      {
+        "count": 61,
+        "m2_available": false,
+        "m4_available": false,
+        "m5_available": false
+      },
+      {
+        "count": 60,
+        "m2_available": false,
+        "m4_available": false,
+        "m5_available": false
+      },
+      {
+        "count": 59,
+        "m2_available": false,
+        "m4_available": false,
+        "m5_available": false
+      }
+    ],
+    "mode": "metal2/metal3"
+  },
+  "last_modified": "2026-12-03T04:56:18.202089",
+  "lower_internal_preserved": 45,
+  "lower_preserved": 54,
+  "original_seed_sha256": "cc938691b7038b08f38085bc7c4ef325f0ed2384a0406ef146641afc57d6a3a3",
+  "power_linked": true,
+  "power_taps": [
+    "U16_G8/VDD",
+    "U16_G8/GND",
+    "U16_G9/VDD",
+    "U16_G9/GND",
+    "U16_G10/VDD",
+    "U16_G11/VDD",
+    "U16_G11/GND",
+    "U16_G12/VDD",
+    "U16_G12/GND",
+    "U16_G13/VDD",
+    "U16_G13/GND",
+    "U16_G14/VDD",
+    "U16_G14/GND",
+    "U16_G15/VDD",
+    "U16_G15/GND",
+    "U16_P8/VDD",
+    "U16_P8/GND",
+    "U16_P9/VDD",
+    "U16_P9/GND",
+    "U16_P10/VDD",
+    "U16_P10/GND",
+    "U16_P11/VDD",
+    "U16_P11/GND",
+    "U16_P12/VDD",
+    "U16_P12/GND",
+    "U16_P13/VDD",
+    "U16_P13/GND",
+    "U16_P14/VDD",
+    "U16_P14/GND",
+    "U16_P15/VDD",
+    "U16_P15/GND",
+    "U16_P9_G8/VDD",
+    "U16_P9_G8/GND",
+    "U16_P11_G10/VDD",
+    "U16_P11_G10/GND",
+    "U16_P11_10/VDD",
+    "U16_P11_10/GND",
+    "U16_P9_8/VDD",
+    "U16_P9_8/GND",
+    "U16_P13_G12/VDD",
+    "U16_P13_G12/GND",
+    "U16_P15_G14/VDD",
+    "U16_P15_G14/GND",
+    "U16_P15_14/VDD",
+    "U16_P15_14/GND",
+    "U16_P13_12/VDD",
+    "U16_P13_12/GND",
+    "U16_P8_G7_0/VDD",
+    "U16_P8_G7_0/GND",
+    "U16_S8/VDD",
+    "U16_S8/GND",
+    "U16_P11_8/VDD",
+    "U16_P11_8/GND",
+    "U16_P15_12/VDD",
+    "U16_P15_12/GND",
+    "U16_P9_G7_0/VDD",
+    "U16_P9_G7_0/GND",
+    "U16_P10_8/VDD",
+    "U16_G10/GND",
+    "U16_P10_8/GND",
+    "U16_G9_8/VDD",
+    "U16_G9_8/GND",
+    "U16_G11_10/VDD",
+    "U16_G11_10/GND",
+    "U16_G13_12/VDD",
+    "U16_G13_12/GND",
+    "U16_G15_14/VDD",
+    "U16_G15_14/GND",
+    "U16_G8_0/VDD",
+    "U16_G8_0/GND",
+    "U16_P10_G9_8/VDD",
+    "U16_P10_G9_8/GND",
+    "U16_P11_10_G9_8/VDD",
+    "U16_P11_10_G9_8/GND",
+    "U16_P15_14_G13_12/VDD",
+    "U16_P15_14_G13_12/GND",
+    "U16_P14_G13_12/VDD",
+    "U16_P14_G13_12/GND",
+    "U16_P15_8/VDD",
+    "U16_P15_8/GND",
+    "U16_P10_8_G7_0/VDD",
+    "U16_P10_8_G7_0/GND",
+    "U16_P11_8_G7_0/VDD",
+    "U16_P11_8_G7_0/GND",
+    "U16_P12_8/VDD",
+    "U16_P12_8/GND",
+    "U16_G9_0/VDD",
+    "U16_G9_0/GND",
+    "U16_S9/VDD",
+    "U16_S9/GND",
+    "U16_P12_8_G7_0/VDD",
+    "U16_P12_8_G7_0/GND",
+    "U16_P13_8/VDD",
+    "U16_P13_8/GND",
+    "U16_P15_8_G7_0/VDD",
+    "U16_P15_8_G7_0/GND",
+    "U16_G10_8/VDD",
+    "U16_G10_8/GND",
+    "U16_G11_8/VDD",
+    "U16_G11_8/GND",
+    "U16_G15_12/VDD",
+    "U16_G15_12/GND",
+    "U16_G14_12/VDD",
+    "U16_G14_12/GND",
+    "U16_S10/VDD",
+    "U16_S10/GND",
+    "U16_P12_G11_8/VDD",
+    "U16_P12_G11_8/GND",
+    "U16_P15_12_G11_8/VDD",
+    "U16_P15_12_G11_8/GND",
+    "U16_P13_8_G7_0/VDD",
+    "U16_P13_8_G7_0/GND",
+    "U16_P14_8/VDD",
+    "U16_P14_8/GND",
+    "U16_G10_0/VDD",
+    "U16_G10_0/GND",
+    "U16_G11_0/VDD",
+    "U16_G11_0/GND",
+    "U16_P14_8_G7_0/VDD",
+    "U16_P14_8_G7_0/GND",
+    "U16_G12_8/VDD",
+    "U16_G12_8/GND",
+    "U16_G15_8/VDD",
+    "U16_G15_8/GND",
+    "U16_S11/VDD",
+    "U16_S11/GND",
+    "U16_S12/VDD",
+    "U16_S12/GND",
+    "U16_G12_8_P13_12/VDD",
+    "U16_G12_8_P13_12/GND",
+    "U16_G12_0/VDD",
+    "U16_G12_0/GND",
+    "U16_Cout/VDD",
+    "U16_Cout/GND",
+    "U16_G13_8/VDD",
+    "U16_G13_8/GND",
+    "U16_S13/VDD",
+    "U16_S13/GND",
+    "U16_P14_G13_8/VDD",
+    "U16_P14_G13_8/GND",
+    "U16_G13_0/VDD",
+    "U16_G13_0/GND",
+    "U16_G14_8/VDD",
+    "U16_G14_8/GND",
+    "U16_S14/VDD",
+    "U16_S14/GND",
+    "U16_G14_0/VDD",
+    "U16_G14_0/GND",
+    "U16_S15/VDD",
+    "U16_S15/GND"
+  ],
+  "priority_nets": [
+    "P13_12",
+    "P15",
+    "P12",
+    "P13",
+    "G13_12",
+    "P14"
+  ],
+  "recoveries": [
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_01",
+      "from_count": 64,
+      "priority_net": "P14",
+      "to_count": 50
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_02",
+      "from_count": 59,
+      "priority_net": "G13_12",
+      "to_count": 44
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_03",
+      "from_count": 64,
+      "priority_net": "P13",
+      "to_count": 60
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_04",
+      "from_count": 61,
+      "priority_net": "P12",
+      "to_count": 44
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_05",
+      "from_count": 65,
+      "priority_net": "P15",
+      "to_count": 58
+    },
+    {
+      "archive": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_16bit_Adder_Workspace/Sklansky_16bit_Adder/workspace/magic/verification/runs/sixteen_20261202_064520/recovery_archives/rewind_06",
+      "from_count": 63,
+      "priority_net": "P13_12",
+      "to_count": 58
+    }
+  ],
+  "routed_internal": [
+    "G14_0",
+    "P15_8",
+    "P10_G9_8",
+    "P11_10_G9_8",
+    "P11_G10",
+    "G12_0",
+    "G13_0",
+    "G14_8",
+    "G15_8",
+    "G13_8",
+    "P13_8",
+    "P14_8",
+    "G12_8_P13_12",
+    "P12_G11_8",
+    "P13_G12",
+    "P14_G13_8",
+    "G10_8",
+    "P12_8",
+    "P14_G13_12",
+    "P15_14_G13_12",
+    "P15_G14",
+    "P8_G7_0",
+    "G15_12",
+    "P8",
+    "P11_8_G7_0",
+    "P9_8",
+    "P15_12_G11_8",
+    "P9_G8",
+    "G11_10",
+    "G15_14",
+    "G10_0",
+    "G11_0",
+    "P11_8",
+    "G12_8",
+    "P15_12",
+    "P15_8_G7_0",
+    "P10_8_G7_0",
+    "G9_8",
+    "G8_0",
+    "P9",
+    "P10_8",
+    "P12_8_G7_0",
+    "G15",
+    "G9",
+    "P12",
+    "P13",
+    "G13_12",
+    "P14",
+    "P15_14",
+    "P13_8_G7_0",
+    "G11_8",
+    "G13",
+    "G11",
+    "P11_10",
+    "P14_8_G7_0",
+    "G9_0",
+    "P9_G7_0",
+    "G8",
+    "P13_12",
+    "P15",
+    "G14",
+    "G14_12",
+    "G10",
+    "P10",
+    "P11",
+    "G12",
+    "G7_0"
+  ],
+  "routed_io": [
+    "A8",
+    "B8",
+    "A9",
+    "B9",
+    "A10",
+    "B10",
+    "A11",
+    "B11",
+    "A12",
+    "B12",
+    "A13",
+    "B13",
+    "A14",
+    "B14",
+    "A15",
+    "B15",
+    "S8",
+    "S9",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "Cout"
+  ],
+  "scope": "DRC/extraction routing only, not LVS",
+  "source_sha256": {
+    "AND.mag": "65a1d22c852aa62e9554d238f1a1d8bbe4983b126d2d561952c8415dd9e75f60",
+    "NAND.mag": "83c03af4fdf6ac7b546ca8e57ae8dcef77cb4dc988c47e9c7c2f9b1ca8b3474a",
+    "NOR.mag": "dbe0a00df078a9493e21adaaff4d6a08343e5c2d0c2a21f6b06482858f4e607b",
+    "OR.mag": "9ed410d279edf59f5e0b7fabac00e993bce5bd59bb91d7591fce18f81cf346ad",
+    "XOR.mag": "87f14387af3b87c3f6e626f86af68193c0177132e0034442c7f97cb9df30b152",
+    "inverter.mag": "053bf132591b18ad023605fd7a0a051e78a8f8654966fdd5bbb3a4bb3dc6c7d8"
+  },
+  "status": "FULL_16BIT_DRC_0_EXTRACTED_NOT_LVS",
+  "upper_placed": 75
+}

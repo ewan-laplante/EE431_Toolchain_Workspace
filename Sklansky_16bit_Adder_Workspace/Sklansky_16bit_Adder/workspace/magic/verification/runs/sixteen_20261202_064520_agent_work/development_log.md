@@ -1,0 +1,7 @@
+# 16-bit Sklansky routing log
+
+- The working checkpoint recorded 129 gates, 67 internal routes, 25 I/O routes and 59 power taps. Saved attempts for `U16_P10_8/GND` used fixed routes. Magic extraction rejected candidates that joined GND to a signal or VDD.
+- The independent Netgen dry run found 129 instances and 45 excess nodes from open VDD taps. Magic had merged the GND ports through the substrate, masking open GND straps in SPICE. A top-level Magic extraction audit excludes substrate joins and checks physical ties to the rail before recording a tap. It also identified an older `U16_G10/GND` Metal4 route that stopped without a Via4 to the Metal5 bus.
+- Removed Metal4-only GND candidates. The maze now tries shifted Metal2 escapes when a clear Metal3 landing is boxed in. An isolated `U16_P10_8/GND` Metal2 escape passed full Magic DRC, SPICE connectivity and the physical GND check.
+- Repaired `U16_G10/GND` with a verified Via4 landing on the existing bus, then routed `U16_P10_8/GND` with the Metal2 escape. Screened fixed paths and maze routes now take priority over paths with geometric collisions. All nine Python tests passed, including a regression test for the substrate alias.
+- Verified 129 gates, 67 new internal routes, 25 new I/O routes and 150 extension power straps. Independent Magic full DRC found zero violations, and Netgen matched the complete layout uniquely against a fresh original Xschem netlist.
