@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/application_acceptance.py", line 222, in <module>
+    main()
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/application_acceptance.py", line 187, in main
+    preview = prepare_workspace(request, output_root=run, preview=True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/eda_workspace.py", line 319, in prepare_workspace
+    return _prepare(request, Path(path), preview=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/eda_workspace.py", line 188, in _prepare
+    from .physical_circuit import bind_library, cell_identifier, load_csv, load_xschem
+ImportError: cannot import name 'cell_identifier' from 'logicforge.physical_circuit' (/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/physical_circuit.py)

@@ -1,0 +1,92 @@
+timestamp 1796277877
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use XOR gate 1 0 0 0 1 0
+port "escape_4" 4 2580 7580 2620 7620 m3
+port "escape_5" 5 2240 7580 2280 7620 m3
+port "escape_2" 2 320 7580 360 7620 m3
+port "escape_3" 3 10360 7580 10400 7620 m3
+port "escape_1" 1 -1060 7580 -1020 7620 m3
+node "escape_4" 6 4130.75 2580 7580 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14400 480 18496 544 790400 19760 0 0 0 0 0 0
+node "escape_5" 2 966.029 2240 7580 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14400 480 37072 1120 190400 4760 0 0 0 0 0 0
+node "escape_2" 17 2850.01 320 7580 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14400 480 14400 480 18496 544 550400 13760 0 0 0 0 0 0
+node "escape_3" 17 3141 10360 7580 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14400 480 14400 480 18496 544 521600 13040 0 0 0 0 0 0
+node "escape_1" 65 2752.1 -1060 7580 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 12544 448 0 0 14400 480 14400 480 18496 544 505600 12640 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "escape_1" "escape_2" 330.996
+cap "escape_4" "escape_5" 523.422
+cap "gate/A" "gate/GND" 68.482
+cap "gate/B" "gate/NAND_0/GND" 0.0336906
+cap "gate/B" "gate/NAND_0/GND" 1.80317
+cap "gate/NAND_0/Y" "gate/NAND_0/GND" -0.0461389
+cap "gate/A" "gate/NAND_0/GND" 0.337622
+cap "gate/GND" "gate/NAND_0/Y" -0.230695
+cap "gate/GND" "gate/A" 2.74096
+cap "gate/NAND_0/VDD" "gate/GND" -0.418942
+cap "gate/GND" "gate/A" 76.5952
+cap "gate/GND" "gate/NAND_0/Y" 55.2588
+cap "gate/a_3500_n400#" "gate/GND" 1.6311
+cap "gate/NAND_3/GND" "gate/Y" 2.14748
+cap "gate/B" "gate/NAND_0/GND" 0.170493
+cap "gate/NAND_0/VDD" "gate/B" 0.42062
+cap "gate/A" "gate/NAND_0/GND" 1.99856
+cap "gate/B" "gate/NAND_0/GND" 3.48634
+cap "gate/NAND_0/Y" "gate/A" 19.7874
+cap "gate/B" "gate/A" 7.90477
+cap "gate/NAND_0/Y" "gate/B" 16.6372
+cap "gate/A" "gate/NAND_0/VDD" 0.621915
+cap "gate/B" "gate/NAND_0/VDD" 39.5849
+cap "gate/A" "gate/NAND_0/VDD" 55.8815
+cap "gate/A" "gate/NAND_0/GND" 57.8383
+cap "gate/A" "gate/NAND_0/Y" 73.2728
+cap "gate/NAND_0/VDD" "gate/A" 1.77636e-15
+cap "escape_4" "gate/NAND_0/VDD" 541.051
+cap "gate/A" "gate/NAND_0/Y" 0.270268
+cap "escape_4" "gate/A" 4.77851
+cap "escape_4" "gate/NAND_0/Y" 40.8184
+cap "gate/Y" "gate/NAND_3/A" 0.324143
+cap "gate/Y" "gate/NAND_3/VDD" 0.400455
+cap "gate/Y" "gate/NAND_3/A" 3.19828
+cap "gate/Y" "gate/NAND_3/VDD" 31.8611
+cap "gate/Y" "gate/NAND_3/B" 2.31574
+cap "gate/Y" "gate/NAND_3/GND" 5.23811
+cap "gate/NAND_0/VDD" "gate/B" 0.0563267
+cap "gate/A" "gate/NAND_0/Y" 2.20472
+cap "gate/B" "gate/NAND_0/VDD" 405.66
+cap "gate/A" "gate/NAND_0/VDD" 1.43761
+cap "gate/NAND_0/VDD" "gate/NAND_0/Y" -5.68434e-14
+cap "gate/B" "gate/A" 4.13304
+cap "gate/B" "gate/NAND_0/Y" 7.14161
+cap "gate/NAND_0/Y" "gate/A" 17.813
+cap "gate/NAND_0/Y" "gate/NAND_0/VDD" -1.13687e-13
+cap "gate/A" "gate/NAND_0/VDD" 339.091
+cap "escape_4" "gate/NAND_2/GND" 9.17127
+cap "escape_4" "gate/NAND_0/Y" 44.6928
+cap "gate/NAND_0/VDD" "escape_4" 638.166
+cap "gate/Y" "gate/NAND_3/VDD" 2.80319
+cap "gate/NAND_3/A" "gate/Y" 0.324143
+cap "gate/NAND_3/A" "gate/Y" 5.80608
+cap "gate/Y" "gate/NAND_3/B" 3.11856
+cap "gate/Y" "gate/NAND_3/VDD" 355.582
+cap "escape_1" "gate/B" 0.520746
+cap "escape_1" "gate/B" 42.9897
+cap "gate/NAND_0/VDD" "escape_1" 11.6301
+cap "escape_2" "gate/B" 24.9477
+cap "escape_2" "gate/a_3500_n400#" 3.28442
+cap "escape_2" "gate/VDD" 11.9673
+cap "gate/B" "gate/VDD" 0.0270664
+cap "gate/a_3500_n400#" "escape_4" 21.7767
+cap "escape_4" "gate/VDD" 582.551
+cap "gate/B" "escape_4" 15.8323
+cap "escape_3" "gate/NAND_3/VDD" 12.1531
+cap "gate/VDD" "gate/B" 0.110024
+cap "gate/VDD" "escape_4" 471.68
+merge "gate/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "gate/Y" "escape_3" -2349.84 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -14400 -480 0 0 0 0 -337600 -8560 0 0 0 0 0 0
+merge "gate/GND" "escape_4" -3243.15 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -14400 -480 0 0 -569600 -14320 0 0 0 0 0 0
+merge "gate/VDD" "escape_5" -300.207 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -14400 -480 0 0 -9600 -320 0 0 0 0 0 0
+merge "gate/A" "escape_2" -3344.39 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -12000 -440 0 0 0 0 -345600 -13040 0 0 0 0 0 0
+merge "gate/B" "escape_1" -2125.41 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -10752 -416 0 0 0 0 0 0 0 0 -345600 -8720 0 0 0 0 0 0

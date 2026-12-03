@@ -1,0 +1,15 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=netlist_commands
+format="@value"
+template="name=NGSPICE"
+}
+V {}
+S {}
+E {}
+L 4 -190 -30 190 -30 {}
+L 4 -190 30 190 30 {}
+L 4 -190 -30 -190 30 {}
+L 4 190 -30 190 30 {}
+T {NGSPICE SIMULATION + MODEL} -169 -17 0 0 0.48 0.48 {}
+T {@name} -65 6 0 0 0.35 0.35 {}

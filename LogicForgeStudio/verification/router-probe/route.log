@@ -1,0 +1,14 @@
+Checking physical terminal access for AND
+Checking physical terminal access for OR
+Checking physical terminal access for XOR
+Checking physical terminal access for NAND
+Traceback (most recent call last):
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/router-probe/test_router.py", line 22, in <module>
+    print(place_route(root, graph, {}, magic_runner(pdk, tool_environment(root,pdk)), extracted_connectivity, print))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/physical_router.py", line 218, in place_route
+    tiles[key] = _probe(root, cell, masters[cell], pins, compact, run_magic, check_ext)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/physical_router.py", line 189, in _probe
+    raise CircuitError(f'{name} terminal access failed Magic DRC or extraction. See {probe_root}. {last_error}')
+logicforge.circuit.CircuitError: NAND terminal access failed Magic DRC or extraction. See /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/router-probe/magic/checkpoints/access/NAND. Extracted connectivity failed: shorted nets escape_2 and escape_1; gate/GND is open from escape_3; shorted nets escape_5 and escape_2

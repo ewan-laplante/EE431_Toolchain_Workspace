@@ -1,0 +1,40 @@
+
+Magic 8.3 revision 503 - Compiled on Wed Dec  4 02:02:58 UTC 2024.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.504-0-gb9bcc58
+Cell logicforge_layout read from current working directory
+Scaled magic input cell logicforge_layout geometry by factor of 2
+Cell AND read from current working directory
+Scaled magic input cell AND geometry by factor of 2
+Cell NAND read from current working directory
+Scaled magic input cell NAND geometry by factor of 2
+Cell inverter read from current working directory
+Scaled magic input cell inverter geometry by factor of 2
+Cell XOR read from current working directory
+Scaled magic input cell XOR geometry by factor of 2
+Cell OR read from current working directory
+Scaled magic input cell OR geometry by factor of 2
+Cell NOR read from current working directory
+Scaled magic input cell NOR geometry by factor of 2
+DRC style is now "drc(full)"
+Loading DRC CIF style.
+LOGICFORGE_DRC=0
+Extracting NAND into NAND.ext:
+Extracting inverter into inverter.ext:
+Extracting AND into AND.ext:
+Extracting XOR into XOR.ext:
+Extracting NOR into NOR.ext:
+Extracting OR into OR.ext:
+Extracting logicforge_layout into logicforge_layout.ext:
+exttospice finished.
+LOGICFORGE_EXTRACTED

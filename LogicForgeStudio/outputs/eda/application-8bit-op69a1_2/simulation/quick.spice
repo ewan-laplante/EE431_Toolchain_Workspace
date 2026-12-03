@@ -1,0 +1,421 @@
+* LogicForge Studio transient testbench
+.lib "/usr/local/share/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+.temp 27
+VlfVdd lf_vdd 0 1.8
+XLF lf_port_0 lf_port_1 lf_port_2 lf_port_3 lf_port_4 lf_port_5 lf_port_6 lf_port_7 lf_port_8 lf_port_9 lf_port_10 lf_port_11 lf_port_12 lf_port_13 lf_port_14 lf_port_15 lf_port_16 lf_port_17 lf_port_18 lf_port_19 lf_port_20 lf_port_21 lf_port_22 lf_port_23 lf_port_24 lf_port_25 lf_vdd 0 Sklansky_8bit_custom_SKY130
+.subckt Sklansky_8bit_custom_SKY130 A0 B0 A1 B1 A2 B2 A3 B3 A4 B4 A5 B5 A6 B6 A7 B7 S0 S1 S2 S3 S4 S5 S6 S7 G7_0 P7_0 VDD GND
+xLOW A0 B0 A1 B1 A2 B2 A3 B3 S0 S1 S2 S3 G3_0 P3_0 VDD GND Sklansky_4bit_custom_SKY130
+xUPPER A4 B4 A5 B5 A6 B6 A7 B7 G3_0 P3_0 S4 S5 S6 S7 G7_0 P7_0 VDD GND Sklansky_8bit_extension_custom_SKY130
+.ends Sklansky_8bit_custom_SKY130
+.subckt Sklansky_4bit_custom_SKY130 A0 B0 A1 B1 A2 B2 A3 B3 S0 S1 S2 S3 G3_0 P3_0 VDD GND
+x1 A0 B0 VDD G0 GND AND
+x2 VDD A0 B0 S0 GND XOR
+x3 A1 B1 VDD G1 GND AND
+x4 VDD A1 B1 P1 GND XOR
+x5 A2 B2 VDD G2 GND AND
+x6 VDD A2 B2 P2 GND XOR
+x7 A3 B3 VDD G3 GND AND
+x8 VDD A3 B3 P3 GND XOR
+x9 P1 G0 VDD P1_and_G0 GND AND
+x10 VDD P1 G0 S1 GND XOR
+x11 P1 S0 VDD P1_0 GND AND
+x12 P3 G2 VDD P3_and_G2 GND AND
+x13 P3 P2 VDD P3_2 GND AND
+x14 G1 P1_and_G0 G1_0 GND VDD OR
+x15 G3 P3_and_G2 G3_2 GND VDD OR
+x16 P3_2 P1_0 VDD P3_0 GND AND
+x17 P2 G1_0 VDD P2_and_G1_0 GND AND
+x18 VDD P2 G1_0 S2 GND XOR
+x19 P3_2 G1_0 VDD P3_2_and_G1_0 GND AND
+x20 G2 P2_and_G1_0 G2_0 GND VDD OR
+x21 G3_2 P3_2_and_G1_0 G3_0 GND VDD OR
+x22 VDD P3 G2_0 S3 GND XOR
+.ends Sklansky_4bit_custom_SKY130
+.subckt AND A B VDD Y GND
+x1 VDD A net1 B GND NAND
+x2 net1 Y VDD GND Inverter
+.ends AND
+.subckt Inverter A Y VDD GND
+XM1 Y A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+.ends Inverter
+.subckt NAND VDD A Y B GND
+XM4 Y A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM3 Y B VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y B net1 GND sky130_fd_pr__nfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM1 net1 A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+.ends NAND
+.subckt OR A B Y GND VDD
+x1 A B GND VDD net1 NOR
+x2 net1 Y VDD GND Inverter
+.ends OR
+.subckt NOR A B GND VDD Y
+XM1 Y A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y B GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM3 Y B net1 VDD sky130_fd_pr__pfet_01v8 L=0.5 W=4 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=4 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+.ends NOR
+.subckt XOR VDD A B Y GND
+x1 VDD A net1 B GND NAND
+x2 VDD A net2 net1 GND NAND
+x3 VDD net1 net3 B GND NAND
+x4 VDD net2 Y net3 GND NAND
+.ends XOR
+.subckt Sklansky_8bit_extension_custom_SKY130 A4 B4 A5 B5 A6 B6 A7 B7 G3_0 P3_0 S4 S5 S6 S7 G7_0 P7_0 VDD GND
+xe01 A4 B4 VDD G4 GND AND
+xe02 A5 B5 VDD G5 GND AND
+xe03 A6 B6 VDD G6 GND AND
+xe04 A7 B7 VDD G7 GND AND
+xe05 VDD A4 B4 P4 GND XOR
+xe06 VDD A5 B5 P5 GND XOR
+xe07 VDD A6 B6 P6 GND XOR
+xe08 VDD A7 B7 P7 GND XOR
+xe09 P5 G4 VDD n_AND_04 GND AND
+xe10 P7 G6 VDD n_AND_06 GND AND
+xe11 P7 P6 VDD P7_6 GND AND
+xe12 P5 P4 VDD P5_4 GND AND
+xe13 P4 G3_0 VDD n_AND_11 GND AND
+xe14 VDD P4 G3_0 S4 GND XOR
+xe15 P7_6 P5_4 VDD P7_4 GND AND
+xe16 G5 n_AND_04 G5_4 GND VDD OR
+xe17 G7 n_AND_06 G7_6 GND VDD OR
+xe18 G4 n_AND_11 G4_0 GND VDD OR
+xe19 P7_6 G5_4 VDD n_AND_08 GND AND
+xe20 G4_0 P5_4 VDD n_AND_12 GND AND
+xe21 P6 G5_4 VDD n_AND_13 GND AND
+xe22 P7_4 G3_0 VDD n_AND_14 GND AND
+xe23 P7_4 P3_0 VDD P7_0 GND AND
+xe24 VDD P5 G4_0 S5 GND XOR
+xe25 G7_6 n_AND_08 G7_4 GND VDD OR
+xe26 G5_4 n_AND_12 G5_0 GND VDD OR
+xe27 G6 n_AND_13 G6_4 GND VDD OR
+xe28 P6 G5_0 VDD n_AND_05 GND AND
+xe29 G7_4 n_AND_14 G7_0 GND VDD OR
+xe30 VDD P6 G5_0 S6 GND XOR
+xe31 G6_4 n_AND_05 G6_0 GND VDD OR
+xe32 VDD P7 G6_0 S7 GND XOR
+.ends Sklansky_8bit_extension_custom_SKY130
+Vlf0 lf_port_0 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 200n 1.8 201n 0
++ 300n 0 301n 1.8
++ 500n 1.8 501n 0
++ 700n 0 701n 1.8
++ 800n 1.8 801n 0
++ 900n 0 901n 1.8
++ 1000n 1.8 1001n 0
++ 1300n 0 1301n 1.8
++ 1600n 1.8 1601n 0
++ 1900n 0 1901n 1.8
++ 2000n 1.8 2001n 0
++ 2300n 0 2301n 1.8
++ 2400n 1.8 2401n 0
++ 2600n 0 2601n 1.8
++ 2700n 1.8 2701n 0
++ 3100n 0 3101n 1.8
++ )
+Vlf1 lf_port_1 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 300n 1.8 301n 0
++ 500n 0 501n 1.8
++ 600n 1.8 601n 0
++ 800n 0 801n 1.8
++ 900n 1.8 901n 0
++ 1000n 0 1001n 1.8
++ 1100n 1.8 1101n 0
++ 1300n 0 1301n 1.8
++ 1800n 1.8 1801n 0
++ 1900n 0 1901n 1.8
++ 2000n 1.8 2001n 0
++ 2100n 0 2101n 1.8
++ 2300n 1.8 2301n 0
++ 2900n 0 2901n 1.8
++ 3100n 1.8 3101n 0
++ )
+Vlf2 lf_port_2 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 200n 1.8 201n 0
++ 300n 0 301n 1.8
++ 400n 1.8 401n 0
++ 600n 0 601n 1.8
++ 900n 1.8 901n 0
++ 1100n 0 1101n 1.8
++ 1200n 1.8 1201n 0
++ 1300n 0 1301n 1.8
++ 1400n 1.8 1401n 0
++ 1600n 0 1601n 1.8
++ 1700n 1.8 1701n 0
++ 2000n 0 2001n 1.8
++ 2200n 1.8 2201n 0
++ 2400n 0 2401n 1.8
++ 2500n 1.8 2501n 0
++ 2600n 0 2601n 1.8
++ 2700n 1.8 2701n 0
++ )
+Vlf3 lf_port_3 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 300n 1.8 301n 0
++ 700n 0 701n 1.8
++ 1000n 1.8 1001n 0
++ 1100n 0 1101n 1.8
++ 1600n 1.8 1601n 0
++ 1700n 0 1701n 1.8
++ 2000n 1.8 2001n 0
++ 2200n 0 2201n 1.8
++ 2400n 1.8 2401n 0
++ 2500n 0 2501n 1.8
++ 2700n 1.8 2701n 0
++ 2900n 0 2901n 1.8
++ 3000n 1.8 3001n 0
++ )
+Vlf4 lf_port_4 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 200n 1.8 201n 0
++ 300n 0 301n 1.8
++ 500n 1.8 501n 0
++ 1100n 0 1101n 1.8
++ 1200n 1.8 1201n 0
++ 1300n 0 1301n 1.8
++ 1400n 1.8 1401n 0
++ 1600n 0 1601n 1.8
++ 1700n 1.8 1701n 0
++ 2000n 0 2001n 1.8
++ 2300n 1.8 2301n 0
++ 2400n 0 2401n 1.8
++ 2500n 1.8 2501n 0
++ 2600n 0 2601n 1.8
++ 2800n 1.8 2801n 0
++ 3000n 0 3001n 1.8
++ )
+Vlf5 lf_port_5 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 300n 1.8 301n 0
++ 500n 0 501n 1.8
++ 700n 1.8 701n 0
++ 800n 0 801n 1.8
++ 1100n 1.8 1101n 0
++ 1500n 0 1501n 1.8
++ 1600n 1.8 1601n 0
++ 1700n 0 1701n 1.8
++ 2100n 1.8 2101n 0
++ 2200n 0 2201n 1.8
++ 2400n 1.8 2401n 0
++ 2500n 0 2501n 1.8
++ 2600n 1.8 2601n 0
++ 2800n 0 2801n 1.8
++ 2900n 1.8 2901n 0
++ 3000n 0 3001n 1.8
++ 3100n 1.8 3101n 0
++ )
+Vlf6 lf_port_6 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 200n 1.8 201n 0
++ 300n 0 301n 1.8
++ 400n 1.8 401n 0
++ 500n 0 501n 1.8
++ 800n 1.8 801n 0
++ 1100n 0 1101n 1.8
++ 1200n 1.8 1201n 0
++ 1300n 0 1301n 1.8
++ 1900n 1.8 1901n 0
++ 2300n 0 2301n 1.8
++ 2500n 1.8 2501n 0
++ 2900n 0 2901n 1.8
++ 3000n 1.8 3001n 0
++ 3100n 0 3101n 1.8
++ )
+Vlf7 lf_port_7 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 300n 1.8 301n 0
++ 600n 0 601n 1.8
++ 700n 1.8 701n 0
++ 1000n 0 1001n 1.8
++ 1100n 1.8 1101n 0
++ 1400n 0 1401n 1.8
++ 1500n 1.8 1501n 0
++ 1800n 0 1801n 1.8
++ 1900n 1.8 1901n 0
++ 2100n 0 2101n 1.8
++ 2200n 1.8 2201n 0
++ 2300n 0 2301n 1.8
++ 2400n 1.8 2401n 0
++ 2500n 0 2501n 1.8
++ 2700n 1.8 2701n 0
++ 2800n 0 2801n 1.8
++ 2900n 1.8 2901n 0
++ 3000n 0 3001n 1.8
++ )
+Vlf8 lf_port_8 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 200n 1.8 201n 0
++ 300n 0 301n 1.8
++ 500n 1.8 501n 0
++ 600n 0 601n 1.8
++ 700n 1.8 701n 0
++ 900n 0 901n 1.8
++ 1500n 1.8 1501n 0
++ 1700n 0 1701n 1.8
++ 1800n 1.8 1801n 0
++ 1900n 0 1901n 1.8
++ 2100n 1.8 2101n 0
++ 2400n 0 2401n 1.8
++ 2500n 1.8 2501n 0
++ 2800n 0 2801n 1.8
++ 2900n 1.8 2901n 0
++ 3000n 0 3001n 1.8
++ 3100n 1.8 3101n 0
++ )
+Vlf9 lf_port_9 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 300n 1.8 301n 0
++ 600n 0 601n 1.8
++ 700n 1.8 701n 0
++ 800n 0 801n 1.8
++ 900n 1.8 901n 0
++ 1100n 0 1101n 1.8
++ 1200n 1.8 1201n 0
++ 1900n 0 1901n 1.8
++ 2600n 1.8 2601n 0
++ 2900n 0 2901n 1.8
++ 3000n 1.8 3001n 0
++ 3100n 0 3101n 1.8
++ )
+Vlf10 lf_port_10 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 200n 1.8 201n 0
++ 300n 0 301n 1.8
++ 600n 1.8 601n 0
++ 700n 0 701n 1.8
++ 900n 1.8 901n 0
++ 1100n 0 1101n 1.8
++ 1300n 1.8 1301n 0
++ 1700n 0 1701n 1.8
++ 1800n 1.8 1801n 0
++ 2000n 0 2001n 1.8
++ 2100n 1.8 2101n 0
++ 2200n 0 2201n 1.8
++ 2400n 1.8 2401n 0
++ 2600n 0 2601n 1.8
++ 2900n 1.8 2901n 0
++ 3100n 0 3101n 1.8
++ )
+Vlf11 lf_port_11 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 300n 1.8 301n 0
++ 500n 0 501n 1.8
++ 600n 1.8 601n 0
++ 700n 0 701n 1.8
++ 900n 1.8 901n 0
++ 1100n 0 1101n 1.8
++ 1200n 1.8 1201n 0
++ 1300n 0 1301n 1.8
++ 1600n 1.8 1601n 0
++ 1800n 0 1801n 1.8
++ 1900n 1.8 1901n 0
++ 2000n 0 2001n 1.8
++ 2300n 1.8 2301n 0
++ 2500n 0 2501n 1.8
++ 2600n 1.8 2601n 0
++ 2800n 0 2801n 1.8
++ 2900n 1.8 2901n 0
++ 3100n 0 3101n 1.8
++ )
+Vlf12 lf_port_12 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 200n 1.8 201n 0
++ 300n 0 301n 1.8
++ 600n 1.8 601n 0
++ 800n 0 801n 1.8
++ 1000n 1.8 1001n 0
++ 1400n 0 1401n 1.8
++ 1500n 1.8 1501n 0
++ 1800n 0 1801n 1.8
++ 2000n 1.8 2001n 0
++ 2200n 0 2201n 1.8
++ 2300n 1.8 2301n 0
++ 2400n 0 2401n 1.8
++ 2500n 1.8 2501n 0
++ 2600n 0 2601n 1.8
++ 2700n 1.8 2701n 0
++ 2800n 0 2801n 1.8
++ 3000n 1.8 3001n 0
++ )
+Vlf13 lf_port_13 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 300n 1.8 301n 0
++ 400n 0 401n 1.8
++ 600n 1.8 601n 0
++ 800n 0 801n 1.8
++ 900n 1.8 901n 0
++ 1200n 0 1201n 1.8
++ 1300n 1.8 1301n 0
++ 1600n 0 1601n 1.8
++ 1800n 1.8 1801n 0
++ 1900n 0 1901n 1.8
++ 2200n 1.8 2201n 0
++ 2300n 0 2301n 1.8
++ 2800n 1.8 2801n 0
++ 2900n 0 2901n 1.8
++ 3100n 1.8 3101n 0
++ )
+Vlf14 lf_port_14 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 200n 1.8 201n 0
++ 300n 0 301n 1.8
++ 400n 1.8 401n 0
++ 600n 0 601n 1.8
++ 1400n 1.8 1401n 0
++ 1700n 0 1701n 1.8
++ 1800n 1.8 1801n 0
++ 2000n 0 2001n 1.8
++ 2300n 1.8 2301n 0
++ 2600n 0 2601n 1.8
++ 2800n 1.8 2801n 0
++ 3100n 0 3101n 1.8
++ )
+Vlf15 lf_port_15 0 PWL(
++ 0 0
++ 100n 0 101n 1.8
++ 300n 1.8 301n 0
++ 500n 0 501n 1.8
++ 600n 1.8 601n 0
++ 700n 0 701n 1.8
++ 800n 1.8 801n 0
++ 900n 0 901n 1.8
++ 1200n 1.8 1201n 0
++ 1300n 0 1301n 1.8
++ 1400n 1.8 1401n 0
++ 1700n 0 1701n 1.8
++ 1900n 1.8 1901n 0
++ 2000n 0 2001n 1.8
++ 2100n 1.8 2101n 0
++ 2400n 0 2401n 1.8
++ 2600n 1.8 2601n 0
++ 2900n 0 2901n 1.8
++ 3000n 1.8 3001n 0
++ 3100n 0 3101n 1.8
++ )
+.tran 2n 3200n
+.control
+run
+set wr_vecnames
+set wr_singlescale
+wrdata transient.dat v(lf_port_16) v(lf_port_17) v(lf_port_18) v(lf_port_19) v(lf_port_20) v(lf_port_21) v(lf_port_22) v(lf_port_23) v(lf_port_24) v(lf_port_25)
+quit
+.endc
+.end

@@ -1,0 +1,9 @@
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/.eda-backend/synthetic/native_inv/xschem_input/native_inv.sch
+**.subckt native_inv I O VCC VSS
+*.ipin I
+*.opin O
+*.iopin VCC
+*.iopin VSS
+x0 I VSS VSS VCC VCC O sky130_fd_sc_hd__inv_1
+**.ends
+.end

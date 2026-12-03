@@ -1,0 +1,23 @@
+* NGSPICE file created from access_probe.ext - technology: sky130A
+
+.subckt inverter A Y VDD GND
+X0 Y A GND GND sky130_fd_pr__nfet_01v8 ad=4 pd=10 as=3 ps=8 w=1 l=0.5
+X1 Y A VDD VDD sky130_fd_pr__pfet_01v8 ad=5 pd=9 as=5 ps=9 w=2 l=0.5
+.ends
+
+.subckt NOR A B Y VDD GND
+X0 a_200_400# A VDD VDD sky130_fd_pr__pfet_01v8 ad=8 pd=8 as=14 ps=15 w=4 l=0.5
+X1 Y B a_200_400# VDD sky130_fd_pr__pfet_01v8 ad=16 pd=16 as=8 ps=8 w=4 l=0.5
+X2 GND B Y GND sky130_fd_pr__nfet_01v8 ad=4 pd=10 as=2 ps=5 w=1 l=0.5
+X3 Y A GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=5 as=4 ps=10 w=1 l=0.5
+.ends
+
+.subckt OR VDD Y B A GND
+Xinverter_0 NOR_0/Y Y VDD GND inverter
+XNOR_0 A B NOR_0/Y VDD GND NOR
+.ends
+
+.subckt access_probe escape_1 escape_2 escape_3 escape_4 escape_5
+Xgate escape_4 escape_1 escape_3 escape_2 escape_5 OR
+.ends
+

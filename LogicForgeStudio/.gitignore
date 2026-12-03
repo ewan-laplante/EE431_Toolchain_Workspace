@@ -1,0 +1,15 @@
+
+# Downloaded frontend verification tools
+/frontend-verification/tools/browsers/
+/frontend-verification/tools/node/
+
+# Downloaded development tools
+/frontend-verification/tools/
+
+# Generated physical-design verification workspaces
+/verification/accepted-4bit/
+/verification/accepted-8bit/
+/verification/accepted-16bit/
+
+# Temporary routing checkpoints
+/verification/router-standard/magic/checkpoints/

@@ -1,0 +1,2 @@
+{'drc': 0, 'extraction': True, 'lvs_unique': True, 'ports_match': True, 'layout_sha256': '34e86052293298d177becfda67f50d3d0154ea3b501b7b8dd2a0d553d1999fe1'}
+{'status': 'PASS', 'nets': 72, 'signal_and_supply_terminals': 298, 'power_and_ground_terminals': {'power': 54, 'ground': 54}, 'external_ports': 28}

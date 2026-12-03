@@ -1,0 +1,2218 @@
+{
+  "name": "Sklansky_8bit_custom_SKY130",
+  "source": "xschem",
+  "reference": "netlists/reference.spice",
+  "source_netlist": "netlists/xschem.spice",
+  "instances": [
+    {
+      "name": "xLOW/x1",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "A0",
+        "B": "B0",
+        "VDD": "VDD",
+        "Y": "xLOW.G0",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x2",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A0",
+        "B": "B0",
+        "Y": "S0",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xLOW/x3",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "A1",
+        "B": "B1",
+        "VDD": "VDD",
+        "Y": "xLOW.G1",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x4",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A1",
+        "B": "B1",
+        "Y": "xLOW.P1",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xLOW/x5",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "A2",
+        "B": "B2",
+        "VDD": "VDD",
+        "Y": "xLOW.G2",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x6",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A2",
+        "B": "B2",
+        "Y": "xLOW.P2",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xLOW/x7",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "A3",
+        "B": "B3",
+        "VDD": "VDD",
+        "Y": "xLOW.G3",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x8",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A3",
+        "B": "B3",
+        "Y": "xLOW.P3",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xLOW/x9",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xLOW.P1",
+        "B": "xLOW.G0",
+        "VDD": "VDD",
+        "Y": "xLOW.P1_and_G0",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x10",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "xLOW.P1",
+        "B": "xLOW.G0",
+        "Y": "S1",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xLOW/x11",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xLOW.P1",
+        "B": "S0",
+        "VDD": "VDD",
+        "Y": "xLOW.P1_0",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x12",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xLOW.P3",
+        "B": "xLOW.G2",
+        "VDD": "VDD",
+        "Y": "xLOW.P3_and_G2",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x13",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xLOW.P3",
+        "B": "xLOW.P2",
+        "VDD": "VDD",
+        "Y": "xLOW.P3_2",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x14",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xLOW.G1",
+        "B": "xLOW.P1_and_G0",
+        "Y": "xLOW.G1_0",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xLOW/x15",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xLOW.G3",
+        "B": "xLOW.P3_and_G2",
+        "Y": "xLOW.G3_2",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xLOW/x16",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xLOW.P3_2",
+        "B": "xLOW.P1_0",
+        "VDD": "VDD",
+        "Y": "P3_0",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x17",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xLOW.P2",
+        "B": "xLOW.G1_0",
+        "VDD": "VDD",
+        "Y": "xLOW.P2_and_G1_0",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x18",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "xLOW.P2",
+        "B": "xLOW.G1_0",
+        "Y": "S2",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xLOW/x19",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xLOW.P3_2",
+        "B": "xLOW.G1_0",
+        "VDD": "VDD",
+        "Y": "xLOW.P3_2_and_G1_0",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xLOW/x20",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xLOW.G2",
+        "B": "xLOW.P2_and_G1_0",
+        "Y": "xLOW.G2_0",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xLOW/x21",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xLOW.G3_2",
+        "B": "xLOW.P3_2_and_G1_0",
+        "Y": "G3_0",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xLOW/x22",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "xLOW.P3",
+        "B": "xLOW.G2_0",
+        "Y": "S3",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xUPPER/xe01",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "A4",
+        "B": "B4",
+        "VDD": "VDD",
+        "Y": "xUPPER.G4",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe02",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "A5",
+        "B": "B5",
+        "VDD": "VDD",
+        "Y": "xUPPER.G5",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe03",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "A6",
+        "B": "B6",
+        "VDD": "VDD",
+        "Y": "xUPPER.G6",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe04",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "A7",
+        "B": "B7",
+        "VDD": "VDD",
+        "Y": "xUPPER.G7",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe05",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A4",
+        "B": "B4",
+        "Y": "xUPPER.P4",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xUPPER/xe06",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A5",
+        "B": "B5",
+        "Y": "xUPPER.P5",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xUPPER/xe07",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A6",
+        "B": "B6",
+        "Y": "xUPPER.P6",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xUPPER/xe08",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A7",
+        "B": "B7",
+        "Y": "xUPPER.P7",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xUPPER/xe09",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P5",
+        "B": "xUPPER.G4",
+        "VDD": "VDD",
+        "Y": "xUPPER.n_AND_04",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe10",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P7",
+        "B": "xUPPER.G6",
+        "VDD": "VDD",
+        "Y": "xUPPER.n_AND_06",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe11",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P7",
+        "B": "xUPPER.P6",
+        "VDD": "VDD",
+        "Y": "xUPPER.P7_6",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe12",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P5",
+        "B": "xUPPER.P4",
+        "VDD": "VDD",
+        "Y": "xUPPER.P5_4",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe13",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P4",
+        "B": "G3_0",
+        "VDD": "VDD",
+        "Y": "xUPPER.n_AND_11",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe14",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "xUPPER.P4",
+        "B": "G3_0",
+        "Y": "S4",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xUPPER/xe15",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P7_6",
+        "B": "xUPPER.P5_4",
+        "VDD": "VDD",
+        "Y": "xUPPER.P7_4",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe16",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xUPPER.G5",
+        "B": "xUPPER.n_AND_04",
+        "Y": "xUPPER.G5_4",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xUPPER/xe17",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xUPPER.G7",
+        "B": "xUPPER.n_AND_06",
+        "Y": "xUPPER.G7_6",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xUPPER/xe18",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xUPPER.G4",
+        "B": "xUPPER.n_AND_11",
+        "Y": "xUPPER.G4_0",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xUPPER/xe19",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P7_6",
+        "B": "xUPPER.G5_4",
+        "VDD": "VDD",
+        "Y": "xUPPER.n_AND_08",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe20",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.G4_0",
+        "B": "xUPPER.P5_4",
+        "VDD": "VDD",
+        "Y": "xUPPER.n_AND_12",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe21",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P6",
+        "B": "xUPPER.G5_4",
+        "VDD": "VDD",
+        "Y": "xUPPER.n_AND_13",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe22",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P7_4",
+        "B": "G3_0",
+        "VDD": "VDD",
+        "Y": "xUPPER.n_AND_14",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe23",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P7_4",
+        "B": "P3_0",
+        "VDD": "VDD",
+        "Y": "P7_0",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe24",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "xUPPER.P5",
+        "B": "xUPPER.G4_0",
+        "Y": "S5",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xUPPER/xe25",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xUPPER.G7_6",
+        "B": "xUPPER.n_AND_08",
+        "Y": "xUPPER.G7_4",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xUPPER/xe26",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xUPPER.G5_4",
+        "B": "xUPPER.n_AND_12",
+        "Y": "xUPPER.G5_0",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xUPPER/xe27",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xUPPER.G6",
+        "B": "xUPPER.n_AND_13",
+        "Y": "xUPPER.G6_4",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xUPPER/xe28",
+      "subcircuit": "AND",
+      "kind": "AndGate",
+      "pins": {
+        "A": "xUPPER.P6",
+        "B": "xUPPER.G5_0",
+        "VDD": "VDD",
+        "Y": "xUPPER.n_AND_05",
+        "GND": "GND"
+      },
+      "cell": "AND",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "VDD": "bidirectional",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "AND"
+    },
+    {
+      "name": "xUPPER/xe29",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xUPPER.G7_4",
+        "B": "xUPPER.n_AND_14",
+        "Y": "G7_0",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xUPPER/xe30",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "xUPPER.P6",
+        "B": "xUPPER.G5_0",
+        "Y": "S6",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    },
+    {
+      "name": "xUPPER/xe31",
+      "subcircuit": "OR",
+      "kind": "OrGate",
+      "pins": {
+        "A": "xUPPER.G6_4",
+        "B": "xUPPER.n_AND_05",
+        "Y": "xUPPER.G6_0",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "cell": "OR",
+      "physical_pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "physical_roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "pin_directions": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional",
+        "VDD": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "OR"
+    },
+    {
+      "name": "xUPPER/xe32",
+      "subcircuit": "XOR",
+      "kind": "XorGate",
+      "pins": {
+        "VDD": "VDD",
+        "A": "xUPPER.P7",
+        "B": "xUPPER.G6_0",
+        "Y": "S7",
+        "GND": "GND"
+      },
+      "cell": "XOR",
+      "physical_pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "physical_roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "pin_directions": {
+        "VDD": "bidirectional",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "bidirectional"
+      },
+      "physical_ties": {},
+      "symbol": "XOR"
+    }
+  ],
+  "ports": [
+    {
+      "name": "A0",
+      "net": "A0",
+      "direction": "input"
+    },
+    {
+      "name": "B0",
+      "net": "B0",
+      "direction": "input"
+    },
+    {
+      "name": "A1",
+      "net": "A1",
+      "direction": "input"
+    },
+    {
+      "name": "B1",
+      "net": "B1",
+      "direction": "input"
+    },
+    {
+      "name": "A2",
+      "net": "A2",
+      "direction": "input"
+    },
+    {
+      "name": "B2",
+      "net": "B2",
+      "direction": "input"
+    },
+    {
+      "name": "A3",
+      "net": "A3",
+      "direction": "input"
+    },
+    {
+      "name": "B3",
+      "net": "B3",
+      "direction": "input"
+    },
+    {
+      "name": "A4",
+      "net": "A4",
+      "direction": "input"
+    },
+    {
+      "name": "B4",
+      "net": "B4",
+      "direction": "input"
+    },
+    {
+      "name": "A5",
+      "net": "A5",
+      "direction": "input"
+    },
+    {
+      "name": "B5",
+      "net": "B5",
+      "direction": "input"
+    },
+    {
+      "name": "A6",
+      "net": "A6",
+      "direction": "input"
+    },
+    {
+      "name": "B6",
+      "net": "B6",
+      "direction": "input"
+    },
+    {
+      "name": "A7",
+      "net": "A7",
+      "direction": "input"
+    },
+    {
+      "name": "B7",
+      "net": "B7",
+      "direction": "input"
+    },
+    {
+      "name": "S0",
+      "net": "S0",
+      "direction": "output"
+    },
+    {
+      "name": "S1",
+      "net": "S1",
+      "direction": "output"
+    },
+    {
+      "name": "S2",
+      "net": "S2",
+      "direction": "output"
+    },
+    {
+      "name": "S3",
+      "net": "S3",
+      "direction": "output"
+    },
+    {
+      "name": "S4",
+      "net": "S4",
+      "direction": "output"
+    },
+    {
+      "name": "S5",
+      "net": "S5",
+      "direction": "output"
+    },
+    {
+      "name": "S6",
+      "net": "S6",
+      "direction": "output"
+    },
+    {
+      "name": "S7",
+      "net": "S7",
+      "direction": "output"
+    },
+    {
+      "name": "G7_0",
+      "net": "G7_0",
+      "direction": "output"
+    },
+    {
+      "name": "P7_0",
+      "net": "P7_0",
+      "direction": "output"
+    },
+    {
+      "name": "VDD",
+      "net": "VDD",
+      "direction": "power"
+    },
+    {
+      "name": "GND",
+      "net": "GND",
+      "direction": "ground"
+    }
+  ],
+  "power": {
+    "power": "VDD",
+    "ground": "GND"
+  },
+  "internal_nets": [
+    "G3_0",
+    "P3_0",
+    "xLOW.G0",
+    "xLOW.G1",
+    "xLOW.G1_0",
+    "xLOW.G2",
+    "xLOW.G2_0",
+    "xLOW.G3",
+    "xLOW.G3_2",
+    "xLOW.P1",
+    "xLOW.P1_0",
+    "xLOW.P1_and_G0",
+    "xLOW.P2",
+    "xLOW.P2_and_G1_0",
+    "xLOW.P3",
+    "xLOW.P3_2",
+    "xLOW.P3_2_and_G1_0",
+    "xLOW.P3_and_G2",
+    "xUPPER.G4",
+    "xUPPER.G4_0",
+    "xUPPER.G5",
+    "xUPPER.G5_0",
+    "xUPPER.G5_4",
+    "xUPPER.G6",
+    "xUPPER.G6_0",
+    "xUPPER.G6_4",
+    "xUPPER.G7",
+    "xUPPER.G7_4",
+    "xUPPER.G7_6",
+    "xUPPER.P4",
+    "xUPPER.P5",
+    "xUPPER.P5_4",
+    "xUPPER.P6",
+    "xUPPER.P7",
+    "xUPPER.P7_4",
+    "xUPPER.P7_6",
+    "xUPPER.n_AND_04",
+    "xUPPER.n_AND_05",
+    "xUPPER.n_AND_06",
+    "xUPPER.n_AND_08",
+    "xUPPER.n_AND_11",
+    "xUPPER.n_AND_12",
+    "xUPPER.n_AND_13",
+    "xUPPER.n_AND_14"
+  ],
+  "mappings": {
+    "AND": {
+      "cell": "AND",
+      "pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "ties": {},
+      "kind": "AndGate"
+    },
+    "XOR": {
+      "cell": "XOR",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "ties": {},
+      "kind": "XorGate"
+    },
+    "OR": {
+      "cell": "OR",
+      "pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "ties": {},
+      "kind": "OrGate"
+    }
+  },
+  "cell_files": {
+    "inverter": "magic/inverter.mag",
+    "NAND": "magic/NAND.mag",
+    "AND": "magic/AND.mag",
+    "XOR": "magic/XOR.mag",
+    "NOR": "magic/NOR.mag",
+    "OR": "magic/OR.mag"
+  },
+  "ready": true,
+  "warnings": [],
+  "counts": {
+    "instances": 54,
+    "ports": 28,
+    "internal_nets": 44
+  }
+}

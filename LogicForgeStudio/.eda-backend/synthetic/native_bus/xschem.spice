@@ -1,0 +1,10 @@
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/.eda-backend/synthetic/native_bus/xschem_input/native_bus.sch
+**.subckt native_bus I[1],I[0] O[1],O[0] VCC VSS
+*.ipin I[1],I[0]
+*.opin O[1],O[0]
+*.iopin VCC
+*.iopin VSS
+xg[1] I[1] VSS VSS VCC VCC O[1] sky130_fd_sc_hd__inv_1
+xg[0] I[0] VSS VSS VCC VCC O[0] sky130_fd_sc_hd__inv_1
+**.ends
+.end

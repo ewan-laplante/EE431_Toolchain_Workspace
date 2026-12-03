@@ -1,0 +1,3 @@
+set XSCHEM_LIBRARY_PATH "[pwd]:${XSCHEM_SHAREDIR}/xschem_library:$env(LF_QA_PDK_XSCHEM)"
+set USER_CONF_DIR $env(LF_QA_CONF)
+set netlist_top_subckt 1

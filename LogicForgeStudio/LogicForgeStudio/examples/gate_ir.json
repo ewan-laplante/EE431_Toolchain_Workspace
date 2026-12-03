@@ -1,0 +1,10 @@
+{
+  "name": "Four-bit parity checker",
+  "inputs": ["A0", "A1", "A2", "A3"],
+  "gates": [
+    {"id": "p01", "type": "XorGate", "inputs": ["A0", "A1"]},
+    {"id": "p23", "type": "XorGate", "inputs": ["A2", "A3"]},
+    {"id": "p", "type": "XorGate", "inputs": ["p01", "p23"]}
+  ],
+  "outputs": {"Y": "p"}
+}

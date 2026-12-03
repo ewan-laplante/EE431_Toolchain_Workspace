@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "bits": 4,
+  "original_schematic": "Sklansky_4bit_custom_SKY130",
+  "gate_count": 22,
+  "port_count": 16,
+  "internal_net_count": 16,
+  "pin_bindings": 110,
+  "equivalent_electrical_nets": 32,
+  "power": {
+    "power": "VDD",
+    "ground": "GND"
+  },
+  "exact_hierarchical_instance_names": true,
+  "external_ports_match": true,
+  "all_pin_net_partitions_match": true,
+  "physical_mappings": {
+    "AND": {
+      "cell": "AND",
+      "pins": {
+        "A": "A",
+        "B": "B",
+        "VDD": "VDD",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "roles": {
+        "A": "input",
+        "B": "input",
+        "VDD": "power",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "kind": "AndGate"
+    },
+    "XOR": {
+      "cell": "XOR",
+      "pins": {
+        "VDD": "VDD",
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND"
+      },
+      "roles": {
+        "VDD": "power",
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground"
+      },
+      "kind": "XorGate"
+    },
+    "OR": {
+      "cell": "OR",
+      "pins": {
+        "A": "A",
+        "B": "B",
+        "Y": "Y",
+        "GND": "GND",
+        "VDD": "VDD"
+      },
+      "roles": {
+        "A": "input",
+        "B": "input",
+        "Y": "output",
+        "GND": "ground",
+        "VDD": "power"
+      },
+      "kind": "OrGate"
+    }
+  }
+}

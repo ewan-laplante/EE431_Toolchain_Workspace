@@ -1,0 +1,173 @@
+Netgen 1.5.287 compiled on Wed Dec  4 02:24:37 UTC 2024
+Warning: netgen command 'format' use fully-qualified name '::netgen::format'
+Warning: netgen command 'global' use fully-qualified name '::netgen::global'
+Reading netlist file /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/baseline-4bit/independent-magic-netgen/layout.spice
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+Reading netlist file /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/baseline-4bit/reference.spice
+Call to undefined subcircuit AND
+Creating placeholder cell definition.
+Call to undefined subcircuit XOR
+Creating placeholder cell definition.
+Call to undefined subcircuit OR
+Creating placeholder cell definition.
+Call to undefined subcircuit NAND
+Creating placeholder cell definition.
+Call to undefined subcircuit Inverter
+Creating placeholder cell definition.
+Call to undefined subcircuit NOR
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__pfet_01v8
+Creating placeholder cell definition.
+Call to undefined subcircuit sky130_fd_pr__nfet_01v8
+Creating placeholder cell definition.
+
+Reading setup file /usr/local/share/pdk/sky130A/libs.tech/netgen/sky130A_setup.tcl
+
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__nfet_01v8
+No property sa found for device sky130_fd_pr__nfet_01v8
+No property sb found for device sky130_fd_pr__nfet_01v8
+No property sd found for device sky130_fd_pr__nfet_01v8
+No property nf found for device sky130_fd_pr__nfet_01v8
+No property nrd found for device sky130_fd_pr__nfet_01v8
+No property nrs found for device sky130_fd_pr__nfet_01v8
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__nfet_01v8 pin 1 == 3
+No property area found for device sky130_fd_pr__nfet_01v8
+No property perim found for device sky130_fd_pr__nfet_01v8
+No property topography found for device sky130_fd_pr__nfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property mult found for device sky130_fd_pr__pfet_01v8
+No property sa found for device sky130_fd_pr__pfet_01v8
+No property sb found for device sky130_fd_pr__pfet_01v8
+No property sd found for device sky130_fd_pr__pfet_01v8
+No property nf found for device sky130_fd_pr__pfet_01v8
+No property nrd found for device sky130_fd_pr__pfet_01v8
+No property nrs found for device sky130_fd_pr__pfet_01v8
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Model sky130_fd_pr__pfet_01v8 pin 1 == 3
+No property area found for device sky130_fd_pr__pfet_01v8
+No property perim found for device sky130_fd_pr__pfet_01v8
+No property topography found for device sky130_fd_pr__pfet_01v8
+Comparison output logged to file lvs.txt
+Logging to file "lvs.txt" enabled
+Circuit sky130_fd_pr__pfet_01v8 contains no devices.
+Circuit sky130_fd_pr__nfet_01v8 contains no devices.
+
+Contents of circuit 1:  Circuit: 'NAND'
+Circuit NAND contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8 instances:   2
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'NAND'
+Circuit NAND contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8 instances:   2
+Circuit contains 6 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'inverter'
+Circuit inverter contains 2 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+  Class: sky130_fd_pr__pfet_01v8 instances:   1
+Circuit contains 4 nets.
+Contents of circuit 2:  Circuit: 'Inverter'
+Circuit Inverter contains 2 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   1
+  Class: sky130_fd_pr__pfet_01v8 instances:   1
+Circuit contains 4 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 4 nets,    Circuit 2 contains 4 nets.
+
+
+Contents of circuit 1:  Circuit: 'NOR'
+Circuit NOR contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8 instances:   2
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'NOR'
+Circuit NOR contains 4 device instances.
+  Class: sky130_fd_pr__nfet_01v8 instances:   2
+  Class: sky130_fd_pr__pfet_01v8 instances:   2
+Circuit contains 6 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'XOR'
+Circuit XOR contains 4 device instances.
+  Class: NAND                  instances:   4
+Circuit contains 8 nets.
+Contents of circuit 2:  Circuit: 'XOR'
+Circuit XOR contains 4 device instances.
+  Class: NAND                  instances:   4
+Circuit contains 8 nets.
+
+Circuit 1 contains 4 devices, Circuit 2 contains 4 devices.
+Circuit 1 contains 8 nets,    Circuit 2 contains 8 nets.
+
+
+Contents of circuit 1:  Circuit: 'OR'
+Circuit OR contains 2 device instances.
+  Class: inverter              instances:   1
+  Class: NOR                   instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'OR'
+Circuit OR contains 2 device instances.
+  Class: Inverter              instances:   1
+  Class: NOR                   instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'AND'
+Circuit AND contains 2 device instances.
+  Class: NAND                  instances:   1
+  Class: inverter              instances:   1
+Circuit contains 6 nets.
+Contents of circuit 2:  Circuit: 'AND'
+Circuit AND contains 2 device instances.
+  Class: NAND                  instances:   1
+  Class: Inverter              instances:   1
+Circuit contains 6 nets.
+
+Circuit 1 contains 2 devices, Circuit 2 contains 2 devices.
+Circuit 1 contains 6 nets,    Circuit 2 contains 6 nets.
+
+
+Contents of circuit 1:  Circuit: 'Sklansky_4bit_Power_Routed'
+Circuit Sklansky_4bit_Power_Routed contains 22 device instances.
+  Class: OR                    instances:   4
+  Class: AND                   instances:  11
+  Class: XOR                   instances:   7
+Circuit contains 32 nets.
+Contents of circuit 2:  Circuit: 'Sklansky_4bit_custom_SKY130'
+Circuit Sklansky_4bit_custom_SKY130 contains 22 device instances.
+  Class: OR                    instances:   4
+  Class: AND                   instances:  11
+  Class: XOR                   instances:   7
+Circuit contains 32 nets.
+
+Circuit 1 contains 22 devices, Circuit 2 contains 22 devices.
+Circuit 1 contains 32 nets,    Circuit 2 contains 32 nets.
+
+
+Final result: 
+Top level cell failed pin matching.
+
+Logging to file "lvs.txt" disabled
+LVS Done.

@@ -1,0 +1,13 @@
+Sklansky_16bit_custom_SKY130: 129 gates, 51 ports, 112 internal nets
+Traceback (most recent call last):
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 372, in <module>
+    require(result["drc"] == 0 and result["lvs_unique"] and result["ports_match"],
+^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 358, in main
+    top, reference = make_reference(args.bits, run, staged)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 264, in quick_simulation
+    
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 45, in require
+    raise RuntimeError(reason)
+RuntimeError: Unexpected waveform columns ['v(S0)', 'v(S1)', 'v(S2)', 'v(S3)', 'v(S4)', 'v(S5)', 'v(S6)', 'v(S7)', 'v(S8)', 'v(S9)', 'v(S10)', 'v(S11)', 'v(S12)', 'v(S13)', 'v(S14)', 'v(S15)', 'v(Cout)']

@@ -1,0 +1,3 @@
+set USER_CONF_DIR $::env(LOGICFORGE_XSCHEM_CONF)
+set XSCHEM_LIBRARY_PATH "[pwd]:${XSCHEM_SHAREDIR}/xschem_library:/usr/local/share/pdk/sky130A/libs.tech/xschem"
+set spice_top_subckt 1

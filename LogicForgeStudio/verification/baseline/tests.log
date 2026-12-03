@@ -1,0 +1,57 @@
+test_custom_buffer_pair_can_be_selected_with_liberty (test_advanced.AdditionalCoverage.test_custom_buffer_pair_can_be_selected_with_liberty) ... ok
+test_three_level_hierarchy_and_child_modification (test_advanced.AdditionalCoverage.test_three_level_hierarchy_and_child_modification) ... ok
+test_bdd_proof_not_a_gate_count_check (test_advanced.AdvancedTests.test_bdd_proof_not_a_gate_count_check) ... ok
+test_characterized_liberty_lef_and_buffering (test_advanced.AdvancedTests.test_characterized_liberty_lef_and_buffering) ... ok
+test_hierarchy_export_and_focus_selection (test_advanced.AdvancedTests.test_hierarchy_export_and_focus_selection) ... ok
+test_proof_fails_when_exported_wire_changes (test_advanced.AdvancedTests.test_proof_fails_when_exported_wire_changes) ... ok
+test_timing_buffer_requires_characterization (test_advanced.AdvancedTests.test_timing_buffer_requires_characterization) ... ok
+test_generic_waveform_checker_synthetic (test_logicforge.GenericLogicTests.test_generic_waveform_checker_synthetic) ... ok
+test_n_input_nand_lowering_and_xnor_fallback (test_logicforge.GenericLogicTests.test_n_input_nand_lowering_and_xnor_fallback) ... ok
+test_truth_table_reference (test_logicforge.GenericLogicTests.test_truth_table_reference) ... ok
+test_auto_bus_width (test_logicforge.LogicForgeTests.test_auto_bus_width) ... ok
+test_bad_reference_blocks_workspace (test_logicforge.LogicForgeTests.test_bad_reference_blocks_workspace) ... ok
+test_ir_invalid_gate_does_not_write (test_logicforge.LogicForgeTests.test_ir_invalid_gate_does_not_write) ... ok
+test_legacy_adder_preset (test_logicforge.LogicForgeTests.test_legacy_adder_preset) ... ok
+test_nonadder_ir_roundtrip_and_expression (test_logicforge.LogicForgeTests.test_nonadder_ir_roundtrip_and_expression) ... ok
+test_parsing_legacy_circuitverse (test_logicforge.LogicForgeTests.test_parsing_legacy_circuitverse) ... ok
+test_recursive_discovery_and_duplicate (test_logicforge.LogicForgeTests.test_recursive_discovery_and_duplicate) ... ok
+test_reference_expression_security (test_logicforge.LogicForgeTests.test_reference_expression_security) ... ok
+test_add_testbench_adds_local_symbols_to_old_workspace (test_pin_symbols.XschemPinsTests.test_add_testbench_adds_local_symbols_to_old_workspace) ... ok
+test_generated_schematic_and_tb_resolve_locally_without_xschemrc (test_pin_symbols.XschemPinsTests.test_generated_schematic_and_tb_resolve_locally_without_xschemrc) ... ok
+test_missing_local_pin_is_reported (test_pin_symbols.XschemPinsTests.test_missing_local_pin_is_reported) ... ok
+test_repair_old_schematic_and_leave_custom_cells_untouched (test_pin_symbols.XschemPinsTests.test_repair_old_schematic_and_leave_custom_cells_untouched) ... ok
+test_build_with_package_step_disabled_succeeds_without_download (test_release_regressions.BrowserApiReliabilityTests.test_build_with_package_step_disabled_succeeds_without_download) ... 127.0.0.1 - - [03/Dec/2026 06:00:08] "GET / HTTP/1.1" 200 -
+ok
+test_broken_second_model_marker_does_not_modify_first_testbench (test_release_regressions.WorkspaceReliabilityTests.test_broken_second_model_marker_does_not_modify_first_testbench) ... ok
+test_failed_overwrite_preserves_existing_workspace_and_existing_zip (test_release_regressions.WorkspaceReliabilityTests.test_failed_overwrite_preserves_existing_workspace_and_existing_zip) ... ok
+test_invalid_cell_build_leaves_no_partial_project (test_release_regressions.WorkspaceReliabilityTests.test_invalid_cell_build_leaves_no_partial_project) ... ok
+test_model_configuration_fixes_quoted_marker_and_is_idempotent (test_release_regressions.WorkspaceReliabilityTests.test_model_configuration_fixes_quoted_marker_and_is_idempotent) ... ok
+test_skip_reference_check_does_not_run_unrequested_check (test_release_regressions.WorkspaceReliabilityTests.test_skip_reference_check_does_not_run_unrequested_check) ... ok
+test_successful_overwrite_keeps_backup_and_zip_is_current (test_release_regressions.WorkspaceReliabilityTests.test_successful_overwrite_keeps_backup_and_zip_is_current) ... ok
+test_waveform_checker_rejects_invalid_analog_data (test_release_regressions.WorkspaceReliabilityTests.test_waveform_checker_rejects_invalid_analog_data) ... ok
+test_bad_std_pin_rejected (test_technology.MoreTechnologyTests.test_bad_std_pin_rejected) ... ok
+test_gf180_standard_port_mappings (test_technology.MoreTechnologyTests.test_gf180_standard_port_mappings) ... ok
+test_repeater_in_export_with_standard_buffer (test_technology.MoreTechnologyTests.test_repeater_in_export_with_standard_buffer) ... ok
+test_custom_pair_required (test_technology.TechnologyTests.test_custom_pair_required) ... ok
+test_mixed_custom_standard (test_technology.TechnologyTests.test_mixed_custom_standard) ... ok
+test_process_hint_and_custom_process (test_technology.TechnologyTests.test_process_hint_and_custom_process) ... ok
+test_profile_roundtrip (test_technology.TechnologyTests.test_profile_roundtrip) ... ok
+test_public_iscas85_c17 (test_technology.TechnologyTests.test_public_iscas85_c17) ... ok
+test_repeater_fanout_and_boolean_preservation (test_technology.TechnologyTests.test_repeater_fanout_and_boolean_preservation) ... ok
+test_standard_only_and_symbol_pin_order (test_technology.TechnologyTests.test_standard_only_and_symbol_pin_order) ... ok
+test_verify_only_stage_without_ngspice_or_xschem (test_workflows.StageRunnerTests.test_verify_only_stage_without_ngspice_or_xschem) ... ok
+test_add_tb_to_existing_schematic_no_rebuild (test_workflows.WorkflowTests.test_add_tb_to_existing_schematic_no_rebuild) ... ok
+test_analyze_existing_and_package (test_workflows.WorkflowTests.test_analyze_existing_and_package) ... ok
+test_comparison_profiles (test_workflows.WorkflowTests.test_comparison_profiles) ... ok
+test_cv_no_reference_not_independent (test_workflows.WorkflowTests.test_cv_no_reference_not_independent) ... ok
+test_cv_reference_only (test_workflows.WorkflowTests.test_cv_reference_only) ... ok
+test_existing_reproof_detects_changed_wire (test_workflows.WorkflowTests.test_existing_reproof_detects_changed_wire) ... ok
+test_missing_waveform_fails (test_workflows.WorkflowTests.test_missing_waveform_fails) ... ok
+test_steps_skipped_without_fake_pass (test_workflows.WorkflowTests.test_steps_skipped_without_fake_pass) ... ok
+test_verify_manual_waveform (test_workflows.WorkflowTests.test_verify_manual_waveform) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 1.739s
+
+OK
+PASS: 4 transistor-level quick vectors match independent reference

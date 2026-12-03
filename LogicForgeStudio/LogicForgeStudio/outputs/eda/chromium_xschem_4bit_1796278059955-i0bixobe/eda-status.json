@@ -1,0 +1,82 @@
+{
+  "generation": {
+    "status": "PASS"
+  },
+  "simulation": {
+    "status": "PASS",
+    "testbench": "simulation/quick.spice",
+    "expected": "simulation/expected.csv",
+    "oracle": "uploaded_vectors",
+    "vector_count": 6,
+    "inputs": [
+      "A0",
+      "B0",
+      "A1",
+      "B1",
+      "A2",
+      "B2",
+      "A3",
+      "B3"
+    ],
+    "outputs": [
+      "S0",
+      "S1",
+      "S2",
+      "S3",
+      "G3_0",
+      "P3_0"
+    ],
+    "output_nodes": [
+      "lf_port_8",
+      "lf_port_9",
+      "lf_port_10",
+      "lf_port_11",
+      "lf_port_12",
+      "lf_port_13"
+    ],
+    "settings": {
+      "period_ns": 100.0,
+      "sample_fraction": 0.75,
+      "vdd": 1.8,
+      "temperature_c": 27.0,
+      "corner": "tt"
+    },
+    "failures": [],
+    "minimum_threshold_margin_volts": 0.8771528016,
+    "waveform": "simulation/transient.dat",
+    "log": "simulation/ngspice.log"
+  },
+  "placement": {
+    "status": "PASS",
+    "instances": 22,
+    "drc": 0
+  },
+  "routing": {
+    "status": "PASS",
+    "nets": 32,
+    "instances": 22,
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/outputs/eda/chromium_xschem_4bit_1796278059955-i0bixobe/magic/route_drc.log"
+  },
+  "drc": {
+    "status": "PASS",
+    "violations": 0,
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/outputs/eda/chromium_xschem_4bit_1796278059955-i0bixobe/magic/verification/magic.log"
+  },
+  "extraction": {
+    "status": "PASS",
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/outputs/eda/chromium_xschem_4bit_1796278059955-i0bixobe/magic/verification/layout.spice"
+  },
+  "connectivity": {
+    "status": "PASS",
+    "ports": 16,
+    "nets": 32,
+    "pin_connections": 110,
+    "coverage": "all physical terminals and external ports",
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/outputs/eda/chromium_xschem_4bit_1796278059955-i0bixobe/magic/verification/connectivity.json"
+  },
+  "lvs": {
+    "status": "PASS",
+    "verdict": "Circuits match uniquely.",
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/outputs/eda/chromium_xschem_4bit_1796278059955-i0bixobe/magic/verification/lvs_report.txt"
+  }
+}

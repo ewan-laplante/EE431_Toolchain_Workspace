@@ -1,0 +1,13 @@
+Checking physical terminal access for AND
+Checking physical terminal access for OR
+Checking physical terminal access for XOR
+('placement', 'PASS') {'instances': 3, 'drc': 0}
+Traceback (most recent call last):
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/router-probe/test_router.py", line 22, in <module>
+    print(place_route(root, graph, {}, magic_runner(pdk, tool_environment(root,pdk)), extracted_connectivity, lambda *a, **kw: print(a, kw)))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/physical_router.py", line 310, in place_route
+    run_magic(root, TOP, tcl, root / 'route_drc.log', extract=True)
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/physical_verify.py", line 77, in run
+    raise CircuitError(f'Magic full-chip DRC found {status[-1]} violations. See {log}.')
+logicforge.circuit.CircuitError: Magic full-chip DRC found 44 violations. See /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/router-probe/magic/route_drc.log.

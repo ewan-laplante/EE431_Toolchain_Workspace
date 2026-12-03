@@ -1,0 +1,41 @@
+{
+  "generation": {
+    "status": "PASS"
+  },
+  "simulation": {
+    "status": "RUNNING"
+  },
+  "placement": {
+    "status": "PASS",
+    "instances": 129,
+    "drc": 0
+  },
+  "routing": {
+    "status": "PASS",
+    "nets": 163,
+    "instances": 129,
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-16bit-tyy644x8/magic/route_drc.log"
+  },
+  "drc": {
+    "status": "PASS",
+    "violations": 0,
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-16bit-tyy644x8/magic/verification/magic.log"
+  },
+  "extraction": {
+    "status": "PASS",
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-16bit-tyy644x8/magic/verification/layout.spice"
+  },
+  "connectivity": {
+    "status": "PASS",
+    "ports": 51,
+    "nets": 163,
+    "pin_connections": 645,
+    "coverage": "all physical terminals and external ports",
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-16bit-tyy644x8/magic/verification/connectivity.json"
+  },
+  "lvs": {
+    "status": "PASS",
+    "verdict": "Circuits match uniquely.",
+    "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-16bit-tyy644x8/magic/verification/lvs_report.txt"
+  }
+}

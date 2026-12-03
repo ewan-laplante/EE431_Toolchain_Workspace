@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "ports": 51,
+  "nets": 163,
+  "pin_connections": 645,
+  "coverage": "all physical terminals and external ports"
+}

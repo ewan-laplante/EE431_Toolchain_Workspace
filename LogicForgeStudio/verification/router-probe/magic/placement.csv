@@ -1,0 +1,4 @@
+magic_instance,logical_instance,cell,x_um,y_um
+g0001,AND,AND,22.5,16.5
+g0002,OR,OR,103.5,16.5
+g0003,XOR,XOR,22.5,124.2

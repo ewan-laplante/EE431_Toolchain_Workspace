@@ -1,0 +1,15 @@
+placement: RUNNING
+Checking physical terminal access for AND
+Checking physical terminal access for XOR
+Checking physical terminal access for OR
+placement: PASS
+routing: PASS
+drc: RUNNING
+Running independent full-chip Magic DRC and extraction
+drc: PASS
+extraction: PASS
+connectivity: PASS
+Running independent Netgen LVS against the staged reference
+lvs: PASS
+simulation: RUNNING
+simulation: PASS

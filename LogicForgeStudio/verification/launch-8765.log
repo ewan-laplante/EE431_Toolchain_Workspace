@@ -1,0 +1,5 @@
+LogicForge Studio running at http://127.0.0.1:8765
+Only connections from this computer are accepted. Ctrl+C stops the app.
+127.0.0.1 - - [03/Dec/2026 06:07:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:07:39] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:07:39] "GET /app.js HTTP/1.1" 200 -

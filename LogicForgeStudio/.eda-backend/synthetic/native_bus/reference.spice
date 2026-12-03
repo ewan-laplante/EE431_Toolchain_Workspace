@@ -1,0 +1,16 @@
+* Xschem transistor-level reference
+.subckt native_bus I[1] I[0] O[1] O[0] VCC VSS
+*.ipin I[1],I[0]
+*.opin O[1],O[0]
+*.iopin VCC
+*.iopin VSS
+xg[1] I[1] VSS VSS VCC VCC O[1] sky130_fd_sc_hd__inv_1
+xg[0] I[0] VSS VSS VCC VCC O[0] sky130_fd_sc_hd__inv_1
+.ends
+
+.subckt sky130_fd_sc_hd__inv_1 A VGND VNB VPB VPWR Y
+X0 VGND A Y VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X1 VPWR A Y VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+.ends
+
+.end

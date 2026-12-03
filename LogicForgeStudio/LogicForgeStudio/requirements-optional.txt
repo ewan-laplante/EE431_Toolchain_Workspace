@@ -1,0 +1,3 @@
+# Not required for ordinary conversion or the browser GUI.
+# Install only if you enable the experimental OpenAI-based natural-language feature.
+openai>=2.0.0

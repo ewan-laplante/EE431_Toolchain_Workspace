@@ -1,0 +1,13 @@
+{
+  "project_name": "Demo_Mixed_Technology",
+  "process": {"id": "sky130A", "corner": "tt", "model_mode": "lib"},
+  "reference": {"type": "netlist"},
+  "standard_cell_libraries": ["/replace/with/your/installed/sky130_fd_sc_hd.spice"],
+  "gate_implementations": {
+    "AndGate": {"source": "standard", "cell": "sky130_fd_sc_hd__and2_1", "inputs": ["A", "B"], "output": "X"},
+    "XorGate": {"source": "custom", "cell": "XOR", "pins": {"inputs": ["A", "B"], "output": "Y", "vdd": "VDD", "gnd": "GND"}},
+    "Buffer": {"source": "standard", "cell": "sky130_fd_sc_hd__buf_1", "inputs": ["A"], "output": "X"}
+  },
+  "repeaters": {"enabled": true, "max_fanout": 4},
+  "testbench": {"quick_vectors": 128, "full_max_input_bits": 10, "vdd": 1.8, "period_ns": 100}
+}

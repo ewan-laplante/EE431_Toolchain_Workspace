@@ -1,0 +1,6 @@
+Checking physical terminal access for AND
+Checking physical terminal access for XOR
+Checking physical terminal access for OR
+('placement', 'PASS') {'instances': 22, 'drc': 0}
+32 nets routed
+{'status': 'PASS', 'verdict': 'Circuits match uniquely.', 'report': '/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/router-development-4bit/magic/lvs_report.txt'}

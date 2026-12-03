@@ -1,0 +1,1 @@
+Missing .sch dependency Sklansky_4bit_custom_SKY130.sch in Sklansky_4bit_custom_SKY130.sym. Upload the file and preserve its relative path

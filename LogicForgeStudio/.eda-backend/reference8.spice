@@ -1,0 +1,67 @@
+* CircuitVerse wiring with independent cell definitions
+.subckt circuitverse_gate_connections A4 A5 A6 A7 B4 B5 B6 B7 G3_0 P3_0 G7_0 P7_0 S4 S5 S6 S7 VDD GND
+xAndGate_0 A4 B4 GND GND VDD VDD G4 sky130_fd_sc_hd__and2_1
+xAndGate_1 A5 B5 GND GND VDD VDD G5 sky130_fd_sc_hd__and2_1
+xAndGate_2 A6 B6 GND GND VDD VDD G6 sky130_fd_sc_hd__and2_1
+xAndGate_3 A7 B7 GND GND VDD VDD G7 sky130_fd_sc_hd__and2_1
+xAndGate_4 P5 G4 GND GND VDD VDD n_AND_04 sky130_fd_sc_hd__and2_1
+xAndGate_5 P6 G5_0 GND GND VDD VDD n_AND_05 sky130_fd_sc_hd__and2_1
+xAndGate_6 P7 G6 GND GND VDD VDD n_AND_06 sky130_fd_sc_hd__and2_1
+xAndGate_7 P7 P6 GND GND VDD VDD P7_6 sky130_fd_sc_hd__and2_1
+xAndGate_8 P7_6 G5_4 GND GND VDD VDD n_AND_08 sky130_fd_sc_hd__and2_1
+xAndGate_9 P7_6 P5_4 GND GND VDD VDD P7_4 sky130_fd_sc_hd__and2_1
+xAndGate_10 P5 P4 GND GND VDD VDD P5_4 sky130_fd_sc_hd__and2_1
+xAndGate_11 P4 G3_0 GND GND VDD VDD n_AND_11 sky130_fd_sc_hd__and2_1
+xAndGate_12 G4_0 P5_4 GND GND VDD VDD n_AND_12 sky130_fd_sc_hd__and2_1
+xAndGate_13 P6 G5_4 GND GND VDD VDD n_AND_13 sky130_fd_sc_hd__and2_1
+xAndGate_14 P7_4 G3_0 GND GND VDD VDD n_AND_14 sky130_fd_sc_hd__and2_1
+xAndGate_15 P7_4 P3_0 GND GND VDD VDD P7_0 sky130_fd_sc_hd__and2_1
+xOrGate_0 G5 n_AND_04 GND GND VDD VDD G5_4 sky130_fd_sc_hd__or2_1
+xOrGate_1 G6_4 n_AND_05 GND GND VDD VDD G6_0 sky130_fd_sc_hd__or2_1
+xOrGate_2 G7 n_AND_06 GND GND VDD VDD G7_6 sky130_fd_sc_hd__or2_1
+xOrGate_3 G7_6 n_AND_08 GND GND VDD VDD G7_4 sky130_fd_sc_hd__or2_1
+xOrGate_4 G4 n_AND_11 GND GND VDD VDD G4_0 sky130_fd_sc_hd__or2_1
+xOrGate_5 G5_4 n_AND_12 GND GND VDD VDD G5_0 sky130_fd_sc_hd__or2_1
+xOrGate_6 G6 n_AND_13 GND GND VDD VDD G6_4 sky130_fd_sc_hd__or2_1
+xOrGate_7 G7_4 n_AND_14 GND GND VDD VDD G7_0 sky130_fd_sc_hd__or2_1
+xXorGate_0 A4 B4 GND GND VDD VDD P4 sky130_fd_sc_hd__xor2_1
+xXorGate_1 A5 B5 GND GND VDD VDD P5 sky130_fd_sc_hd__xor2_1
+xXorGate_2 A6 B6 GND GND VDD VDD P6 sky130_fd_sc_hd__xor2_1
+xXorGate_3 A7 B7 GND GND VDD VDD P7 sky130_fd_sc_hd__xor2_1
+xXorGate_4 P5 G4_0 GND GND VDD VDD S5 sky130_fd_sc_hd__xor2_1
+xXorGate_5 P6 G5_0 GND GND VDD VDD S6 sky130_fd_sc_hd__xor2_1
+xXorGate_6 P7 G6_0 GND GND VDD VDD S7 sky130_fd_sc_hd__xor2_1
+xXorGate_7 P4 G3_0 GND GND VDD VDD S4 sky130_fd_sc_hd__xor2_1
+.ends
+.subckt sky130_fd_sc_hd__and2_1 A B VGND VNB VPB VPWR X
+X0 VGND a_59_75# X VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X1 VPWR A a_59_75# VPB sky130_fd_pr__pfet_01v8_hvt w=420000u l=150000u
+X2 a_59_75# A a_145_75# VNB sky130_fd_pr__nfet_01v8 w=420000u l=150000u
+X3 a_59_75# B VPWR VPB sky130_fd_pr__pfet_01v8_hvt w=420000u l=150000u
+X4 a_145_75# B VGND VNB sky130_fd_pr__nfet_01v8 w=420000u l=150000u
+X5 VPWR a_59_75# X VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+.ends
+
+.subckt sky130_fd_sc_hd__or2_1 A B VGND VNB VPB VPWR X
+X0 a_150_297# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt w=420000u l=150000u
+X1 VGND a_68_297# X VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X2 VGND B a_68_297# VNB sky130_fd_pr__nfet_01v8 w=420000u l=150000u
+X3 a_68_297# A VGND VNB sky130_fd_pr__nfet_01v8 w=420000u l=150000u
+X4 a_68_297# B a_150_297# VPB sky130_fd_pr__pfet_01v8_hvt w=420000u l=150000u
+X5 VPWR a_68_297# X VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+.ends
+
+.subckt sky130_fd_sc_hd__xor2_1 A B VGND VNB VPB VPWR X
+X0 a_35_297# A VGND VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X1 VGND B a_35_297# VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X2 X a_35_297# VGND VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X3 a_285_297# B VPWR VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X4 VPWR A a_285_297# VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X5 a_35_297# B a_117_297# VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X6 a_117_297# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X7 a_285_47# B X VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X8 a_285_297# a_35_297# X VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X9 VGND A a_285_47# VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+.ends
+
+.end

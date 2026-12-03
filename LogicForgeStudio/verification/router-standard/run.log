@@ -1,0 +1,11 @@
+Checking physical terminal access for sky130_fd_sc_hd__and2_1
+Traceback (most recent call last):
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/router-standard/test_standard.py", line 18, in <module>
+    route=place_route(root,graph,settings,magic_runner(pdk,env),extracted_connectivity, lambda *a, **k: print(a,k))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/physical_router.py", line 221, in place_route
+    tiles[key] = _probe(root, cell, masters[cell], pins, compact, run_magic, check_ext)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/LogicForgeStudio/logicforge/physical_router.py", line 189, in _probe
+    raise CircuitError(f'{name} terminal access failed Magic DRC or extraction. See {probe_root}. {last_error}')
+logicforge.circuit.CircuitError: sky130_fd_sc_hd__and2_1 terminal access failed Magic DRC or extraction. See /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/router-standard/magic/checkpoints/access/sky130_fd_sc_hd__and2_1. Magic full-chip DRC found 2 violations. See /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/router-standard/magic/checkpoints/access/sky130_fd_sc_hd__and2_1/trial_23.log.

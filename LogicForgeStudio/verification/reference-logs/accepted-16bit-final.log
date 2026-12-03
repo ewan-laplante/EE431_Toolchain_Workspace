@@ -1,0 +1,4 @@
+16-bit application Xschem connectivity: 645 exact pin bindings
+16-bit independent verification: {'drc': 0, 'extraction': True, 'lvs_unique': True, 'ports_match': True, 'layout_sha256': 'fb3700b46fd0df8bc033a0fc06283071aeb80b16d7856ff5a541e5b3ca96bf6e'}
+16-bit independent extracted connectivity: {'status': 'PASS', 'nets': 163, 'signal_and_supply_terminals': 696, 'power_and_ground_terminals': {'power': 129, 'ground': 129}, 'external_ports': 51}
+16-bit application simulation: 160 verified vectors

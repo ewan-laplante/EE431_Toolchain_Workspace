@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "testbench": "simulation/quick.spice",
+  "expected": "simulation/expected.csv",
+  "oracle": "normalized_gate_connectivity",
+  "vector_count": 32,
+  "inputs": [
+    "A0",
+    "B0",
+    "A1",
+    "B1",
+    "A2",
+    "B2",
+    "A3",
+    "B3",
+    "A4",
+    "B4",
+    "A5",
+    "B5",
+    "A6",
+    "B6",
+    "A7",
+    "B7"
+  ],
+  "outputs": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "G7_0",
+    "P7_0"
+  ],
+  "output_nodes": [
+    "lf_port_16",
+    "lf_port_17",
+    "lf_port_18",
+    "lf_port_19",
+    "lf_port_20",
+    "lf_port_21",
+    "lf_port_22",
+    "lf_port_23",
+    "lf_port_24",
+    "lf_port_25"
+  ],
+  "settings": {
+    "period_ns": 100.0,
+    "sample_fraction": 0.75,
+    "vdd": 1.8,
+    "temperature_c": 27.0,
+    "corner": "tt"
+  },
+  "failures": [],
+  "minimum_threshold_margin_volts": 0.8764290533,
+  "waveform": "simulation/transient.dat",
+  "log": "simulation/ngspice.log"
+}

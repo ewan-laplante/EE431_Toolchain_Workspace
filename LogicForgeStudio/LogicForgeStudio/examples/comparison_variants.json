@@ -1,0 +1,5 @@
+[
+  {"name":"No repeaters","overrides":{"repeaters":{"enabled":false}}},
+  {"name":"Fanout buffering","overrides":{"repeaters":{"enabled":true,"strategy":"fanout","max_fanout":4}}},
+  {"name":"Timing-guided buffering","overrides":{"repeaters":{"enabled":true,"strategy":"timing","max_fanout":4,"input_slew_ns":0.05,"wire_cap_pf":0.02}}}
+]

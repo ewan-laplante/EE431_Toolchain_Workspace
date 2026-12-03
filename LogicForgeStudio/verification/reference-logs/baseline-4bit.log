@@ -1,0 +1,14 @@
+Sklansky_4bit_custom_SKY130: 22 gates, 16 ports, 16 internal nets
+Traceback (most recent call last):
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 372, in <module>
+    main()
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 358, in main
+    print(f"Simulation: {quick_simulation(args.bits, top, reference, run)}", flush=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 264, in quick_simulation
+    require(columns == [f"v({p.casefold()})" for p in outputs], f"Unexpected waveform columns {columns}")
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 45, in require
+    raise RuntimeError(reason)
+RuntimeError: Unexpected waveform columns ['v(S0)', 'v(S1)', 'v(S2)', 'v(S3)', 'v(G3_0)', 'v(P3_0)']
+Rechecked waveform: {'passed': True, 'vectors': 256, 'outputs': ['S0', 'S1', 'S2', 'S3', 'G3_0', 'P3_0'], 'period_ns': 50, 'voltage_threshold': 0.9, 'minimum_threshold_margin_volts': 0.895677, 'failures': []}
+Imported baseline: {'drc': 0, 'extraction': True, 'lvs_unique': False, 'ports_match': False, 'layout_sha256': 'f967e4bb5055d7ca7ccd98a43e389359b115eb14cb7d25fc8dea66e73764bf68'}

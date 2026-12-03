@@ -1,0 +1,16 @@
+magic
+tech sky130A
+timestamp 1796277861
+use AND  g0001
+timestamp 1792615410
+transform 1 0 2250 0 1 1650
+box -1750 0 1450 1950
+use OR  g0002
+timestamp 1796171931
+transform 1 0 10350 0 1 1650
+box -50 -408 4100 2811
+use XOR  g0003
+timestamp 1796164100
+transform 1 0 2250 0 1 12420
+box -1250 -1150 5350 3000
+<< end >>

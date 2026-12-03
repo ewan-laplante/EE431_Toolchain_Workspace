@@ -1,0 +1,110 @@
+* CircuitVerse wiring with independent cell definitions
+.subckt circuitverse_gate_connections A10 A11 A12 A13 A14 A15 A8 A9 B10 B11 B12 B13 B14 B15 B8 B9 G7_0 Cout S10 S11 S12 S13 S14 S15 S8 S9 VDD GND
+xAndGate_0 A8 B8 GND GND VDD VDD G8 sky130_fd_sc_hd__and2_1
+xAndGate_1 A9 B9 GND GND VDD VDD G9 sky130_fd_sc_hd__and2_1
+xAndGate_2 A10 B10 GND GND VDD VDD G10 sky130_fd_sc_hd__and2_1
+xAndGate_3 A11 B11 GND GND VDD VDD G11 sky130_fd_sc_hd__and2_1
+xAndGate_4 A12 B12 GND GND VDD VDD G12 sky130_fd_sc_hd__and2_1
+xAndGate_5 A13 B13 GND GND VDD VDD G13 sky130_fd_sc_hd__and2_1
+xAndGate_6 A14 B14 GND GND VDD VDD G14 sky130_fd_sc_hd__and2_1
+xAndGate_7 A15 B15 GND GND VDD VDD G15 sky130_fd_sc_hd__and2_1
+xXorGate_8 A8 B8 GND GND VDD VDD P8 sky130_fd_sc_hd__xor2_1
+xXorGate_9 A9 B9 GND GND VDD VDD P9 sky130_fd_sc_hd__xor2_1
+xXorGate_10 A10 B10 GND GND VDD VDD P10 sky130_fd_sc_hd__xor2_1
+xXorGate_11 A11 B11 GND GND VDD VDD P11 sky130_fd_sc_hd__xor2_1
+xXorGate_12 A12 B12 GND GND VDD VDD P12 sky130_fd_sc_hd__xor2_1
+xXorGate_13 A13 B13 GND GND VDD VDD P13 sky130_fd_sc_hd__xor2_1
+xXorGate_14 A14 B14 GND GND VDD VDD P14 sky130_fd_sc_hd__xor2_1
+xXorGate_15 A15 B15 GND GND VDD VDD P15 sky130_fd_sc_hd__xor2_1
+xAndGate_16 P9 G8 GND GND VDD VDD P9_G8 sky130_fd_sc_hd__and2_1
+xAndGate_17 P11 G10 GND GND VDD VDD P11_G10 sky130_fd_sc_hd__and2_1
+xAndGate_18 P11 P10 GND GND VDD VDD P11_10 sky130_fd_sc_hd__and2_1
+xAndGate_19 P9 P8 GND GND VDD VDD P9_8 sky130_fd_sc_hd__and2_1
+xAndGate_20 P13 G12 GND GND VDD VDD P13_G12 sky130_fd_sc_hd__and2_1
+xAndGate_21 P15 G14 GND GND VDD VDD P15_G14 sky130_fd_sc_hd__and2_1
+xAndGate_22 P15 P14 GND GND VDD VDD P15_14 sky130_fd_sc_hd__and2_1
+xAndGate_23 P13 P12 GND GND VDD VDD P13_12 sky130_fd_sc_hd__and2_1
+xAndGate_24 P8 G7_0 GND GND VDD VDD P8_G7_0 sky130_fd_sc_hd__and2_1
+xXorGate_25 P8 G7_0 GND GND VDD VDD S8 sky130_fd_sc_hd__xor2_1
+xAndGate_26 P11_10 P9_8 GND GND VDD VDD P11_8 sky130_fd_sc_hd__and2_1
+xAndGate_27 P15_14 P13_12 GND GND VDD VDD P15_12 sky130_fd_sc_hd__and2_1
+xAndGate_28 P9_8 G7_0 GND GND VDD VDD P9_G7_0 sky130_fd_sc_hd__and2_1
+xAndGate_29 P10 P9_8 GND GND VDD VDD P10_8 sky130_fd_sc_hd__and2_1
+xOrGate_30 G9 P9_G8 GND GND VDD VDD G9_8 sky130_fd_sc_hd__or2_1
+xOrGate_31 G11 P11_G10 GND GND VDD VDD G11_10 sky130_fd_sc_hd__or2_1
+xOrGate_32 G13 P13_G12 GND GND VDD VDD G13_12 sky130_fd_sc_hd__or2_1
+xOrGate_33 G15 P15_G14 GND GND VDD VDD G15_14 sky130_fd_sc_hd__or2_1
+xOrGate_34 G8 P8_G7_0 GND GND VDD VDD G8_0 sky130_fd_sc_hd__or2_1
+xAndGate_35 P10 G9_8 GND GND VDD VDD P10_G9_8 sky130_fd_sc_hd__and2_1
+xAndGate_36 P11_10 G9_8 GND GND VDD VDD P11_10_G9_8 sky130_fd_sc_hd__and2_1
+xAndGate_37 P15_14 G13_12 GND GND VDD VDD P15_14_G13_12 sky130_fd_sc_hd__and2_1
+xAndGate_38 P14 G13_12 GND GND VDD VDD P14_G13_12 sky130_fd_sc_hd__and2_1
+xAndGate_39 P15_12 P11_8 GND GND VDD VDD P15_8 sky130_fd_sc_hd__and2_1
+xAndGate_40 P10_8 G7_0 GND GND VDD VDD P10_8_G7_0 sky130_fd_sc_hd__and2_1
+xAndGate_41 P11_8 G7_0 GND GND VDD VDD P11_8_G7_0 sky130_fd_sc_hd__and2_1
+xAndGate_42 P12 P11_8 GND GND VDD VDD P12_8 sky130_fd_sc_hd__and2_1
+xOrGate_43 G9_8 P9_G7_0 GND GND VDD VDD G9_0 sky130_fd_sc_hd__or2_1
+xXorGate_44 P9 G8_0 GND GND VDD VDD S9 sky130_fd_sc_hd__xor2_1
+xAndGate_45 P12_8 G7_0 GND GND VDD VDD P12_8_G7_0 sky130_fd_sc_hd__and2_1
+xAndGate_46 P13 P12_8 GND GND VDD VDD P13_8 sky130_fd_sc_hd__and2_1
+xAndGate_47 P15_8 G7_0 GND GND VDD VDD P15_8_G7_0 sky130_fd_sc_hd__and2_1
+xOrGate_48 G10 P10_G9_8 GND GND VDD VDD G10_8 sky130_fd_sc_hd__or2_1
+xOrGate_49 G11_10 P11_10_G9_8 GND GND VDD VDD G11_8 sky130_fd_sc_hd__or2_1
+xOrGate_50 G15_14 P15_14_G13_12 GND GND VDD VDD G15_12 sky130_fd_sc_hd__or2_1
+xOrGate_51 G14 P14_G13_12 GND GND VDD VDD G14_12 sky130_fd_sc_hd__or2_1
+xXorGate_52 P10 G9_0 GND GND VDD VDD S10 sky130_fd_sc_hd__xor2_1
+xAndGate_53 P12 G11_8 GND GND VDD VDD P12_G11_8 sky130_fd_sc_hd__and2_1
+xAndGate_54 P15_12 G11_8 GND GND VDD VDD P15_12_G11_8 sky130_fd_sc_hd__and2_1
+xAndGate_55 P13_8 G7_0 GND GND VDD VDD P13_8_G7_0 sky130_fd_sc_hd__and2_1
+xAndGate_56 P14 P13_8 GND GND VDD VDD P14_8 sky130_fd_sc_hd__and2_1
+xOrGate_57 G10_8 P10_8_G7_0 GND GND VDD VDD G10_0 sky130_fd_sc_hd__or2_1
+xOrGate_58 G11_8 P11_8_G7_0 GND GND VDD VDD G11_0 sky130_fd_sc_hd__or2_1
+xAndGate_59 P14_8 G7_0 GND GND VDD VDD P14_8_G7_0 sky130_fd_sc_hd__and2_1
+xOrGate_60 G12 P12_G11_8 GND GND VDD VDD G12_8 sky130_fd_sc_hd__or2_1
+xOrGate_61 G15_12 P15_12_G11_8 GND GND VDD VDD G15_8 sky130_fd_sc_hd__or2_1
+xXorGate_62 P11 G10_0 GND GND VDD VDD S11 sky130_fd_sc_hd__xor2_1
+xXorGate_63 P12 G11_0 GND GND VDD VDD S12 sky130_fd_sc_hd__xor2_1
+xAndGate_64 G12_8 P13_12 GND GND VDD VDD G12_8_P13_12 sky130_fd_sc_hd__and2_1
+xOrGate_65 G12_8 P12_8_G7_0 GND GND VDD VDD G12_0 sky130_fd_sc_hd__or2_1
+xOrGate_66 G15_8 P15_8_G7_0 GND GND VDD VDD Cout sky130_fd_sc_hd__or2_1
+xOrGate_67 G13_12 G12_8_P13_12 GND GND VDD VDD G13_8 sky130_fd_sc_hd__or2_1
+xXorGate_68 P13 G12_0 GND GND VDD VDD S13 sky130_fd_sc_hd__xor2_1
+xAndGate_69 P14 G13_8 GND GND VDD VDD P14_G13_8 sky130_fd_sc_hd__and2_1
+xOrGate_70 G13_8 P13_8_G7_0 GND GND VDD VDD G13_0 sky130_fd_sc_hd__or2_1
+xOrGate_71 G14_12 P14_G13_8 GND GND VDD VDD G14_8 sky130_fd_sc_hd__or2_1
+xXorGate_72 P14 G13_0 GND GND VDD VDD S14 sky130_fd_sc_hd__xor2_1
+xOrGate_73 G14_8 P14_8_G7_0 GND GND VDD VDD G14_0 sky130_fd_sc_hd__or2_1
+xXorGate_74 P15 G14_0 GND GND VDD VDD S15 sky130_fd_sc_hd__xor2_1
+.ends
+.subckt sky130_fd_sc_hd__and2_1 A B VGND VNB VPB VPWR X
+X0 VGND a_59_75# X VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X1 VPWR A a_59_75# VPB sky130_fd_pr__pfet_01v8_hvt w=420000u l=150000u
+X2 a_59_75# A a_145_75# VNB sky130_fd_pr__nfet_01v8 w=420000u l=150000u
+X3 a_59_75# B VPWR VPB sky130_fd_pr__pfet_01v8_hvt w=420000u l=150000u
+X4 a_145_75# B VGND VNB sky130_fd_pr__nfet_01v8 w=420000u l=150000u
+X5 VPWR a_59_75# X VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+.ends
+
+.subckt sky130_fd_sc_hd__or2_1 A B VGND VNB VPB VPWR X
+X0 a_150_297# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt w=420000u l=150000u
+X1 VGND a_68_297# X VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X2 VGND B a_68_297# VNB sky130_fd_pr__nfet_01v8 w=420000u l=150000u
+X3 a_68_297# A VGND VNB sky130_fd_pr__nfet_01v8 w=420000u l=150000u
+X4 a_68_297# B a_150_297# VPB sky130_fd_pr__pfet_01v8_hvt w=420000u l=150000u
+X5 VPWR a_68_297# X VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+.ends
+
+.subckt sky130_fd_sc_hd__xor2_1 A B VGND VNB VPB VPWR X
+X0 a_35_297# A VGND VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X1 VGND B a_35_297# VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X2 X a_35_297# VGND VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X3 a_285_297# B VPWR VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X4 VPWR A a_285_297# VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X5 a_35_297# B a_117_297# VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X6 a_117_297# A VPWR VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X7 a_285_47# B X VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+X8 a_285_297# a_35_297# X VPB sky130_fd_pr__pfet_01v8_hvt w=1e+06u l=150000u
+X9 VGND A a_285_47# VNB sky130_fd_pr__nfet_01v8 w=650000u l=150000u
+.ends
+
+.end

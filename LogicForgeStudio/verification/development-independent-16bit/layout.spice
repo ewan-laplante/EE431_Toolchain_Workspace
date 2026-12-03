@@ -1,0 +1,172 @@
+* NGSPICE file created from logicforge_layout.ext - technology: sky130A
+
+.subckt inverter A Y VDD GND
+X0 Y A GND GND sky130_fd_pr__nfet_01v8 ad=4 pd=10 as=3 ps=8 w=1 l=0.5
+X1 Y A VDD VDD sky130_fd_pr__pfet_01v8 ad=5 pd=9 as=5 ps=9 w=2 l=0.5
+.ends
+
+.subckt NOR A B Y VDD GND
+X0 a_200_400# A VDD VDD sky130_fd_pr__pfet_01v8 ad=8 pd=8 as=14 ps=15 w=4 l=0.5
+X1 Y B a_200_400# VDD sky130_fd_pr__pfet_01v8 ad=16 pd=16 as=8 ps=8 w=4 l=0.5
+X2 GND B Y GND sky130_fd_pr__nfet_01v8 ad=4 pd=10 as=2 ps=5 w=1 l=0.5
+X3 Y A GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=5 as=4 ps=10 w=1 l=0.5
+.ends
+
+.subckt OR VDD Y B A GND
+Xinverter_0 NOR_0/Y Y VDD GND inverter
+XNOR_0 A B NOR_0/Y VDD GND NOR
+.ends
+
+.subckt NAND A B Y VDD GND
+X0 VDD A Y VDD sky130_fd_pr__pfet_01v8 ad=6 pd=10 as=2 ps=4 w=2 l=0.5
+X1 GND A a_n200_n1400# GND sky130_fd_pr__nfet_01v8 ad=6 pd=10 as=2 ps=4 w=2 l=0.5
+X2 Y B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=4 as=4 ps=8 w=2 l=0.5
+X3 a_n200_n1400# B Y GND sky130_fd_pr__nfet_01v8 ad=2 pd=4 as=4 ps=8 w=2 l=0.5
+.ends
+
+.subckt AND VDD Y GND B A
+Xinverter_0 NAND_0/Y Y VDD GND inverter
+XNAND_0 A B NAND_0/Y VDD GND NAND
+.ends
+
+.subckt XOR VDD GND Y B A
+XNAND_0 A B NAND_2/A VDD GND NAND
+XNAND_1 A NAND_2/A NAND_3/A VDD GND NAND
+XNAND_2 NAND_2/A B NAND_3/B VDD GND NAND
+XNAND_3 NAND_3/A NAND_3/B Y VDD GND NAND
+.ends
+
+.subckt logicforge_layout A0 B0 A1 B1 A2 B2 A3 B3 A4 B4 A5 B5 A6 B6 A7 B7 A8 B8 A9
++ B9 A10 B10 A11 B11 A12 B12 A13 B13 A14 B14 A15 B15 S0 S1 S2 S3 S4 S5 S6 S7 S8 S9
++ S10 S11 S12 S13 S14 S15 Cout VDD GND
+Xg0121 VDD Cout lf_net_00143 lf_net_00156 GND OR
+Xg0110 VDD lf_net_00150 GND lf_net_00096 lf_net_00142 AND
+Xg0122 VDD lf_net_00159 lf_net_00157 lf_net_00129 GND OR
+Xg0111 VDD lf_net_00151 GND lf_net_00142 lf_net_00112 AND
+Xg0100 VDD lf_net_00141 GND lf_net_00096 lf_net_00139 AND
+Xg0123 VDD GND S13 lf_net_00158 lf_net_00111 XOR
+Xg0112 VDD lf_net_00152 lf_net_00137 lf_net_00144 GND OR
+Xg0101 VDD lf_net_00142 GND lf_net_00139 lf_net_00111 AND
+Xg0124 VDD lf_net_00160 GND lf_net_00159 lf_net_00112 AND
+Xg0113 VDD lf_net_00153 lf_net_00138 lf_net_00145 GND OR
+Xg0102 VDD lf_net_00143 GND lf_net_00096 lf_net_00136 AND
+Xg0125 VDD lf_net_00161 lf_net_00150 lf_net_00159 GND OR
+Xg0114 VDD lf_net_00154 GND lf_net_00096 lf_net_00151 AND
+Xg0103 VDD lf_net_00144 lf_net_00132 lf_net_00100 GND OR
+Xg0126 VDD lf_net_00162 lf_net_00160 lf_net_00147 GND OR
+Xg0115 VDD lf_net_00155 lf_net_00148 lf_net_00102 GND OR
+Xg0104 VDD lf_net_00145 lf_net_00133 lf_net_00128 GND OR
+Xg0127 VDD GND S14 lf_net_00161 lf_net_00112 XOR
+Xg0116 VDD lf_net_00156 lf_net_00149 lf_net_00146 GND OR
+Xg0105 VDD lf_net_00146 lf_net_00134 lf_net_00130 GND OR
+Xg0128 VDD lf_net_00163 lf_net_00154 lf_net_00162 GND OR
+Xg0117 VDD GND S11 lf_net_00152 lf_net_00109 XOR
+Xg0106 VDD lf_net_00147 lf_net_00135 lf_net_00104 GND OR
+Xg0129 VDD GND S15 lf_net_00163 lf_net_00113 XOR
+Xg0118 VDD GND S12 lf_net_00153 lf_net_00110 XOR
+Xg0107 VDD GND S10 lf_net_00140 lf_net_00108 XOR
+Xg0119 VDD lf_net_00157 GND lf_net_00121 lf_net_00155 AND
+Xg0108 VDD lf_net_00148 GND lf_net_00145 lf_net_00110 AND
+Xg0109 VDD lf_net_00149 GND lf_net_00145 lf_net_00124 AND
+Xg0090 VDD lf_net_00132 GND lf_net_00127 lf_net_00108 AND
+Xg0080 VDD GND S8 lf_net_00096 lf_net_00106 XOR
+Xg0091 VDD lf_net_00133 GND lf_net_00127 lf_net_00116 AND
+Xg0070 VDD GND lf_net_00113 B15 A15 XOR
+Xg0081 VDD lf_net_00123 GND lf_net_00117 lf_net_00116 AND
+Xg0092 VDD lf_net_00134 GND lf_net_00129 lf_net_00120 AND
+Xg0060 VDD lf_net_00103 GND B13 A13 AND
+Xg0071 VDD lf_net_00114 GND lf_net_00098 lf_net_00107 AND
+Xg0082 VDD lf_net_00124 GND lf_net_00121 lf_net_00120 AND
+Xg0093 VDD lf_net_00135 GND lf_net_00129 lf_net_00112 AND
+Xg0050 VDD lf_net_00095 GND lf_net_00093 lf_net_00076 AND
+Xg0061 VDD lf_net_00104 GND B14 A14 AND
+Xg0072 VDD lf_net_00115 GND lf_net_00100 lf_net_00109 AND
+Xg0083 VDD lf_net_00125 GND lf_net_00096 lf_net_00117 AND
+Xg0094 VDD lf_net_00136 GND lf_net_00123 lf_net_00124 AND
+Xg0040 VDD lf_net_00086 lf_net_00082 lf_net_00070 GND OR
+Xg0051 VDD lf_net_00096 lf_net_00090 lf_net_00092 GND OR
+Xg0062 VDD lf_net_00105 GND B15 A15 AND
+Xg0073 VDD lf_net_00116 GND lf_net_00108 lf_net_00109 AND
+Xg0084 VDD lf_net_00126 GND lf_net_00117 lf_net_00108 AND
+Xg0095 VDD lf_net_00137 GND lf_net_00096 lf_net_00126 AND
+Xg0030 VDD GND lf_net_00077 B7 A7 XOR
+Xg0041 VDD lf_net_00087 GND lf_net_00084 lf_net_00080 AND
+Xg0052 VDD GND S6 lf_net_00093 lf_net_00076 XOR
+Xg0063 VDD GND lf_net_00106 B8 A8 XOR
+Xg0074 VDD lf_net_00117 GND lf_net_00106 lf_net_00107 AND
+Xg0085 VDD lf_net_00127 lf_net_00114 lf_net_00099 GND OR
+Xg0096 VDD lf_net_00138 GND lf_net_00096 lf_net_00123 AND
+Xg0097 VDD lf_net_00139 GND lf_net_00123 lf_net_00110 AND
+Xg0020 VDD lf_net_00068 lf_net_00066 lf_net_00055 GND OR
+Xg0031 VDD lf_net_00078 GND lf_net_00070 lf_net_00075 AND
+Xg0042 VDD lf_net_00088 GND lf_net_00081 lf_net_00086 AND
+Xg0053 VDD lf_net_00097 lf_net_00095 lf_net_00094 GND OR
+Xg0064 VDD GND lf_net_00107 B9 A9 XOR
+Xg0075 VDD lf_net_00118 GND lf_net_00102 lf_net_00111 AND
+Xg0086 VDD lf_net_00128 lf_net_00115 lf_net_00101 GND OR
+Xg0098 VDD lf_net_00140 lf_net_00125 lf_net_00127 GND OR
+Xg0010 VDD GND S1 lf_net_00052 lf_net_00054 XOR
+Xg0021 VDD lf_net_00069 lf_net_00067 lf_net_00064 GND OR
+Xg0032 VDD lf_net_00079 GND lf_net_00072 lf_net_00077 AND
+Xg0043 VDD lf_net_00089 GND lf_net_00084 lf_net_00076 AND
+Xg0054 VDD GND S7 lf_net_00097 lf_net_00077 XOR
+Xg0065 VDD GND lf_net_00108 B10 A10 XOR
+Xg0076 VDD lf_net_00119 GND lf_net_00104 lf_net_00113 AND
+Xg0087 VDD lf_net_00129 lf_net_00118 lf_net_00103 GND OR
+Xg0099 VDD GND S9 lf_net_00131 lf_net_00107 XOR
+Xg0011 VDD lf_net_00060 GND S0 lf_net_00054 AND
+Xg0022 VDD GND S3 lf_net_00068 lf_net_00058 XOR
+Xg0033 VDD lf_net_00080 GND lf_net_00076 lf_net_00077 AND
+Xg0044 VDD lf_net_00090 GND lf_net_00069 lf_net_00083 AND
+Xg0055 VDD lf_net_00098 GND B8 A8 AND
+Xg0066 VDD GND lf_net_00109 B11 A11 XOR
+Xg0077 VDD lf_net_00120 GND lf_net_00112 lf_net_00113 AND
+Xg0088 VDD lf_net_00130 lf_net_00119 lf_net_00105 GND OR
+Xg0001 VDD lf_net_00052 GND B0 A0 AND
+Xg0012 VDD lf_net_00061 GND lf_net_00055 lf_net_00058 AND
+Xg0023 VDD lf_net_00070 GND B4 A4 AND
+Xg0034 VDD lf_net_00081 GND lf_net_00074 lf_net_00075 AND
+Xg0045 VDD lf_net_00091 GND lf_net_00065 lf_net_00083 AND
+Xg0056 VDD lf_net_00099 GND B9 A9 AND
+Xg0067 VDD GND lf_net_00110 B12 A12 XOR
+Xg0078 VDD lf_net_00121 GND lf_net_00110 lf_net_00111 AND
+Xg0089 VDD lf_net_00131 lf_net_00122 lf_net_00098 GND OR
+Xg0002 VDD GND S0 B0 A0 XOR
+Xg0013 VDD lf_net_00062 GND lf_net_00056 lf_net_00058 AND
+Xg0024 VDD lf_net_00071 GND B5 A5 AND
+Xg0035 VDD lf_net_00082 GND lf_net_00069 lf_net_00074 AND
+Xg0046 VDD GND S5 lf_net_00086 lf_net_00075 XOR
+Xg0057 VDD lf_net_00100 GND B10 A10 AND
+Xg0068 VDD GND lf_net_00111 B13 A13 XOR
+Xg0079 VDD lf_net_00122 GND lf_net_00096 lf_net_00106 AND
+Xg0003 VDD lf_net_00053 GND B1 A1 AND
+Xg0014 VDD lf_net_00063 lf_net_00059 lf_net_00053 GND OR
+Xg0025 VDD lf_net_00072 GND B6 A6 AND
+Xg0036 VDD GND S4 lf_net_00069 lf_net_00074 XOR
+Xg0047 VDD lf_net_00092 lf_net_00087 lf_net_00085 GND OR
+Xg0058 VDD lf_net_00101 GND B11 A11 AND
+Xg0069 VDD GND lf_net_00112 B14 A14 XOR
+Xg0004 VDD GND lf_net_00054 B1 A1 XOR
+Xg0015 VDD lf_net_00064 lf_net_00061 lf_net_00057 GND OR
+Xg0026 VDD lf_net_00073 GND B7 A7 AND
+Xg0037 VDD lf_net_00083 GND lf_net_00081 lf_net_00080 AND
+Xg0048 VDD lf_net_00093 lf_net_00088 lf_net_00084 GND OR
+Xg0059 VDD lf_net_00102 GND B12 A12 AND
+Xg0005 VDD lf_net_00055 GND B2 A2 AND
+Xg0016 VDD lf_net_00065 GND lf_net_00060 lf_net_00062 AND
+Xg0027 VDD GND lf_net_00074 B4 A4 XOR
+Xg0038 VDD lf_net_00084 lf_net_00078 lf_net_00071 GND OR
+Xg0049 VDD lf_net_00094 lf_net_00089 lf_net_00072 GND OR
+Xg0006 VDD GND lf_net_00056 B2 A2 XOR
+Xg0017 VDD lf_net_00066 GND lf_net_00063 lf_net_00056 AND
+Xg0028 VDD GND lf_net_00075 B5 A5 XOR
+Xg0039 VDD lf_net_00085 lf_net_00079 lf_net_00073 GND OR
+Xg0007 VDD lf_net_00057 GND B3 A3 AND
+Xg0018 VDD GND S2 lf_net_00063 lf_net_00056 XOR
+Xg0029 VDD GND lf_net_00076 B6 A6 XOR
+Xg0008 VDD GND lf_net_00058 B3 A3 XOR
+Xg0019 VDD lf_net_00067 GND lf_net_00063 lf_net_00062 AND
+Xg0009 VDD lf_net_00059 GND lf_net_00052 lf_net_00054 AND
+Xg0120 VDD lf_net_00158 lf_net_00141 lf_net_00155 GND OR
+.ends
+

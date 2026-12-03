@@ -1,0 +1,248 @@
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/Sklansky_8bit_custom_SKY130.sch
+**.subckt Sklansky_8bit_custom_SKY130 A0 B0 A1 B1 A2 B2 A3 B3 A4 B4 A5 B5 A6 B6 A7 B7 S0 S1 S2 S3 S4
+*+ S5 S6 S7 G7_0 P7_0 VDD GND
+*.ipin A0
+*.ipin B0
+*.ipin A1
+*.ipin B1
+*.ipin A2
+*.ipin B2
+*.ipin A3
+*.ipin B3
+*.ipin A4
+*.ipin B4
+*.ipin A5
+*.ipin B5
+*.ipin A6
+*.ipin B6
+*.ipin A7
+*.ipin B7
+*.opin S0
+*.opin S1
+*.opin S2
+*.opin S3
+*.opin S4
+*.opin S5
+*.opin S6
+*.opin S7
+*.opin G7_0
+*.opin P7_0
+*.iopin VDD
+*.iopin GND
+xLOW A0 B0 A1 B1 A2 B2 A3 B3 S0 S1 S2 S3 G3_0 P3_0 VDD GND Sklansky_4bit_custom_SKY130
+xUPPER A4 B4 A5 B5 A6 B6 A7 B7 G3_0 P3_0 S4 S5 S6 S7 G7_0 P7_0 VDD GND
++ Sklansky_8bit_extension_custom_SKY130
+**.ends
+
+* expanding   symbol:  Sklansky_4bit_custom_SKY130.sym # of pins=16
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/Sklansky_4bit_custom_SKY130.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/Sklansky_4bit_custom_SKY130.sch
+.subckt Sklansky_4bit_custom_SKY130 A0 B0 A1 B1 A2 B2 A3 B3 S0 S1 S2 S3 G3_0 P3_0 VDD GND
+*.ipin A0
+*.ipin B0
+*.ipin A1
+*.ipin B1
+*.ipin A2
+*.ipin B2
+*.ipin A3
+*.ipin B3
+*.opin S0
+*.opin S1
+*.opin S2
+*.opin S3
+*.opin G3_0
+*.opin P3_0
+*.iopin VDD
+*.iopin GND
+x1 A0 B0 VDD G0 GND AND
+x2 VDD A0 B0 S0 GND XOR
+x3 A1 B1 VDD G1 GND AND
+x4 VDD A1 B1 P1 GND XOR
+x5 A2 B2 VDD G2 GND AND
+x6 VDD A2 B2 P2 GND XOR
+x7 A3 B3 VDD G3 GND AND
+x8 VDD A3 B3 P3 GND XOR
+x9 P1 G0 VDD P1_and_G0 GND AND
+x10 VDD P1 G0 S1 GND XOR
+x11 P1 S0 VDD P1_0 GND AND
+x12 P3 G2 VDD P3_and_G2 GND AND
+x13 P3 P2 VDD P3_2 GND AND
+x14 G1 P1_and_G0 G1_0 GND VDD OR
+x15 G3 P3_and_G2 G3_2 GND VDD OR
+x16 P3_2 P1_0 VDD P3_0 GND AND
+x17 P2 G1_0 VDD P2_and_G1_0 GND AND
+x18 VDD P2 G1_0 S2 GND XOR
+x19 P3_2 G1_0 VDD P3_2_and_G1_0 GND AND
+x20 G2 P2_and_G1_0 G2_0 GND VDD OR
+x21 G3_2 P3_2_and_G1_0 G3_0 GND VDD OR
+x22 VDD P3 G2_0 S3 GND XOR
+.ends
+
+
+* expanding   symbol:  Sklansky_8bit_extension_custom_SKY130.sym # of pins=18
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/Sklansky_8bit_extension_custom_SKY130.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/Sklansky_8bit_extension_custom_SKY130.sch
+.subckt Sklansky_8bit_extension_custom_SKY130 A4 B4 A5 B5 A6 B6 A7 B7 G3_0 P3_0 S4 S5 S6 S7 G7_0
++ P7_0 VDD GND
+*.ipin A4
+*.ipin B4
+*.ipin A5
+*.ipin B5
+*.ipin A6
+*.ipin B6
+*.ipin A7
+*.ipin B7
+*.ipin G3_0
+*.ipin P3_0
+*.opin S4
+*.opin S5
+*.opin S6
+*.opin S7
+*.opin G7_0
+*.opin P7_0
+*.iopin VDD
+*.iopin GND
+xe01 A4 B4 VDD G4 GND AND
+xe02 A5 B5 VDD G5 GND AND
+xe03 A6 B6 VDD G6 GND AND
+xe04 A7 B7 VDD G7 GND AND
+xe05 VDD A4 B4 P4 GND XOR
+xe06 VDD A5 B5 P5 GND XOR
+xe07 VDD A6 B6 P6 GND XOR
+xe08 VDD A7 B7 P7 GND XOR
+xe09 P5 G4 VDD n_AND_04 GND AND
+xe10 P7 G6 VDD n_AND_06 GND AND
+xe11 P7 P6 VDD P7_6 GND AND
+xe12 P5 P4 VDD P5_4 GND AND
+xe13 P4 G3_0 VDD n_AND_11 GND AND
+xe14 VDD P4 G3_0 S4 GND XOR
+xe15 P7_6 P5_4 VDD P7_4 GND AND
+xe16 G5 n_AND_04 G5_4 GND VDD OR
+xe17 G7 n_AND_06 G7_6 GND VDD OR
+xe18 G4 n_AND_11 G4_0 GND VDD OR
+xe19 P7_6 G5_4 VDD n_AND_08 GND AND
+xe20 G4_0 P5_4 VDD n_AND_12 GND AND
+xe21 P6 G5_4 VDD n_AND_13 GND AND
+xe22 P7_4 G3_0 VDD n_AND_14 GND AND
+xe23 P7_4 P3_0 VDD P7_0 GND AND
+xe24 VDD P5 G4_0 S5 GND XOR
+xe25 G7_6 n_AND_08 G7_4 GND VDD OR
+xe26 G5_4 n_AND_12 G5_0 GND VDD OR
+xe27 G6 n_AND_13 G6_4 GND VDD OR
+xe28 P6 G5_0 VDD n_AND_05 GND AND
+xe29 G7_4 n_AND_14 G7_0 GND VDD OR
+xe30 VDD P6 G5_0 S6 GND XOR
+xe31 G6_4 n_AND_05 G6_0 GND VDD OR
+xe32 VDD P7 G6_0 S7 GND XOR
+.ends
+
+
+* expanding   symbol:  AND.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/AND.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/AND.sch
+.subckt AND A B VDD Y GND
+*.ipin A
+*.ipin B
+*.iopin VDD
+*.opin Y
+*.iopin GND
+x1 VDD A net1 B GND NAND
+x2 net1 Y VDD GND Inverter
+.ends
+
+
+* expanding   symbol:  XOR.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/XOR.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/XOR.sch
+.subckt XOR VDD A B Y GND
+*.ipin A
+*.ipin B
+*.iopin VDD
+*.iopin GND
+*.opin Y
+x1 VDD A net1 B GND NAND
+x2 VDD A net2 net1 GND NAND
+x3 VDD net1 net3 B GND NAND
+x4 VDD net2 Y net3 GND NAND
+.ends
+
+
+* expanding   symbol:  OR.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/OR.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/OR.sch
+.subckt OR A B Y GND VDD
+*.ipin A
+*.ipin B
+*.opin Y
+*.iopin GND
+*.iopin VDD
+x1 A B GND VDD net1 NOR
+x2 net1 Y VDD GND Inverter
+.ends
+
+
+* expanding   symbol:  NAND.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/NAND.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/NAND.sch
+.subckt NAND VDD A Y B GND
+*.ipin A
+*.opin Y
+*.iopin VDD
+*.iopin GND
+*.ipin B
+XM4 Y A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM3 Y B VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y B net1 GND sky130_fd_pr__nfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM1 net1 A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  Inverter.sym # of pins=4
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/Inverter.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/Inverter.sch
+.subckt Inverter A Y VDD GND
+*.ipin A
+*.opin Y
+*.iopin VDD
+*.iopin GND
+XM1 Y A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=2 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  NOR.sym # of pins=5
+** sym_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/NOR.sym
+** sch_path: /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/netlists/xschem_input/NOR.sch
+.subckt NOR A B GND VDD Y
+*.ipin A
+*.ipin B
+*.iopin GND
+*.iopin VDD
+*.opin Y
+XM1 Y A GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM2 Y B GND GND sky130_fd_pr__nfet_01v8 L=0.5 W=1 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM3 Y B net1 VDD sky130_fd_pr__pfet_01v8 L=0.5 W=4 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+XM4 net1 A VDD VDD sky130_fd_pr__pfet_01v8 L=0.5 W=4 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W'
++ sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+.end

@@ -1,0 +1,63 @@
+* NGSPICE file created from logicforge_layout.ext - technology: sky130A
+
+.subckt inverter A Y VDD GND
+X0 Y A GND GND sky130_fd_pr__nfet_01v8 ad=4 pd=10 as=3 ps=8 w=1 l=0.5
+X1 Y A VDD VDD sky130_fd_pr__pfet_01v8 ad=5 pd=9 as=5 ps=9 w=2 l=0.5
+.ends
+
+.subckt NOR A B Y VDD GND
+X0 a_200_400# A VDD VDD sky130_fd_pr__pfet_01v8 ad=8 pd=8 as=14 ps=15 w=4 l=0.5
+X1 Y B a_200_400# VDD sky130_fd_pr__pfet_01v8 ad=16 pd=16 as=8 ps=8 w=4 l=0.5
+X2 GND B Y GND sky130_fd_pr__nfet_01v8 ad=4 pd=10 as=2 ps=5 w=1 l=0.5
+X3 Y A GND GND sky130_fd_pr__nfet_01v8 ad=2 pd=5 as=4 ps=10 w=1 l=0.5
+.ends
+
+.subckt OR VDD A Y B GND
+Xinverter_0 NOR_0/Y Y VDD GND inverter
+XNOR_0 A B NOR_0/Y VDD GND NOR
+.ends
+
+.subckt NAND A B Y VDD GND
+X0 VDD A Y VDD sky130_fd_pr__pfet_01v8 ad=6 pd=10 as=2 ps=4 w=2 l=0.5
+X1 GND A a_n200_n1400# GND sky130_fd_pr__nfet_01v8 ad=6 pd=10 as=2 ps=4 w=2 l=0.5
+X2 Y B VDD VDD sky130_fd_pr__pfet_01v8 ad=2 pd=4 as=4 ps=8 w=2 l=0.5
+X3 a_n200_n1400# B Y GND sky130_fd_pr__nfet_01v8 ad=2 pd=4 as=4 ps=8 w=2 l=0.5
+.ends
+
+.subckt XOR A Y VDD GND B
+XNAND_0 A B NAND_2/A VDD GND NAND
+XNAND_1 A NAND_2/A NAND_3/A VDD GND NAND
+XNAND_2 NAND_2/A B NAND_3/B VDD GND NAND
+XNAND_3 NAND_3/A NAND_3/B Y VDD GND NAND
+.ends
+
+.subckt AND A B VDD Y GND
+Xinverter_0 NAND_0/Y Y VDD GND inverter
+XNAND_0 A B NAND_0/Y VDD GND NAND
+.ends
+
+.subckt logicforge_layout A0 B0 A1 B1 A2 B2 A3 B3 S0 S1 S2 S3 G3_0 P3_0 VDD GND
+Xg0020 VDD lf_net_00020 lf_net_00032 lf_net_00030 GND OR
+Xg0021 VDD lf_net_00029 G3_0 lf_net_00031 GND OR
+Xg0010 lf_net_00019 S1 VDD GND lf_net_00017 XOR
+Xg0022 lf_net_00023 S3 VDD GND lf_net_00032 XOR
+Xg0011 lf_net_00019 S0 VDD lf_net_00025 GND AND
+Xg0012 lf_net_00023 lf_net_00020 VDD lf_net_00026 GND AND
+Xg0001 A0 B0 VDD lf_net_00017 GND AND
+Xg0013 lf_net_00023 lf_net_00021 VDD lf_net_00027 GND AND
+Xg0002 A0 S0 VDD GND B0 XOR
+Xg0015 VDD lf_net_00022 lf_net_00029 lf_net_00026 GND OR
+Xg0014 VDD lf_net_00018 lf_net_00028 lf_net_00024 GND OR
+Xg0004 A1 lf_net_00019 VDD GND B1 XOR
+Xg0003 A1 B1 VDD lf_net_00018 GND AND
+Xg0016 lf_net_00027 lf_net_00025 VDD P3_0 GND AND
+Xg0005 A2 B2 VDD lf_net_00020 GND AND
+Xg0017 lf_net_00021 lf_net_00028 VDD lf_net_00030 GND AND
+Xg0006 A2 lf_net_00021 VDD GND B2 XOR
+Xg0018 lf_net_00021 S2 VDD GND lf_net_00028 XOR
+Xg0007 A3 B3 VDD lf_net_00022 GND AND
+Xg0019 lf_net_00027 lf_net_00028 VDD lf_net_00031 GND AND
+Xg0008 A3 lf_net_00023 VDD GND B3 XOR
+Xg0009 lf_net_00019 lf_net_00017 VDD lf_net_00024 GND AND
+.ends
+

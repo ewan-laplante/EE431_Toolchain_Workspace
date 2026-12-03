@@ -1,0 +1,12 @@
+Sklansky_8bit_custom_SKY130: 54 gates, 28 ports, 44 internal nets
+Traceback (most recent call last):
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 372, in <module>
+    main()
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 358, in main
+    print(f"Simulation: {quick_simulation(args.bits, top, reference, run)}", flush=True)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 261, in quick_simulation
+    require(waveform.is_file(), f"ngspice did not produce a waveform, see {log}")
+  File "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/acceptance.py", line 45, in require
+    raise RuntimeError(reason)
+RuntimeError: ngspice did not produce a waveform, see /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/verification/reference-8bit-b/ngspice.log

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "nets": 163,
+  "signal_and_supply_terminals": 696,
+  "power_and_ground_terminals": {
+    "power": 129,
+    "ground": 129
+  },
+  "external_ports": 51
+}

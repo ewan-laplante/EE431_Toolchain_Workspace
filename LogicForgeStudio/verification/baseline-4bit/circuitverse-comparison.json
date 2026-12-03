@@ -1,0 +1,46 @@
+{
+  "xschem_scope": "Sklansky_4bit_custom_SKY130",
+  "original_csv": "/home/ee431/workspace/EE431_Toolchain_Workspace/Sklansky_4bit_Adder/workspace/docs/gate_connections.csv",
+  "counts": [
+    22,
+    22
+  ],
+  "matches_named_gate_order": 22,
+  "commuted_inputs": [],
+  "named_gates_only_in_xschem": [],
+  "named_gates_only_in_csv": [],
+  "direct_mismatches": [],
+  "csv_normalization": {
+    "instances": 22,
+    "power": {
+      "power": "VDD",
+      "ground": "GND"
+    },
+    "named_pin_rows_equal_to_original": true,
+    "gate_counts": {
+      "xschem": 22,
+      "normalized_csv": 22
+    },
+    "same_gate_topology": true,
+    "unmatched_topologies": {
+      "xschem": 0,
+      "normalized_csv": 0
+    },
+    "same_named_output_topology": true,
+    "different_named_outputs": []
+  },
+  "legacy_cv": {
+    "name": "4_bit_Sklansky_Tree_Adder__11_22_2026__11_22_02_AM.cv",
+    "gate_counts": {
+      "xschem": 22,
+      "legacy_cv": 22
+    },
+    "same_gate_topology": true,
+    "unmatched_topologies": {
+      "xschem": 0,
+      "legacy_cv": 0
+    },
+    "same_named_output_topology": true,
+    "different_named_outputs": []
+  }
+}

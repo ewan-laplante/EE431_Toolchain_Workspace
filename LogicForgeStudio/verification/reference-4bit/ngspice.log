@@ -1,0 +1,16 @@
+Fatal error: instance vground is a shorted VSRC
+doAnalyses: operation not supported
+
+run simulation(s) aborted
+Error: no such vector S0
+  in term: v(S0)
+
+
+Note: No compatibility mode selected!
+
+
+Circuit: * independent quick test using the original design
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+ngspice-39 done

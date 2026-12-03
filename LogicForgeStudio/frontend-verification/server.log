@@ -1,0 +1,11 @@
+LogicForge Studio running at http://127.0.0.1:8774
+Only connections from this computer are accepted. Ctrl+C stops the app.
+127.0.0.1 - - [03/Dec/2026 06:03:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:03:30] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:03:30] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:04:54] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:04:54] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:04:54] "GET /styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:06:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:06:40] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [03/Dec/2026 06:06:40] "GET /styles.css HTTP/1.1" 200 -

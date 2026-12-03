@@ -1,0 +1,32 @@
+GENERATED 8 /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2 54
+placement: RUNNING
+Checking physical terminal access for AND
+Checking physical terminal access for XOR
+Checking physical terminal access for OR
+placement: PASS
+routing: PASS
+drc: RUNNING
+Running independent full-chip Magic DRC and extraction
+drc: PASS
+extraction: PASS
+connectivity: PASS
+Running independent Netgen LVS against the staged reference
+lvs: PASS
+simulation: RUNNING
+simulation: PASS
+COMPLETE 8 {"generation": {"status": "PASS"}, "simulation": {"status": "PASS", "testbench": "simulation/quick.spice", "expected": "simulation/expected.csv", "oracle": "normalized_gate_connectivity", "vector_count": 32, "inputs": ["A0", "B0", "A1", "B1", "A2", "B2", "A3", "B3", "A4", "B4", "A5", "B5", "A6", "B6", "A7", "B7"], "outputs": ["S0", "S1", "S2", "S3", "S4", "S5", "S6", "S7", "G7_0", "P7_0"], "output_nodes": ["lf_port_16", "lf_port_17", "lf_port_18", "lf_port_19", "lf_port_20", "lf_port_21", "lf_port_22", "lf_port_23", "lf_port_24", "lf_port_25"], "settings": {"period_ns": 100.0, "sample_fraction": 0.75, "vdd": 1.8, "temperature_c": 27.0, "corner": "tt"}, "failures": [], "minimum_threshold_margin_volts": 0.8764290533, "waveform": "simulation/transient.dat", "log": "simulation/ngspice.log"}, "placement": {"status": "PASS", "instances": 54, "drc": 0}, "routing": {"status": "PASS", "nets": 72, "instances": 54, "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/magic/route_drc.log"}, "drc": {"status": "PASS", "violations": 0, "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/magic/verification/magic.log"}, "extraction": {"status": "PASS", "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/magic/verification/layout.spice"}, "connectivity": {"status": "PASS", "ports": 28, "nets": 72, "pin_connections": 270, "coverage": "all physical terminals and external ports", "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/magic/verification/connectivity.json"}, "lvs": {"status": "PASS", "verdict": "Circuits match uniquely.", "report": "/home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-8bit-op69a1_2/magic/verification/lvs_report.txt"}}
+GENERATED 16 /home/ee431/workspace/EE431_Toolchain_Workspace/LogicForgeStudio/outputs/eda/application-16bit-tyy644x8 129
+placement: RUNNING
+Checking physical terminal access for AND
+Checking physical terminal access for XOR
+Checking physical terminal access for OR
+placement: PASS
+routing: PASS
+drc: RUNNING
+Running independent full-chip Magic DRC and extraction
+drc: PASS
+extraction: PASS
+connectivity: PASS
+Running independent Netgen LVS against the staged reference
+lvs: PASS
+simulation: RUNNING

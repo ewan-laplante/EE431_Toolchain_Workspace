@@ -1,0 +1,137 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * logicforge studio transient testbench
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+lf_vdd                                     1.8
+xlf.x1.net1                                1.8
+lf_port_0                                    0
+lf_port_1                                    0
+xlf.x1.x1.net1                       0.0158691
+xlf.g0                             4.89154e-09
+xlf.x2.net1                                1.8
+xlf.x2.x1.net1                       0.0158691
+xlf.x2.net2                                1.8
+xlf.x2.x2.net1                         1.39091
+xlf.x2.net3                                1.8
+xlf.x2.x3.net1                     1.48647e-10
+lf_port_8                          9.45681e-09
+xlf.x2.x4.net1                     4.72841e-09
+xlf.x3.net1                                1.8
+lf_port_2                                    0
+lf_port_3                                    0
+xlf.x3.x1.net1                       0.0158691
+xlf.g1                             4.89154e-09
+xlf.x4.net1                                1.8
+xlf.x4.x1.net1                       0.0158691
+xlf.x4.net2                                1.8
+xlf.x4.x2.net1                         1.39091
+xlf.x4.net3                                1.8
+xlf.x4.x3.net1                     1.48647e-10
+xlf.p1                             9.45681e-09
+xlf.x4.x4.net1                     4.72841e-09
+xlf.x5.net1                                1.8
+lf_port_4                                    0
+lf_port_5                                    0
+xlf.x5.x1.net1                       0.0158691
+xlf.g2                             4.89154e-09
+xlf.x6.net1                                1.8
+xlf.x6.x1.net1                       0.0158691
+xlf.x6.net2                                1.8
+xlf.x6.x2.net1                         1.39091
+xlf.x6.net3                                1.8
+xlf.x6.x3.net1                     1.48647e-10
+xlf.p2                             9.45681e-09
+xlf.x6.x4.net1                     4.72841e-09
+xlf.x7.net1                                1.8
+lf_port_6                                    0
+lf_port_7                                    0
+xlf.x7.x1.net1                       0.0158691
+xlf.g3                             4.89154e-09
+xlf.x8.net1                                1.8
+xlf.x8.x1.net1                       0.0158691
+xlf.x8.net2                                1.8
+xlf.x8.x2.net1                         1.39091
+xlf.x8.net3                                1.8
+xlf.x8.x3.net1                     1.48647e-10
+xlf.p3                             9.45681e-09
+xlf.x8.x4.net1                     4.72841e-09
+xlf.x9.net1                                1.8
+xlf.x9.x1.net1                       0.0158723
+xlf.p1_and_g0                      4.89154e-09
+xlf.x10.net1                               1.8
+xlf.x10.x1.net1                      0.0158723
+xlf.x10.net2                               1.8
+xlf.x10.x2.net1                        1.39092
+xlf.x10.net3                               1.8
+xlf.x10.x3.net1                    1.48647e-10
+lf_port_9                          9.45681e-09
+xlf.x10.x4.net1                    4.72841e-09
+xlf.x11.net1                               1.8
+xlf.x11.x1.net1                      0.0158723
+xlf.p1_0                           4.89154e-09
+xlf.x12.net1                               1.8
+xlf.x12.x1.net1                      0.0158723
+xlf.p3_and_g2                      4.89154e-09
+xlf.x13.net1                               1.8
+xlf.x13.x1.net1                      0.0158723
+xlf.p3_2                           4.89154e-09
+xlf.x14.net1                               1.8
+xlf.x14.x1.net1                            1.8
+xlf.g1_0                           4.89154e-09
+xlf.x15.net1                               1.8
+xlf.x15.x1.net1                            1.8
+xlf.g3_2                           4.89154e-09
+xlf.x16.net1                               1.8
+xlf.x16.x1.net1                      0.0158723
+lf_port_13                         4.89154e-09
+xlf.x17.net1                               1.8
+xlf.x17.x1.net1                      0.0158697
+xlf.p2_and_g1_0                    4.89154e-09
+xlf.x18.net1                               1.8
+xlf.x18.x1.net1                      0.0158723
+xlf.x18.net2                               1.8
+xlf.x18.x2.net1                        1.39092
+xlf.x18.net3                               1.8
+xlf.x18.x3.net1                    1.48647e-10
+lf_port_10                         9.45681e-09
+xlf.x18.x4.net1                    4.72841e-09
+xlf.x19.net1                               1.8
+xlf.x19.x1.net1                      0.0158723
+xlf.p3_2_and_g1_0                  4.89154e-09
+xlf.x20.net1                               1.8
+xlf.x20.x1.net1                            1.8
+xlf.g2_0                           4.89154e-09
+xlf.x21.net1                               1.8
+xlf.x21.x1.net1                            1.8
+lf_port_12                         4.89154e-09
+xlf.x22.net1                               1.8
+xlf.x22.x1.net1                      0.0158721
+xlf.x22.net2                               1.8
+xlf.x22.x2.net1                        1.39091
+xlf.x22.net3                               1.8
+xlf.x22.x3.net1                    1.48647e-10
+lf_port_11                         9.45681e-09
+xlf.x22.x4.net1                    4.72841e-09
+vlf7#branch                                  0
+vlf6#branch                                  0
+vlf5#branch                                  0
+vlf4#branch                                  0
+vlf3#branch                                  0
+vlf2#branch                                  0
+vlf1#branch                                  0
+vlf0#branch                                  0
+vlfvdd#branch                      -1.5857e-10
+
+ Reference value :  0.00000e+00 Reference value :  3.04572e-07
+No. of Data Rows : 451
+ngspice-39 done

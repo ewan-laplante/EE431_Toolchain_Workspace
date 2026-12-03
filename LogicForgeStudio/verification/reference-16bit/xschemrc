@@ -1,0 +1,2 @@
+set XSCHEM_LIBRARY_PATH "[pwd]:${XSCHEM_SHAREDIR}/xschem_library:$env(LF_QA_PDK_SYMBOLS)"
+set USER_CONF_DIR $env(LF_QA_XSCHEM_CONFIG)

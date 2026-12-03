@@ -1,0 +1,92 @@
+magic
+tech sky130A
+timestamp 1796278061
+use AND  g0001
+timestamp 1792615410
+transform 1 0 2250 0 1 1650
+box -1750 0 1450 1950
+use XOR  g0002
+timestamp 1796164100
+transform 1 0 10350 0 1 1650
+box -1250 -1150 5350 3000
+use AND  g0003
+timestamp 1792615410
+transform 1 0 18450 0 1 1650
+box -1750 0 1450 1950
+use XOR  g0004
+timestamp 1796164100
+transform 1 0 26550 0 1 1650
+box -1250 -1150 5350 3000
+use AND  g0005
+timestamp 1792615410
+transform 1 0 34650 0 1 1650
+box -1750 0 1450 1950
+use XOR  g0006
+timestamp 1796164100
+transform 1 0 2250 0 1 21120
+box -1250 -1150 5350 3000
+use AND  g0007
+timestamp 1792615410
+transform 1 0 10350 0 1 21120
+box -1750 0 1450 1950
+use XOR  g0008
+timestamp 1796164100
+transform 1 0 18450 0 1 21120
+box -1250 -1150 5350 3000
+use AND  g0009
+timestamp 1792615410
+transform 1 0 26550 0 1 21120
+box -1750 0 1450 1950
+use XOR  g0010
+timestamp 1796164100
+transform 1 0 34650 0 1 21120
+box -1250 -1150 5350 3000
+use AND  g0011
+timestamp 1792615410
+transform 1 0 2250 0 1 40590
+box -1750 0 1450 1950
+use AND  g0012
+timestamp 1792615410
+transform 1 0 10350 0 1 40590
+box -1750 0 1450 1950
+use AND  g0013
+timestamp 1792615410
+transform 1 0 18450 0 1 40590
+box -1750 0 1450 1950
+use OR  g0014
+timestamp 1796171931
+transform 1 0 26550 0 1 40590
+box -50 -408 4100 2811
+use OR  g0015
+timestamp 1796171931
+transform 1 0 34650 0 1 40590
+box -50 -408 4100 2811
+use AND  g0016
+timestamp 1792615410
+transform 1 0 2250 0 1 60060
+box -1750 0 1450 1950
+use AND  g0017
+timestamp 1792615410
+transform 1 0 10350 0 1 60060
+box -1750 0 1450 1950
+use XOR  g0018
+timestamp 1796164100
+transform 1 0 18450 0 1 60060
+box -1250 -1150 5350 3000
+use AND  g0019
+timestamp 1792615410
+transform 1 0 26550 0 1 60060
+box -1750 0 1450 1950
+use OR  g0020
+timestamp 1796171931
+transform 1 0 34650 0 1 60060
+box -50 -408 4100 2811
+use OR  g0021
+timestamp 1796171931
+transform 1 0 2250 0 1 79530
+box -50 -408 4100 2811
+use XOR  g0022
+timestamp 1796164100
+transform 1 0 10350 0 1 79530
+box -1250 -1150 5350 3000
+<< end >>

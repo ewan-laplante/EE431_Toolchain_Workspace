@@ -1,0 +1,289 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * independent quick test using the original design
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xuut.xlow.x1.net1                          1.8
+a0                                           0
+b0                                           0
+xuut.xlow.x1.x1.net1                 0.0158691
+xuut.xlow.g0                       4.89154e-09
+xuut.xlow.x2.net1                          1.8
+xuut.xlow.x2.x1.net1                 0.0158691
+xuut.xlow.x2.net2                          1.8
+xuut.xlow.x2.x2.net1                   1.39092
+xuut.xlow.x2.net3                          1.8
+xuut.xlow.x2.x3.net1               1.48647e-10
+s0                                 9.45681e-09
+xuut.xlow.x2.x4.net1               4.72841e-09
+xuut.xlow.x3.net1                          1.8
+a1                                           0
+b1                                           0
+xuut.xlow.x3.x1.net1                 0.0158691
+xuut.xlow.g1                       4.89154e-09
+xuut.xlow.x4.net1                          1.8
+xuut.xlow.x4.x1.net1                 0.0158691
+xuut.xlow.x4.net2                          1.8
+xuut.xlow.x4.x2.net1                   1.39091
+xuut.xlow.x4.net3                          1.8
+xuut.xlow.x4.x3.net1               1.48647e-10
+xuut.xlow.p1                       9.45681e-09
+xuut.xlow.x4.x4.net1               4.72841e-09
+xuut.xlow.x5.net1                          1.8
+a2                                           0
+b2                                           0
+xuut.xlow.x5.x1.net1                 0.0158691
+xuut.xlow.g2                       4.89154e-09
+xuut.xlow.x6.net1                          1.8
+xuut.xlow.x6.x1.net1                 0.0158691
+xuut.xlow.x6.net2                          1.8
+xuut.xlow.x6.x2.net1                   1.39091
+xuut.xlow.x6.net3                          1.8
+xuut.xlow.x6.x3.net1               1.48647e-10
+xuut.xlow.p2                       9.45681e-09
+xuut.xlow.x6.x4.net1               4.72841e-09
+xuut.xlow.x7.net1                          1.8
+a3                                           0
+b3                                           0
+xuut.xlow.x7.x1.net1                 0.0158691
+xuut.xlow.g3                       4.89154e-09
+xuut.xlow.x8.net1                          1.8
+xuut.xlow.x8.x1.net1                 0.0158691
+xuut.xlow.x8.net2                          1.8
+xuut.xlow.x8.x2.net1                   1.39092
+xuut.xlow.x8.net3                          1.8
+xuut.xlow.x8.x3.net1               1.48647e-10
+xuut.xlow.p3                       9.45681e-09
+xuut.xlow.x8.x4.net1               4.72841e-09
+xuut.xlow.x9.net1                          1.8
+xuut.xlow.x9.x1.net1                 0.0158723
+xuut.xlow.p1_and_g0                4.89154e-09
+xuut.xlow.x10.net1                         1.8
+xuut.xlow.x10.x1.net1                0.0158723
+xuut.xlow.x10.net2                         1.8
+xuut.xlow.x10.x2.net1                  1.39092
+xuut.xlow.x10.net3                         1.8
+xuut.xlow.x10.x3.net1              1.48647e-10
+s1                                 9.45681e-09
+xuut.xlow.x10.x4.net1              4.72841e-09
+xuut.xlow.x11.net1                         1.8
+xuut.xlow.x11.x1.net1                0.0158723
+xuut.xlow.p1_0                     4.89154e-09
+xuut.xlow.x12.net1                         1.8
+xuut.xlow.x12.x1.net1                0.0158723
+xuut.xlow.p3_and_g2                4.89154e-09
+xuut.xlow.x13.net1                         1.8
+xuut.xlow.x13.x1.net1                0.0158723
+xuut.xlow.p3_2                     4.89154e-09
+xuut.xlow.x14.net1                         1.8
+xuut.xlow.x14.x1.net1                      1.8
+xuut.xlow.g1_0                     4.89154e-09
+xuut.xlow.x15.net1                         1.8
+xuut.xlow.x15.x1.net1                      1.8
+xuut.xlow.g3_2                     4.89154e-09
+xuut.xlow.x16.net1                         1.8
+xuut.xlow.x16.x1.net1                0.0158723
+xuut.p3_0                          4.89154e-09
+xuut.xlow.x17.net1                         1.8
+xuut.xlow.x17.x1.net1                0.0158723
+xuut.xlow.p2_and_g1_0              4.89154e-09
+xuut.xlow.x18.net1                         1.8
+xuut.xlow.x18.x1.net1                0.0158723
+xuut.xlow.x18.net2                         1.8
+xuut.xlow.x18.x2.net1                  1.39091
+xuut.xlow.x18.net3                         1.8
+xuut.xlow.x18.x3.net1              1.48647e-10
+s2                                 9.45681e-09
+xuut.xlow.x18.x4.net1              4.72841e-09
+xuut.xlow.x19.net1                         1.8
+xuut.xlow.x19.x1.net1                0.0158723
+xuut.xlow.p3_2_and_g1_0            4.89154e-09
+xuut.xlow.x20.net1                         1.8
+xuut.xlow.x20.x1.net1                      1.8
+xuut.xlow.g2_0                     4.89154e-09
+xuut.xlow.x21.net1                         1.8
+xuut.xlow.x21.x1.net1                      1.8
+xuut.g3_0                          4.89154e-09
+xuut.xlow.x22.net1                         1.8
+xuut.xlow.x22.x1.net1                0.0158694
+xuut.xlow.x22.net2                         1.8
+xuut.xlow.x22.x2.net1                  1.39092
+xuut.xlow.x22.net3                         1.8
+xuut.xlow.x22.x3.net1              1.48647e-10
+s3                                 9.45681e-09
+xuut.xlow.x22.x4.net1              4.72841e-09
+xuut.xupper.xe01.net1                      1.8
+a4                                           0
+b4                                           0
+xuut.xupper.xe01.x1.net1             0.0158691
+xuut.xupper.g4                     4.89154e-09
+xuut.xupper.xe02.net1                      1.8
+a5                                           0
+b5                                           0
+xuut.xupper.xe02.x1.net1             0.0158691
+xuut.xupper.g5                     4.89154e-09
+xuut.xupper.xe03.net1                      1.8
+a6                                           0
+b6                                           0
+xuut.xupper.xe03.x1.net1             0.0158691
+xuut.xupper.g6                     4.89154e-09
+xuut.xupper.xe04.net1                      1.8
+a7                                           0
+b7                                           0
+xuut.xupper.xe04.x1.net1             0.0158691
+xuut.xupper.g7                     4.89154e-09
+xuut.xupper.xe05.net1                      1.8
+xuut.xupper.xe05.x1.net1             0.0158723
+xuut.xupper.xe05.net2                      1.8
+xuut.xupper.xe05.x2.net1               1.39091
+xuut.xupper.xe05.net3                      1.8
+xuut.xupper.xe05.x3.net1           1.48647e-10
+xuut.xupper.p4                     9.45681e-09
+xuut.xupper.xe05.x4.net1           4.72841e-09
+xuut.xupper.xe06.net1                      1.8
+xuut.xupper.xe06.x1.net1             0.0158723
+xuut.xupper.xe06.net2                      1.8
+xuut.xupper.xe06.x2.net1               1.39091
+xuut.xupper.xe06.net3                      1.8
+xuut.xupper.xe06.x3.net1           1.48647e-10
+xuut.xupper.p5                     9.45681e-09
+xuut.xupper.xe06.x4.net1           4.72841e-09
+xuut.xupper.xe07.net1                      1.8
+xuut.xupper.xe07.x1.net1             0.0158723
+xuut.xupper.xe07.net2                      1.8
+xuut.xupper.xe07.x2.net1               1.39091
+xuut.xupper.xe07.net3                      1.8
+xuut.xupper.xe07.x3.net1           1.48647e-10
+xuut.xupper.p6                     9.45681e-09
+xuut.xupper.xe07.x4.net1           4.72841e-09
+xuut.xupper.xe08.net1                      1.8
+xuut.xupper.xe08.x1.net1             0.0158723
+xuut.xupper.xe08.net2                      1.8
+xuut.xupper.xe08.x2.net1               1.39092
+xuut.xupper.xe08.net3                      1.8
+xuut.xupper.xe08.x3.net1           1.48647e-10
+xuut.xupper.p7                     9.45681e-09
+xuut.xupper.xe08.x4.net1           4.72841e-09
+xuut.xupper.xe09.net1                      1.8
+xuut.xupper.xe09.x1.net1             0.0158697
+xuut.xupper.n_and_04               4.89154e-09
+xuut.xupper.xe10.net1                      1.8
+xuut.xupper.xe10.x1.net1             0.0158697
+xuut.xupper.n_and_06               4.89154e-09
+xuut.xupper.xe11.net1                      1.8
+xuut.xupper.xe11.x1.net1             0.0158723
+xuut.xupper.p7_6                   4.89154e-09
+xuut.xupper.xe12.net1                      1.8
+xuut.xupper.xe12.x1.net1             0.0158723
+xuut.xupper.p5_4                   4.89154e-09
+xuut.xupper.xe13.net1                      1.8
+xuut.xupper.xe13.x1.net1             0.0158697
+xuut.xupper.n_and_11               4.89154e-09
+xuut.xupper.xe14.net1                      1.8
+xuut.xupper.xe14.x1.net1             0.0158697
+xuut.xupper.xe14.net2                      1.8
+xuut.xupper.xe14.x2.net1               1.39091
+xuut.xupper.xe14.net3                      1.8
+xuut.xupper.xe14.x3.net1           1.48647e-10
+s4                                 9.45681e-09
+xuut.xupper.xe14.x4.net1           4.72841e-09
+xuut.xupper.xe15.net1                      1.8
+xuut.xupper.xe15.x1.net1             0.0158697
+xuut.xupper.p7_4                   4.89154e-09
+xuut.xupper.xe16.net1                      1.8
+xuut.xupper.xe16.x1.net1                   1.8
+xuut.xupper.g5_4                   4.89154e-09
+xuut.xupper.xe17.net1                      1.8
+xuut.xupper.xe17.x1.net1                   1.8
+xuut.xupper.g7_6                   4.89154e-09
+xuut.xupper.xe18.net1                      1.8
+xuut.xupper.xe18.x1.net1                   1.8
+xuut.xupper.g4_0                   4.89154e-09
+xuut.xupper.xe19.net1                      1.8
+xuut.xupper.xe19.x1.net1             0.0158723
+xuut.xupper.n_and_08               4.89154e-09
+xuut.xupper.xe20.net1                      1.8
+xuut.xupper.xe20.x1.net1             0.0158723
+xuut.xupper.n_and_12               4.89154e-09
+xuut.xupper.xe21.net1                      1.8
+xuut.xupper.xe21.x1.net1             0.0158723
+xuut.xupper.n_and_13               4.89154e-09
+xuut.xupper.xe22.net1                      1.8
+xuut.xupper.xe22.x1.net1             0.0158723
+xuut.xupper.n_and_14               4.89154e-09
+xuut.xupper.xe23.net1                      1.8
+xuut.xupper.xe23.x1.net1             0.0158723
+p7_0                               4.89154e-09
+xuut.xupper.xe24.net1                      1.8
+xuut.xupper.xe24.x1.net1             0.0158697
+xuut.xupper.xe24.net2                      1.8
+xuut.xupper.xe24.x2.net1               1.39092
+xuut.xupper.xe24.net3                      1.8
+xuut.xupper.xe24.x3.net1           1.48647e-10
+s5                                 9.45681e-09
+xuut.xupper.xe24.x4.net1           4.72841e-09
+xuut.xupper.xe25.net1                      1.8
+xuut.xupper.xe25.x1.net1                   1.8
+xuut.xupper.g7_4                   4.89154e-09
+xuut.xupper.xe26.net1                      1.8
+xuut.xupper.xe26.x1.net1                   1.8
+xuut.xupper.g5_0                   4.89154e-09
+xuut.xupper.xe27.net1                      1.8
+xuut.xupper.xe27.x1.net1                   1.8
+xuut.xupper.g6_4                   4.89154e-09
+xuut.xupper.xe28.net1                      1.8
+xuut.xupper.xe28.x1.net1             0.0158723
+xuut.xupper.n_and_05               4.89154e-09
+xuut.xupper.xe29.net1                      1.8
+xuut.xupper.xe29.x1.net1                   1.8
+g7_0                               4.89154e-09
+xuut.xupper.xe30.net1                      1.8
+xuut.xupper.xe30.x1.net1             0.0158723
+xuut.xupper.xe30.net2                      1.8
+xuut.xupper.xe30.x2.net1               1.39091
+xuut.xupper.xe30.net3                      1.8
+xuut.xupper.xe30.x3.net1           1.48647e-10
+s6                                 9.45681e-09
+xuut.xupper.xe30.x4.net1           4.72841e-09
+xuut.xupper.xe31.net1                      1.8
+xuut.xupper.xe31.x1.net1                   1.8
+xuut.xupper.g6_0                   4.89154e-09
+xuut.xupper.xe32.net1                      1.8
+xuut.xupper.xe32.x1.net1             0.0158723
+xuut.xupper.xe32.net2                      1.8
+xuut.xupper.xe32.x2.net1               1.39091
+xuut.xupper.xe32.net3                      1.8
+xuut.xupper.xe32.x3.net1           1.48647e-10
+s7                                 9.45681e-09
+xuut.xupper.xe32.x4.net1           4.72841e-09
+vb7#branch                                   0
+va7#branch                                   0
+vb6#branch                                   0
+va6#branch                                   0
+vb5#branch                                   0
+va5#branch                                   0
+vb4#branch                                   0
+va4#branch                                   0
+vb3#branch                                   0
+va3#branch                                   0
+vb2#branch                                   0
+va2#branch                                   0
+vb1#branch                                   0
+va1#branch                                   0
+vb0#branch                                   0
+va0#branch                                   0
+vpower#branch                     -3.34763e-10
+
+ Reference value :  0.00000e+00 Reference value :  5.25017e-08 Reference value :  1.06488e-07 Reference value :  1.50910e-07 Reference value :  1.84241e-07 Reference value :  2.05471e-07 Reference value :  2.50454e-07 Reference value :  3.01723e-07 Reference value :  3.51356e-07 Reference value :  3.83405e-07 Reference value :  4.37701e-07 Reference value :  4.90423e-07 Reference value :  5.19984e-07 Reference value :  5.63667e-07 Reference value :  6.03022e-07 Reference value :  6.68453e-07 Reference value :  7.06339e-07 Reference value :  7.64423e-07 Reference value :  8.08821e-07 Reference value :  8.55144e-07 Reference value :  9.02564e-07 Reference value :  9.60967e-07 Reference value :  1.02491e-06 Reference value :  1.05511e-06 Reference value :  1.10061e-06 Reference value :  1.12289e-06 Reference value :  1.16745e-06 Reference value :  1.21293e-06 Reference value :  1.26929e-06 Reference value :  1.30420e-06 Reference value :  1.35160e-06 Reference value :  1.40557e-06 Reference value :  1.45342e-06 Reference value :  1.49343e-06 Reference value :  1.53384e-06 Reference value :  1.57522e-06 Reference value :  1.61981e-06 Reference value :  1.66679e-06 Reference value :  1.72218e-06 Reference value :  1.76844e-06 Reference value :  1.82841e-06 Reference value :  1.87815e-06 Reference value :  1.92317e-06 Reference value :  1.98342e-06 Reference value :  2.02728e-06 Reference value :  2.06192e-06 Reference value :  2.12244e-06 Reference value :  2.18089e-06 Reference value :  2.21613e-06 Reference value :  2.25375e-06 Reference value :  2.31194e-06 Reference value :  2.37039e-06 Reference value :  2.41523e-06 Reference value :  2.45313e-06 Reference value :  2.50495e-06 Reference value :  2.56905e-06 Reference value :  2.61181e-06 Reference value :  2.65290e-06 Reference value :  2.70942e-06 Reference value :  2.77298e-06 Reference value :  2.80741e-06 Reference value :  2.85287e-06 Reference value :  2.90138e-06 Reference value :  2.95042e-06 Reference value :  2.99434e-06 Reference value :  3.02839e-06 Reference value :  3.05498e-06 Reference value :  3.10177e-06 Reference value :  3.14571e-06 Reference value :  3.18018e-06 Reference value :  3.21953e-06 Reference value :  3.26109e-06 Reference value :  3.30294e-06 Reference value :  3.35077e-06 Reference value :  3.39211e-06 Reference value :  3.42501e-06 Reference value :  3.46573e-06 Reference value :  3.50310e-06 Reference value :  3.55166e-06 Reference value :  3.60003e-06 Reference value :  3.63882e-06 Reference value :  3.65579e-06 Reference value :  3.70181e-06 Reference value :  3.75011e-06 Reference value :  3.79140e-06 Reference value :  3.82090e-06 Reference value :  3.85414e-06 Reference value :  3.90207e-06 Reference value :  3.94427e-06 Reference value :  3.95872e-06 Reference value :  4.00270e-06 Reference value :  4.05069e-06 Reference value :  4.10013e-06 Reference value :  4.13670e-06 Reference value :  4.17004e-06 Reference value :  4.20333e-06 Reference value :  4.25107e-06 Reference value :  4.29892e-06 Reference value :  4.34140e-06 Reference value :  4.35961e-06 Reference value :  4.40227e-06 Reference value :  4.45070e-06 Reference value :  4.49175e-06 Reference value :  4.52451e-06 Reference value :  4.56579e-06 Reference value :  4.60377e-06 Reference value :  4.65217e-06 Reference value :  4.70157e-06 Reference value :  4.74678e-06 Reference value :  4.78034e-06 Reference value :  4.82738e-06 Reference value :  4.85424e-06 Reference value :  4.90179e-06 Reference value :  4.95086e-06 Reference value :  4.99403e-06 Reference value :  5.03363e-06 Reference value :  5.07685e-06 Reference value :  5.10669e-06 Reference value :  5.15211e-06 Reference value :  5.20113e-06 Reference value :  5.25010e-06 Reference value :  5.29735e-06 Reference value :  5.34100e-06 Reference value :  5.35562e-06 Reference value :  5.40188e-06 Reference value :  5.44301e-06 Reference value :  5.47138e-06
+No. of Data Rows : 14713
+ngspice-39 done

@@ -1,0 +1,289 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: * logicforge studio transient testbench
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+lf_vdd                                     1.8
+xlf.xlow.x1.net1                           1.8
+lf_port_0                                    0
+lf_port_1                                    0
+xlf.xlow.x1.x1.net1                  0.0158691
+xlf.xlow.g0                        4.89154e-09
+xlf.xlow.x2.net1                           1.8
+xlf.xlow.x2.x1.net1                  0.0158691
+xlf.xlow.x2.net2                           1.8
+xlf.xlow.x2.x2.net1                    1.39092
+xlf.xlow.x2.net3                           1.8
+xlf.xlow.x2.x3.net1                1.48647e-10
+lf_port_16                         9.45681e-09
+xlf.xlow.x2.x4.net1                4.72841e-09
+xlf.xlow.x3.net1                           1.8
+lf_port_2                                    0
+lf_port_3                                    0
+xlf.xlow.x3.x1.net1                  0.0158691
+xlf.xlow.g1                        4.89154e-09
+xlf.xlow.x4.net1                           1.8
+xlf.xlow.x4.x1.net1                  0.0158691
+xlf.xlow.x4.net2                           1.8
+xlf.xlow.x4.x2.net1                    1.39091
+xlf.xlow.x4.net3                           1.8
+xlf.xlow.x4.x3.net1                1.48647e-10
+xlf.xlow.p1                        9.45681e-09
+xlf.xlow.x4.x4.net1                4.72841e-09
+xlf.xlow.x5.net1                           1.8
+lf_port_4                                    0
+lf_port_5                                    0
+xlf.xlow.x5.x1.net1                  0.0158691
+xlf.xlow.g2                        4.89154e-09
+xlf.xlow.x6.net1                           1.8
+xlf.xlow.x6.x1.net1                  0.0158691
+xlf.xlow.x6.net2                           1.8
+xlf.xlow.x6.x2.net1                    1.39091
+xlf.xlow.x6.net3                           1.8
+xlf.xlow.x6.x3.net1                1.48647e-10
+xlf.xlow.p2                        9.45681e-09
+xlf.xlow.x6.x4.net1                4.72841e-09
+xlf.xlow.x7.net1                           1.8
+lf_port_6                                    0
+lf_port_7                                    0
+xlf.xlow.x7.x1.net1                  0.0158691
+xlf.xlow.g3                        4.89154e-09
+xlf.xlow.x8.net1                           1.8
+xlf.xlow.x8.x1.net1                  0.0158691
+xlf.xlow.x8.net2                           1.8
+xlf.xlow.x8.x2.net1                    1.39092
+xlf.xlow.x8.net3                           1.8
+xlf.xlow.x8.x3.net1                1.48647e-10
+xlf.xlow.p3                        9.45681e-09
+xlf.xlow.x8.x4.net1                4.72841e-09
+xlf.xlow.x9.net1                           1.8
+xlf.xlow.x9.x1.net1                  0.0158723
+xlf.xlow.p1_and_g0                 4.89154e-09
+xlf.xlow.x10.net1                          1.8
+xlf.xlow.x10.x1.net1                 0.0158723
+xlf.xlow.x10.net2                          1.8
+xlf.xlow.x10.x2.net1                   1.39092
+xlf.xlow.x10.net3                          1.8
+xlf.xlow.x10.x3.net1               1.48647e-10
+lf_port_17                         9.45681e-09
+xlf.xlow.x10.x4.net1               4.72841e-09
+xlf.xlow.x11.net1                          1.8
+xlf.xlow.x11.x1.net1                 0.0158723
+xlf.xlow.p1_0                      4.89154e-09
+xlf.xlow.x12.net1                          1.8
+xlf.xlow.x12.x1.net1                 0.0158723
+xlf.xlow.p3_and_g2                 4.89154e-09
+xlf.xlow.x13.net1                          1.8
+xlf.xlow.x13.x1.net1                 0.0158723
+xlf.xlow.p3_2                      4.89154e-09
+xlf.xlow.x14.net1                          1.8
+xlf.xlow.x14.x1.net1                       1.8
+xlf.xlow.g1_0                      4.89154e-09
+xlf.xlow.x15.net1                          1.8
+xlf.xlow.x15.x1.net1                       1.8
+xlf.xlow.g3_2                      4.89154e-09
+xlf.xlow.x16.net1                          1.8
+xlf.xlow.x16.x1.net1                 0.0158723
+xlf.p3_0                           4.89154e-09
+xlf.xlow.x17.net1                          1.8
+xlf.xlow.x17.x1.net1                 0.0158723
+xlf.xlow.p2_and_g1_0               4.89154e-09
+xlf.xlow.x18.net1                          1.8
+xlf.xlow.x18.x1.net1                 0.0158723
+xlf.xlow.x18.net2                          1.8
+xlf.xlow.x18.x2.net1                   1.39091
+xlf.xlow.x18.net3                          1.8
+xlf.xlow.x18.x3.net1               1.48647e-10
+lf_port_18                         9.45681e-09
+xlf.xlow.x18.x4.net1               4.72841e-09
+xlf.xlow.x19.net1                          1.8
+xlf.xlow.x19.x1.net1                 0.0158723
+xlf.xlow.p3_2_and_g1_0             4.89154e-09
+xlf.xlow.x20.net1                          1.8
+xlf.xlow.x20.x1.net1                       1.8
+xlf.xlow.g2_0                      4.89154e-09
+xlf.xlow.x21.net1                          1.8
+xlf.xlow.x21.x1.net1                       1.8
+xlf.g3_0                           4.89154e-09
+xlf.xlow.x22.net1                          1.8
+xlf.xlow.x22.x1.net1                 0.0158694
+xlf.xlow.x22.net2                          1.8
+xlf.xlow.x22.x2.net1                   1.39092
+xlf.xlow.x22.net3                          1.8
+xlf.xlow.x22.x3.net1               1.48647e-10
+lf_port_19                         9.45681e-09
+xlf.xlow.x22.x4.net1               4.72841e-09
+xlf.xupper.xe01.net1                       1.8
+lf_port_8                                    0
+lf_port_9                                    0
+xlf.xupper.xe01.x1.net1              0.0158691
+xlf.xupper.g4                      4.89154e-09
+xlf.xupper.xe02.net1                       1.8
+lf_port_10                                   0
+lf_port_11                                   0
+xlf.xupper.xe02.x1.net1              0.0158691
+xlf.xupper.g5                      4.89154e-09
+xlf.xupper.xe03.net1                       1.8
+lf_port_12                                   0
+lf_port_13                                   0
+xlf.xupper.xe03.x1.net1              0.0158691
+xlf.xupper.g6                      4.89154e-09
+xlf.xupper.xe04.net1                       1.8
+lf_port_14                                   0
+lf_port_15                                   0
+xlf.xupper.xe04.x1.net1              0.0158691
+xlf.xupper.g7                      4.89154e-09
+xlf.xupper.xe05.net1                       1.8
+xlf.xupper.xe05.x1.net1              0.0158723
+xlf.xupper.xe05.net2                       1.8
+xlf.xupper.xe05.x2.net1                1.39091
+xlf.xupper.xe05.net3                       1.8
+xlf.xupper.xe05.x3.net1            1.48647e-10
+xlf.xupper.p4                      9.45681e-09
+xlf.xupper.xe05.x4.net1            4.72841e-09
+xlf.xupper.xe06.net1                       1.8
+xlf.xupper.xe06.x1.net1              0.0158723
+xlf.xupper.xe06.net2                       1.8
+xlf.xupper.xe06.x2.net1                1.39091
+xlf.xupper.xe06.net3                       1.8
+xlf.xupper.xe06.x3.net1            1.48647e-10
+xlf.xupper.p5                      9.45681e-09
+xlf.xupper.xe06.x4.net1            4.72841e-09
+xlf.xupper.xe07.net1                       1.8
+xlf.xupper.xe07.x1.net1              0.0158723
+xlf.xupper.xe07.net2                       1.8
+xlf.xupper.xe07.x2.net1                1.39091
+xlf.xupper.xe07.net3                       1.8
+xlf.xupper.xe07.x3.net1            1.48647e-10
+xlf.xupper.p6                      9.45681e-09
+xlf.xupper.xe07.x4.net1            4.72841e-09
+xlf.xupper.xe08.net1                       1.8
+xlf.xupper.xe08.x1.net1              0.0158723
+xlf.xupper.xe08.net2                       1.8
+xlf.xupper.xe08.x2.net1                1.39092
+xlf.xupper.xe08.net3                       1.8
+xlf.xupper.xe08.x3.net1            1.48647e-10
+xlf.xupper.p7                      9.45681e-09
+xlf.xupper.xe08.x4.net1            4.72841e-09
+xlf.xupper.xe09.net1                       1.8
+xlf.xupper.xe09.x1.net1              0.0158697
+xlf.xupper.n_and_04                4.89154e-09
+xlf.xupper.xe10.net1                       1.8
+xlf.xupper.xe10.x1.net1              0.0158697
+xlf.xupper.n_and_06                4.89154e-09
+xlf.xupper.xe11.net1                       1.8
+xlf.xupper.xe11.x1.net1              0.0158723
+xlf.xupper.p7_6                    4.89154e-09
+xlf.xupper.xe12.net1                       1.8
+xlf.xupper.xe12.x1.net1              0.0158723
+xlf.xupper.p5_4                    4.89154e-09
+xlf.xupper.xe13.net1                       1.8
+xlf.xupper.xe13.x1.net1              0.0158697
+xlf.xupper.n_and_11                4.89154e-09
+xlf.xupper.xe14.net1                       1.8
+xlf.xupper.xe14.x1.net1              0.0158697
+xlf.xupper.xe14.net2                       1.8
+xlf.xupper.xe14.x2.net1                1.39091
+xlf.xupper.xe14.net3                       1.8
+xlf.xupper.xe14.x3.net1            1.48647e-10
+lf_port_20                         9.45681e-09
+xlf.xupper.xe14.x4.net1            4.72841e-09
+xlf.xupper.xe15.net1                       1.8
+xlf.xupper.xe15.x1.net1              0.0158697
+xlf.xupper.p7_4                    4.89154e-09
+xlf.xupper.xe16.net1                       1.8
+xlf.xupper.xe16.x1.net1                    1.8
+xlf.xupper.g5_4                    4.89154e-09
+xlf.xupper.xe17.net1                       1.8
+xlf.xupper.xe17.x1.net1                    1.8
+xlf.xupper.g7_6                    4.89154e-09
+xlf.xupper.xe18.net1                       1.8
+xlf.xupper.xe18.x1.net1                    1.8
+xlf.xupper.g4_0                    4.89154e-09
+xlf.xupper.xe19.net1                       1.8
+xlf.xupper.xe19.x1.net1              0.0158723
+xlf.xupper.n_and_08                4.89154e-09
+xlf.xupper.xe20.net1                       1.8
+xlf.xupper.xe20.x1.net1              0.0158723
+xlf.xupper.n_and_12                4.89154e-09
+xlf.xupper.xe21.net1                       1.8
+xlf.xupper.xe21.x1.net1              0.0158723
+xlf.xupper.n_and_13                4.89154e-09
+xlf.xupper.xe22.net1                       1.8
+xlf.xupper.xe22.x1.net1              0.0158723
+xlf.xupper.n_and_14                4.89154e-09
+xlf.xupper.xe23.net1                       1.8
+xlf.xupper.xe23.x1.net1              0.0158723
+lf_port_25                         4.89154e-09
+xlf.xupper.xe24.net1                       1.8
+xlf.xupper.xe24.x1.net1              0.0158697
+xlf.xupper.xe24.net2                       1.8
+xlf.xupper.xe24.x2.net1                1.39092
+xlf.xupper.xe24.net3                       1.8
+xlf.xupper.xe24.x3.net1            1.48647e-10
+lf_port_21                         9.45681e-09
+xlf.xupper.xe24.x4.net1            4.72841e-09
+xlf.xupper.xe25.net1                       1.8
+xlf.xupper.xe25.x1.net1                    1.8
+xlf.xupper.g7_4                    4.89154e-09
+xlf.xupper.xe26.net1                       1.8
+xlf.xupper.xe26.x1.net1                    1.8
+xlf.xupper.g5_0                    4.89154e-09
+xlf.xupper.xe27.net1                       1.8
+xlf.xupper.xe27.x1.net1                    1.8
+xlf.xupper.g6_4                    4.89154e-09
+xlf.xupper.xe28.net1                       1.8
+xlf.xupper.xe28.x1.net1              0.0158723
+xlf.xupper.n_and_05                4.89154e-09
+xlf.xupper.xe29.net1                       1.8
+xlf.xupper.xe29.x1.net1                    1.8
+lf_port_24                         4.89154e-09
+xlf.xupper.xe30.net1                       1.8
+xlf.xupper.xe30.x1.net1              0.0158723
+xlf.xupper.xe30.net2                       1.8
+xlf.xupper.xe30.x2.net1                1.39091
+xlf.xupper.xe30.net3                       1.8
+xlf.xupper.xe30.x3.net1            1.48647e-10
+lf_port_22                         9.45681e-09
+xlf.xupper.xe30.x4.net1            4.72841e-09
+xlf.xupper.xe31.net1                       1.8
+xlf.xupper.xe31.x1.net1                    1.8
+xlf.xupper.g6_0                    4.89154e-09
+xlf.xupper.xe32.net1                       1.8
+xlf.xupper.xe32.x1.net1              0.0158723
+xlf.xupper.xe32.net2                       1.8
+xlf.xupper.xe32.x2.net1                1.39091
+xlf.xupper.xe32.net3                       1.8
+xlf.xupper.xe32.x3.net1            1.48647e-10
+lf_port_23                         9.45681e-09
+xlf.xupper.xe32.x4.net1            4.72841e-09
+vlf15#branch                                 0
+vlf14#branch                                 0
+vlf13#branch                                 0
+vlf12#branch                                 0
+vlf11#branch                                 0
+vlf10#branch                                 0
+vlf9#branch                                  0
+vlf8#branch                                  0
+vlf7#branch                                  0
+vlf6#branch                                  0
+vlf5#branch                                  0
+vlf4#branch                                  0
+vlf3#branch                                  0
+vlf2#branch                                  0
+vlf1#branch                                  0
+vlf0#branch                                  0
+vlfvdd#branch                     -3.34763e-10
+
+ Reference value :  0.00000e+00 Reference value :  2.01000e-07 Reference value :  3.20367e-07 Reference value :  5.00560e-07 Reference value :  6.02258e-07 Reference value :  7.34080e-07 Reference value :  8.61466e-07 Reference value :  1.00064e-06 Reference value :  1.10349e-06 Reference value :  1.20448e-06 Reference value :  1.30390e-06 Reference value :  1.40376e-06 Reference value :  1.54491e-06 Reference value :  1.62846e-06 Reference value :  1.77363e-06 Reference value :  1.90123e-06 Reference value :  2.00216e-06 Reference value :  2.10349e-06 Reference value :  2.20339e-06 Reference value :  2.30282e-06 Reference value :  2.40215e-06 Reference value :  2.53103e-06 Reference value :  2.67899e-06 Reference value :  2.79857e-06 Reference value :  2.90188e-06 Reference value :  3.00215e-06 Reference value :  3.10156e-06
+No. of Data Rows : 2766
+ngspice-39 done

@@ -1,0 +1,10 @@
+{
+  "process": "sky130A",
+  "cell_source": "custom",
+  "library": null,
+  "columns": null,
+  "pitch_um": 0,
+  "version": 1,
+  "layout_top": null,
+  "simulation": "READY"
+}

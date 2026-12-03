@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "vectors": 110,
+  "outputs": [
+    "S0",
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "G7_0",
+    "P7_0"
+  ],
+  "period_ns": 50,
+  "voltage_threshold": 0.9,
+  "minimum_threshold_margin_volts": 0.895658,
+  "failures": []
+}
